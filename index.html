@@ -430,7 +430,6 @@ button {
     <div class="brand">
 
       <div class="brand-logo">
-        <!-- Original STATUSMINT logo -->
         <svg viewBox="0 0 40 40" fill="none">
           <path d="M9 12.5L20 6L31 12.5V27.5L20 34L9 27.5V12.5Z"
                 stroke="white" stroke-width="2.3"
@@ -553,9 +552,17 @@ button {
                     stroke="currentColor" stroke-width="1.8"
                     stroke-linecap="round"/>
             </svg>
-            <input id="phone" name="phone"
-                   type="tel" placeholder="Enter phone number"
-                   autocomplete="tel" required>
+            <input
+              id="phone"
+              name="phone"
+              type="tel"
+              inputmode="numeric"
+              pattern="[0-9]{11}"
+              minlength="11"
+              maxlength="11"
+              placeholder="Enter 11-digit phone number"
+              autocomplete="tel"
+              required>
           </div>
         </div>
 
@@ -703,6 +710,7 @@ button {
 
   const signupButton = document.getElementById("signupButton");
   const loginButton = document.getElementById("loginButton");
+  const phoneInput = document.getElementById("phone");
 
   let currentMode = "signup";
 
@@ -754,6 +762,19 @@ button {
     });
   });
 
+  // PHONE NUMBER: EXACTLY 11 DIGITS
+
+  phoneInput.addEventListener("input", function () {
+    this.value = this.value.replace(/\D/g, "").slice(0, 11);
+    this.setCustomValidity("");
+  });
+
+  phoneInput.addEventListener("invalid", function () {
+    if (this.value.length !== 11) {
+      this.setCustomValidity("Phone number must contain exactly 11 digits.");
+    }
+  });
+
   // SIGNUP: FRONTEND ONLY
 
   signupForm.addEventListener("submit", function (event) {
@@ -763,7 +784,7 @@ button {
     const fullName = document.getElementById("fullName").value.trim();
     const username = document.getElementById("username").value.trim();
     const email = document.getElementById("email").value.trim();
-    const phone = document.getElementById("phone").value.trim();
+    const phone = phoneInput.value;
     const password = document.getElementById("signupPassword").value;
 
     if (fullName.split(/\s+/).length < 2) {
@@ -790,10 +811,10 @@ button {
       );
     }
 
-    if (phone.replace(/\D/g, "").length < 7) {
+    if (!/^\d{11}$/.test(phone)) {
       return showMessage(
         signupMessage,
-        "Please enter a valid phone number.",
+        "Phone number must contain exactly 11 digits.",
         "error"
       );
     }
