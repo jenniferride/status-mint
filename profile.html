@@ -1,0 +1,1065 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F4F1">
+<title>STATUSMINT — Profile</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --paper:#F6F4F1;
+  --stone:#E4DED2;
+  --soft:#EEE9E1;
+  --coral:#F95C4B;
+  --coral-dark:#EF4939;
+  --black:#000000;
+  --muted:#77736D;
+  --white:#FFFFFF;
+  --border:rgba(0,0,0,.08);
+  --shadow:0 7px 22px rgba(0,0,0,.055);
+}
+
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--paper)}
+body{
+  margin:0;
+  min-height:100vh;
+  background:var(--paper);
+  color:var(--black);
+  font-family:'Poppins',sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:2px solid var(--coral);
+  outline-offset:2px;
+}
+#statusmint-profile{
+  width:100%;
+  max-width:520px;
+  min-height:100vh;
+  margin:0 auto;
+  padding:22px 20px 115px;
+  position:relative;
+}
+
+/* App header */
+.sm-header{
+  height:88px;
+  display:grid;
+  grid-template-columns:48px 1fr 48px;
+  align-items:start;
+  margin-bottom:30px;
+}
+.sm-header-side{
+  width:44px;height:44px;
+  border:0;border-radius:50%;
+  background:#EDE8DF;
+  color:#111;
+  display:grid;place-items:center;
+  font-size:25px;
+}
+.sm-brand{
+  text-align:center;
+  padding-top:2px;
+}
+.sm-brand strong{
+  display:block;
+  font-size:23px;
+  line-height:1.25;
+  font-weight:900;
+  letter-spacing:-1px;
+}
+.sm-brand span{
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.3;
+}
+
+/* Page headings */
+.sm-eyebrow{
+  font-size:12px;
+  letter-spacing:2px;
+  color:#77716B;
+  font-weight:800;
+  margin-bottom:7px;
+}
+.sm-heading{
+  font-size:29px;
+  line-height:1.2;
+  font-weight:900;
+  letter-spacing:-1.2px;
+  margin:0;
+}
+.sm-subtitle{
+  font-size:15px;
+  color:#65615C;
+  margin:7px 0 24px;
+  line-height:1.55;
+}
+
+/* Balance card */
+.sm-balance{
+  width:100%;
+  min-height:185px;
+  border-radius:25px;
+  padding:22px 23px 20px;
+  color:#fff;
+  background:
+    radial-gradient(ellipse at 100% 0%,rgba(255,255,255,.12),transparent 43%),
+    linear-gradient(135deg,#191919,#000000 75%);
+  position:relative;
+  overflow:hidden;
+  margin:0 0 24px;
+}
+.sm-balance:after{
+  content:"";
+  position:absolute;
+  width:230px;height:230px;
+  border:1px solid rgba(255,255,255,.07);
+  border-radius:50%;
+  right:-110px;top:-130px;
+  box-shadow:0 0 0 25px rgba(255,255,255,.018),
+             0 0 0 50px rgba(255,255,255,.015);
+}
+.sm-balance-label{
+  font-size:14px;
+  color:#D4D4D4;
+  position:relative;z-index:1;
+}
+.sm-balance-amount{
+  font-size:35px;
+  line-height:1.35;
+  font-weight:900;
+  letter-spacing:-1.5px;
+  margin:5px 0 17px;
+  position:relative;z-index:1;
+  overflow-wrap:anywhere;
+}
+.sm-wallet-button{
+  height:48px;
+  width:100%;
+  border-radius:30px;
+  border:1.5px solid rgba(255,255,255,.9);
+  background:transparent;
+  color:#fff;
+  font-size:16px;
+  font-weight:800;
+  position:relative;z-index:1;
+}
+.sm-wallet-button:active{background:rgba(255,255,255,.12)}
+
+/* Profile information */
+.sm-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:19px;
+  box-shadow:var(--shadow);
+  margin-bottom:20px;
+}
+.sm-field{margin-bottom:15px}
+.sm-field:last-child{margin-bottom:0}
+.sm-label{
+  display:block;
+  font-size:14px;
+  font-weight:800;
+  margin:0 0 7px 3px;
+}
+.sm-input-wrap{
+  height:53px;
+  width:100%;
+  border-radius:30px;
+  background:#F2EFEA;
+  border:1px solid #E5E0D8;
+  display:flex;
+  align-items:center;
+  padding:0 16px;
+  gap:12px;
+}
+.sm-input-wrap svg{
+  width:21px;height:21px;
+  flex:0 0 21px;
+  color:#66615B;
+}
+.sm-input-wrap input{
+  width:100%;
+  min-width:0;
+  border:0;
+  outline:0;
+  background:transparent;
+  color:#222;
+  font-size:16px;
+  font-weight:500;
+  padding:0;
+  border-radius:0;
+}
+.sm-input-wrap input::placeholder{color:#89847E}
+.sm-input-wrap input[readonly]{
+  color:#5D5954;
+  opacity:1;
+}
+.sm-save{
+  width:100%;
+  height:54px;
+  border:0;
+  border-radius:30px;
+  background:linear-gradient(110deg,var(--coral),var(--coral-dark));
+  color:#fff;
+  font-size:16px;
+  font-weight:800;
+  margin-top:5px;
+  box-shadow:0 5px 12px rgba(249,92,75,.13);
+}
+.sm-save:active,.sm-primary:active{transform:scale(.99)}
+.sm-note{
+  font-size:11px;
+  color:#8A837B;
+  margin:7px 4px 0;
+}
+
+/* Country card */
+.sm-country-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:23px;
+  padding:17px 18px;
+  box-shadow:var(--shadow);
+  margin-bottom:20px;
+}
+.sm-country-card label{
+  display:block;
+  font-size:14px;
+  font-weight:800;
+  margin:0 0 9px 3px;
+}
+.sm-select-wrap{
+  height:52px;
+  position:relative;
+  border-radius:30px;
+  background:#F2EFEA;
+  border:1px solid #E5E0D8;
+  overflow:hidden;
+}
+.sm-select-wrap select{
+  width:100%;
+  height:100%;
+  appearance:none;
+  -webkit-appearance:none;
+  border:0;
+  outline:0;
+  background:transparent;
+  padding:0 43px 0 17px;
+  color:#171717;
+  font-size:16px;
+}
+.sm-select-wrap svg{
+  position:absolute;
+  right:17px;top:17px;
+  width:18px;height:18px;
+  pointer-events:none;
+}
+
+/* Wallet / payout view */
+.sm-wallet-view{display:none}
+.sm-wallet-view.active{display:block}
+.sm-profile-view.hidden{display:none}
+.sm-back{
+  border:0;
+  background:#EDE8DF;
+  width:42px;height:42px;
+  border-radius:50%;
+  display:grid;place-items:center;
+  font-size:24px;
+  margin-bottom:25px;
+}
+.sm-payout-heading{
+  font-size:29px;
+  line-height:1.2;
+  letter-spacing:-1.1px;
+  font-weight:900;
+  margin:0;
+}
+.sm-payout-subtitle{
+  font-size:15px;
+  color:#68635D;
+  line-height:1.5;
+  margin:8px 0 27px;
+}
+.sm-empty{
+  min-height:340px;
+  border-radius:27px;
+  background:linear-gradient(145deg,#F0EBE3,#EDE7DE);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:28px 20px;
+}
+.sm-empty-icon{
+  width:100px;height:100px;
+  border-radius:50%;
+  background:#FCE0DA;
+  display:grid;place-items:center;
+  margin-bottom:17px;
+  color:var(--coral);
+}
+.sm-empty-icon svg{width:49px;height:49px}
+.sm-empty h3{
+  font-size:20px;
+  font-weight:900;
+  letter-spacing:-.6px;
+  margin:0 0 8px;
+}
+.sm-empty p{
+  color:#77716B;
+  font-size:14px;
+  line-height:1.5;
+  margin:0 0 25px;
+}
+.sm-primary{
+  min-height:54px;
+  min-width: min(100%,300px);
+  padding:0 25px;
+  border:0;
+  border-radius:30px;
+  background:linear-gradient(110deg,var(--coral),var(--coral-dark));
+  color:#fff;
+  font-size:16px;
+  font-weight:800;
+}
+.sm-primary .plus{font-size:24px;vertical-align:-2px;margin-right:12px}
+
+/* Saved bank account */
+.sm-saved-account{
+  display:none;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:23px;
+  padding:18px;
+  box-shadow:var(--shadow);
+}
+.sm-bank-top{
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+.sm-bank-logo{
+  width:52px;height:52px;
+  border-radius:15px;
+  background:#F3F0EB;
+  display:grid;place-items:center;
+  overflow:hidden;
+  flex:0 0 52px;
+}
+.sm-bank-logo img{width:39px;height:39px;object-fit:contain}
+.sm-bank-info{min-width:0;flex:1}
+.sm-bank-info strong{
+  display:block;
+  font-size:15px;
+  font-weight:800;
+  overflow-wrap:anywhere;
+}
+.sm-bank-info span{
+  display:block;
+  color:#77716B;
+  font-size:12px;
+  margin-top:3px;
+}
+.sm-edit{
+  width:39px;height:39px;
+  border:0;border-radius:50%;
+  background:#FCE3DE;
+  color:var(--coral-dark);
+  display:grid;place-items:center;
+  flex:0 0 39px;
+}
+.sm-edit svg{width:18px;height:18px}
+.sm-account-number{
+  border-top:1px solid var(--border);
+  margin-top:16px;
+  padding-top:14px;
+  color:#77716B;
+  font-size:12px;
+}
+.sm-account-number strong{
+  color:#161616;
+  font-size:15px;
+  display:block;
+  margin-top:4px;
+}
+
+/* Add/edit bank form */
+.sm-bank-form{
+  display:none;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:24px;
+  padding:19px;
+  box-shadow:var(--shadow);
+}
+.sm-bank-form.active{display:block}
+.sm-form-title{
+  font-size:18px;
+  font-weight:900;
+  margin:0 0 17px;
+}
+.sm-bank-form .sm-field{margin-bottom:16px}
+.sm-bank-form input{
+  font-size:16px;
+}
+.sm-bank-picker{position:relative}
+.sm-bank-trigger{
+  width:100%;
+  height:55px;
+  border:1px solid #E5E0D8;
+  border-radius:30px;
+  background:#F2EFEA;
+  display:flex;
+  align-items:center;
+  gap:11px;
+  padding:0 15px;
+  text-align:left;
+}
+.sm-bank-trigger .sm-bank-logo{
+  width:34px;height:34px;
+  border-radius:10px;
+  flex-basis:34px;
+  background:#fff;
+}
+.sm-bank-trigger .sm-bank-logo img{width:27px;height:27px}
+.sm-bank-trigger span{
+  flex:1;
+  min-width:0;
+  font-size:14px;
+  color:#3F3B36;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+.sm-bank-trigger svg{width:18px;height:18px;flex:0 0 18px}
+.sm-bank-menu{
+  display:none;
+  position:absolute;
+  left:0;right:0;
+  top:61px;
+  max-height:290px;
+  overflow-y:auto;
+  background:#fff;
+  border:1px solid #E6E0D8;
+  border-radius:17px;
+  box-shadow:0 12px 30px rgba(0,0,0,.14);
+  z-index:20;
+  padding:7px;
+}
+.sm-bank-menu.open{display:block}
+.sm-bank-search{
+  width:100%;
+  height:43px;
+  border:1px solid #E7E1D9;
+  background:#F7F4F0;
+  border-radius:12px;
+  padding:0 12px;
+  font-size:16px;
+  outline:none;
+  margin-bottom:6px;
+}
+.sm-bank-option{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  width:100%;
+  min-height:48px;
+  border:0;
+  background:#fff;
+  text-align:left;
+  padding:6px 9px;
+  border-radius:11px;
+  font-size:13px;
+  font-weight:600;
+}
+.sm-bank-option:active,.sm-bank-option:hover{background:#F5F1EB}
+.sm-bank-option .sm-bank-logo{
+  width:34px;height:34px;
+  flex-basis:34px;
+  border-radius:9px;
+  background:#F5F2ED;
+}
+.sm-bank-option .sm-bank-logo img{width:27px;height:27px}
+.sm-bank-option .bank-fallback{
+  font-size:10px;
+  font-weight:900;
+  color:#555;
+}
+.sm-form-actions{
+  display:flex;
+  gap:10px;
+  margin-top:20px;
+}
+.sm-form-actions button{flex:1;min-width:0}
+.sm-cancel{
+  height:52px;
+  border:1px solid #DED8D0;
+  border-radius:28px;
+  background:#F5F1EB;
+  color:#333;
+  font-size:14px;
+  font-weight:700;
+}
+.sm-form-actions .sm-primary{min-width:0;font-size:14px}
+.sm-error{
+  display:none;
+  color:#D9362B;
+  font-size:12px;
+  margin:9px 4px 0;
+  font-weight:600;
+}
+
+/* Toast */
+.sm-toast{
+  position:fixed;
+  z-index:1000;
+  left:50%;
+  bottom:100px;
+  transform:translate(-50%,15px);
+  background:#171717;
+  color:#fff;
+  border-radius:30px;
+  padding:11px 17px;
+  font-size:12px;
+  font-weight:600;
+  opacity:0;
+  pointer-events:none;
+  transition:.22s ease;
+  max-width:90%;
+  text-align:center;
+}
+.sm-toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer space and mobile sizing */
+@media(max-width:380px){
+  #statusmint-profile{padding-left:15px;padding-right:15px}
+  .sm-heading,.sm-payout-heading{font-size:26px}
+  .sm-balance-amount{font-size:32px}
+}
+</style>
+</head>
+
+<body>
+<div id="statusmint-profile">
+
+  <header class="sm-header">
+    <button class="sm-header-side" id="smHeaderBack" aria-label="Back">‹</button>
+    <div class="sm-brand">
+      <strong>STATUSMINT</strong>
+      <span>mini app</span>
+    </div>
+    <button class="sm-header-side" aria-label="More options">•••</button>
+  </header>
+
+  <!-- PROFILE VIEW -->
+  <main class="sm-profile-view" id="smProfileView">
+    <div class="sm-eyebrow">YOUR ACCOUNT</div>
+    <h1 class="sm-heading" id="smGreeting">Your profile</h1>
+    <p class="sm-subtitle">A few details. A smoother way to earn.</p>
+
+    <section class="sm-balance">
+      <div class="sm-balance-label">Total available balance</div>
+      <div class="sm-balance-amount" id="smBalance">NGN 0</div>
+      <button class="sm-wallet-button" id="smOpenWallet">Wallet</button>
+    </section>
+
+    <section class="sm-card">
+      <div class="sm-field">
+        <label class="sm-label" for="smFullName">Full name</label>
+        <div class="sm-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <circle cx="12" cy="7.5" r="4"/>
+            <path d="M4.5 21v-1.5a7.5 7.5 0 0 1 15 0V21"/>
+          </svg>
+          <input id="smFullName" type="text" placeholder="Your full name" readonly>
+        </div>
+      </div>
+
+      <div class="sm-field">
+        <label class="sm-label" for="smEmail">Email</label>
+        <div class="sm-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="2"/>
+            <path d="m3 6 9 7 9-7"/>
+          </svg>
+          <input id="smEmail" type="email" placeholder="Your email address" readonly>
+        </div>
+      </div>
+
+      <div class="sm-field">
+        <label class="sm-label" for="smPhone">Phone number</label>
+        <div class="sm-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+            <path d="M7 3H4.5A1.5 1.5 0 0 0 3 4.5C3 13.6 10.4 21 19.5 21a1.5 1.5 0 0 0 1.5-1.5V17l-5-2-2 2a14 14 0 0 1-6.5-6.5l2-2L7 3Z"/>
+          </svg>
+          <input id="smPhone" type="tel" inputmode="numeric" maxlength="11" placeholder="Enter your phone number">
+        </div>
+        <div class="sm-note">Your phone number must contain 11 digits.</div>
+      </div>
+
+      <button class="sm-save" id="smSaveProfile">Save changes</button>
+    </section>
+
+    <section class="sm-country-card">
+      <label for="smCountry">Your country</label>
+      <div class="sm-select-wrap">
+        <select id="smCountry">
+          <option value="Nigeria">Nigeria</option>
+          <option value="Ghana">Ghana</option>
+          <option value="Benin">Benin</option>
+          <option value="Togo">Togo</option>
+          <option value="Cameroon">Cameroon</option>
+          <option value="Niger">Niger</option>
+          <option value="Chad">Chad</option>
+          <option value="Burkina Faso">Burkina Faso</option>
+          <option value="Senegal">Senegal</option>
+          <option value="Mali">Mali</option>
+          <option value="Côte d’Ivoire">Côte d’Ivoire</option>
+          <option value="Guinea">Guinea</option>
+          <option value="Sierra Leone">Sierra Leone</option>
+          <option value="Liberia">Liberia</option>
+          <option value="The Gambia">The Gambia</option>
+          <option value="Guinea-Bissau">Guinea-Bissau</option>
+          <option value="Mauritania">Mauritania</option>
+          <option value="South Africa">South Africa</option>
+          <option value="Kenya">Kenya</option>
+          <option value="Uganda">Uganda</option>
+          <option value="Tanzania">Tanzania</option>
+          <option value="Rwanda">Rwanda</option>
+          <option value="Zambia">Zambia</option>
+          <option value="Zimbabwe">Zimbabwe</option>
+          <option value="Botswana">Botswana</option>
+          <option value="Namibia">Namibia</option>
+          <option value="United Kingdom">United Kingdom</option>
+          <option value="United States">United States</option>
+          <option value="Canada">Canada</option>
+          <option value="Other">Other</option>
+        </select>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <path d="m6 9 6 6 6-6"/>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <!-- WALLET / PAYOUT ACCOUNTS VIEW -->
+  <main class="sm-wallet-view" id="smWalletView">
+    <button class="sm-back" id="smWalletBack" aria-label="Back">‹</button>
+
+    <h1 class="sm-payout-heading">Payout accounts</h1>
+    <p class="sm-payout-subtitle">Where your withdrawals are sent.</p>
+
+    <section class="sm-empty" id="smNoAccount">
+      <div class="sm-empty-icon">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 23 32 9l24 14H8Z"/>
+          <path d="M13 27h38M15 27v25M25 27v25M39 27v25M49 27v25M9 54h46"/>
+        </svg>
+      </div>
+      <h3>No payout account yet</h3>
+      <p>Add an account to receive your withdrawals.</p>
+      <button class="sm-primary" id="smAddAccount"><span class="plus">＋</span>Add account</button>
+    </section>
+
+    <section class="sm-saved-account" id="smSavedAccount">
+      <div class="sm-bank-top">
+        <div class="sm-bank-logo" id="smSavedLogo"></div>
+        <div class="sm-bank-info">
+          <strong id="smSavedBank">Bank name</strong>
+          <span id="smSavedName">Account name</span>
+        </div>
+        <button class="sm-edit" id="smEditAccount" aria-label="Edit payout account">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="m14 5 5 5M4 20l4.5-1 11-11a2.1 2.1 0 0 0-3-3l-11 11L4 20Z"/>
+          </svg>
+        </button>
+      </div>
+      <div class="sm-account-number">
+        Account number
+        <strong id="smSavedNumber">00000000000</strong>
+      </div>
+    </section>
+
+    <section class="sm-bank-form" id="smBankForm">
+      <h2 class="sm-form-title" id="smBankFormTitle">Add payout account</h2>
+
+      <div class="sm-field">
+        <label class="sm-label" for="smAccountNumber">Account number</label>
+        <div class="sm-input-wrap">
+          <input id="smAccountNumber" type="text" inputmode="numeric" maxlength="11" placeholder="Enter 11-digit account number">
+        </div>
+      </div>
+
+      <div class="sm-field">
+        <label class="sm-label" for="smAccountName">Account name</label>
+        <div class="sm-input-wrap">
+          <input id="smAccountName" type="text" placeholder="Enter account name">
+        </div>
+      </div>
+
+      <div class="sm-field">
+        <label class="sm-label">Select bank</label>
+        <div class="sm-bank-picker">
+          <button class="sm-bank-trigger" id="smBankTrigger" type="button">
+            <div class="sm-bank-logo" id="smSelectedLogo"></div>
+            <span id="smSelectedBank">Choose your bank</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="m6 9 6 6 6-6"/>
+            </svg>
+          </button>
+          <div class="sm-bank-menu" id="smBankMenu">
+            <input class="sm-bank-search" id="smBankSearch" type="search" placeholder="Search banks..." autocomplete="off">
+            <div id="smBankOptions"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sm-error" id="smBankError"></div>
+
+      <div class="sm-form-actions">
+        <button class="sm-cancel" id="smCancelBank" type="button">Cancel</button>
+        <button class="sm-primary" id="smSaveBank" type="button">Save account</button>
+      </div>
+    </section>
+  </main>
+
+</div>
+
+<div class="sm-toast" id="smToast"></div>
+
+<script>
+(function(){
+"use strict";
+
+if(window.StatusMintProfileV1) return;
+window.StatusMintProfileV1 = true;
+
+const $ = id => document.getElementById(id);
+
+const KEY = {
+  profile:"statusmint_profile_v1",
+  total:"statusmint_total_balance_v1",
+  deposit:"statusmint_deposit_balance_v1",
+  sales:"statusmint_referral_earnings_v1",
+  payout:"statusmint_payout_account_v1",
+  country:"statusmint_country_v1"
+};
+
+const BANKS = [
+  ["Access Bank","accessbankplc.com"],
+  ["Access Bank (Diamond)","accessbankplc.com"],
+  ["Citibank Nigeria","citigroup.com"],
+  ["Ecobank Nigeria","ecobank.com"],
+  ["Fidelity Bank","fidelitybank.ng"],
+  ["First Bank of Nigeria","firstbanknigeria.com"],
+  ["First City Monument Bank (FCMB)","fcmb.com"],
+  ["Globus Bank","globusbank.com"],
+  ["Guaranty Trust Bank (GTBank)","gtbank.com"],
+  ["Heritage Bank","heritagebankplc.com"],
+  ["Jaiz Bank","jaizbankplc.com"],
+  ["Keystone Bank","keystonebankng.com"],
+  ["Lotus Bank","lotusbank.com"],
+  ["Moniepoint MFB","moniepoint.com"],
+  ["Optim​us Bank","optimusbank.com"],
+  ["Parallex Bank","parallexbank.com"],
+  ["Polaris Bank","polarisbanklimited.com"],
+  ["PremiumTrust Bank","premiumtrustbank.com"],
+  ["Providus Bank","providusbank.com"],
+  ["Signature Bank","signaturebankng.com"],
+  ["Stanbic IBTC Bank","stanbicibtcbank.com"],
+  ["Standard Chartered Bank","sc.com"],
+  ["Sterling Bank","sterling.ng"],
+  ["SunTrust Bank","suntrustng.com"],
+  ["TAJBank","tajbank.com"],
+  ["Titan Trust Bank","titantrustbank.com"],
+  ["Union Bank of Nigeria","unionbankng.com"],
+  ["United Bank for Africa (UBA)","ubagroup.com"],
+  ["Unity Bank","unitybankng.com"],
+  ["Wema Bank","wemabank.com"],
+  ["Zenith Bank","zenithbank.com"],
+  ["Kuda Microfinance Bank","kuda.com"],
+  ["OPay","opayweb.com"],
+  ["PalmPay","palmpay.com"],
+  ["VFD Microfinance Bank","vfdbank.com"],
+  ["Sparkle Microfinance Bank","sparkle.ng"],
+  ["Carbon","getcarbon.co"],
+  ["FairMoney Microfinance Bank","fairmoney.io"],
+  ["LAPO Microfinance Bank","lapo-nigeria.org"],
+  ["AB Microfinance Bank","ab-mfbnigeria.com"]
+];
+
+let selectedBank = "";
+let toastTimer = null;
+
+function read(key,fallback){
+  try{
+    const value=localStorage.getItem(key);
+    return value===null?fallback:JSON.parse(value);
+  }catch(e){return fallback}
+}
+function write(key,value){
+  localStorage.setItem(key,JSON.stringify(value));
+}
+function profile(){
+  return read(KEY.profile,{}) || {};
+}
+function money(value){
+  const n=Number(value)||0;
+  return "NGN "+n.toLocaleString("en-NG",{maximumFractionDigits:2});
+}
+function balance(){
+  const total=Number(read(KEY.total,read(KEY.deposit,0)))||0;
+  const sales=Number(read(KEY.sales,0))||0;
+  return total+sales;
+}
+function showToast(message){
+  const el=$("smToast");
+  el.textContent=message;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>el.classList.remove("show"),2400);
+}
+function logoHTML(domain,name){
+  const initials=(name||"BK").replace(/[^A-Za-z]/g,"").slice(0,2).toUpperCase()||"BK";
+  return '<img src="https://logo.clearbit.com/'+encodeURIComponent(domain)+'?size=96" alt="" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'grid\'"><span class="bank-fallback" style="display:none">'+initials+'</span>';
+}
+function setLogo(container,bankName){
+  const bank=BANKS.find(b=>b[0]===bankName);
+  if(!bank){container.innerHTML="";return}
+  container.innerHTML=logoHTML(bank[1],bank[0]);
+}
+
+function loadProfile(){
+  const p=profile();
+  $("smFullName").value=p.fullName||p.name||"";
+  $("smEmail").value=p.email||"";
+  $("smPhone").value=String(p.phone||"").replace(/\D/g,"").slice(0,11);
+
+  const first=(p.fullName||p.name||"").trim().split(/\s+/)[0];
+  $("smGreeting").textContent=first ? first+" ❤️" : "Your profile";
+
+  const country=read(KEY.country,p.country||"Nigeria");
+  $("smCountry").value=country;
+  if(!$("smCountry").value)$("smCountry").value="Nigeria";
+
+  refreshBalance();
+}
+function refreshBalance(){
+  $("smBalance").textContent=money(balance());
+}
+function saveProfile(){
+  const phone=$("smPhone").value.replace(/\D/g,"");
+  if(phone.length!==11){
+    showToast("Enter a valid 11-digit phone number.");
+    return;
+  }
+  const p=profile();
+  p.phone=phone;
+  p.country=$("smCountry").value;
+  write(KEY.profile,p);
+  write(KEY.country,$("smCountry").value);
+  showToast("Profile updated successfully.");
+}
+function saveCountry(){
+  const country=$("smCountry").value;
+  write(KEY.country,country);
+  const p=profile();
+  p.country=country;
+  write(KEY.profile,p);
+  showToast("Country updated.");
+}
+
+function getPayout(){
+  return read(KEY.payout,null);
+}
+function renderPayout(){
+  const account=getPayout();
+  const empty=$("smNoAccount");
+  const saved=$("smSavedAccount");
+  const form=$("smBankForm");
+
+  if(account && account.bank && account.number){
+    empty.style.display="none";
+    saved.style.display="block";
+    $("smSavedBank").textContent=account.bank;
+    $("smSavedName").textContent=account.name;
+    $("smSavedNumber").textContent=account.number;
+    setLogo($("smSavedLogo"),account.bank);
+    form.classList.remove("active");
+  }else{
+    empty.style.display="flex";
+    saved.style.display="none";
+    form.classList.remove("active");
+  }
+}
+function openWallet(){
+  $("smProfileView").classList.add("hidden");
+  $("smWalletView").classList.add("active");
+  renderPayout();
+  window.scrollTo({top:0,behavior:"instant"});
+}
+function openProfile(){
+  $("smWalletView").classList.remove("active");
+  $("smProfileView").classList.remove("hidden");
+  refreshBalance();
+  window.scrollTo({top:0,behavior:"instant"});
+}
+function openBankForm(edit){
+  const account=edit?getPayout():null;
+  $("smBankFormTitle").textContent=edit?"Edit payout account":"Add payout account";
+  $("smAccountNumber").value=account?.number||"";
+  $("smAccountName").value=account?.name||"";
+  selectedBank=account?.bank||"";
+  updateSelectedBank();
+  $("smBankError").style.display="none";
+  $("smBankForm").classList.add("active");
+  $("smNoAccount").style.display="none";
+  $("smSavedAccount").style.display="none";
+  $("smBankMenu").classList.remove("open");
+  $("smBankSearch").value="";
+  renderBankOptions("");
+}
+function cancelBankForm(){
+  $("smBankForm").classList.remove("active");
+  $("smBankMenu").classList.remove("open");
+  renderPayout();
+}
+function updateSelectedBank(){
+  $("smSelectedBank").textContent=selectedBank||"Choose your bank";
+  setLogo($("smSelectedLogo"),selectedBank);
+}
+function renderBankOptions(query){
+  const holder=$("smBankOptions");
+  holder.innerHTML="";
+  const q=(query||"").toLowerCase();
+  const matches=BANKS.filter(b=>b[0].toLowerCase().includes(q));
+  if(!matches.length){
+    holder.innerHTML='<div style="padding:15px;text-align:center;color:#777;font-size:13px">No bank found</div>';
+    return;
+  }
+  matches.forEach(bank=>{
+    const button=document.createElement("button");
+    button.type="button";
+    button.className="sm-bank-option";
+    button.innerHTML='<div class="sm-bank-logo">'+logoHTML(bank[1],bank[0])+'</div><span></span>';
+    button.querySelector("span").textContent=bank[0];
+    button.addEventListener("click",()=>{
+      selectedBank=bank[0];
+      updateSelectedBank();
+      $("smBankMenu").classList.remove("open");
+    });
+    holder.appendChild(button);
+  });
+}
+function saveBank(){
+  const number=$("smAccountNumber").value.replace(/\D/g,"");
+  const name=$("smAccountName").value.trim();
+  const error=$("smBankError");
+
+  let message="";
+  if(number.length!==11) message="Account number must contain exactly 11 digits.";
+  else if(name.length<3) message="Enter the account name.";
+  else if(!selectedBank) message="Select your bank.";
+
+  if(message){
+    error.textContent=message;
+    error.style.display="block";
+    return;
+  }
+
+  write(KEY.payout,{
+    number:number,
+    name:name,
+    bank:selectedBank
+  });
+
+  error.style.display="none";
+  $("smBankForm").classList.remove("active");
+  renderPayout();
+  showToast("Payout account saved.");
+}
+
+/* Navigation */
+$("smOpenWallet").addEventListener("click",openWallet);
+$("smAddAccount").addEventListener("click",()=>openBankForm(false));
+$("smEditAccount").addEventListener("click",()=>openBankForm(true));
+$("smWalletBack").addEventListener("click",openProfile);
+$("smHeaderBack").addEventListener("click",()=>{
+  if($("smWalletView").classList.contains("active")) openProfile();
+  else location.href="./dashboard.html";
+});
+$("smCancelBank").addEventListener("click",cancelBankForm);
+$("smSaveBank").addEventListener("click",saveBank);
+
+$("smSaveProfile").addEventListener("click",saveProfile);
+$("smCountry").addEventListener("change",saveCountry);
+
+$("smPhone").addEventListener("input",e=>{
+  e.target.value=e.target.value.replace(/\D/g,"").slice(0,11);
+});
+$("smAccountNumber").addEventListener("input",e=>{
+  e.target.value=e.target.value.replace(/\D/g,"").slice(0,11);
+});
+
+$("smBankTrigger").addEventListener("click",()=>{
+  $("smBankMenu").classList.toggle("open");
+  if($("smBankMenu").classList.contains("open")){
+    $("smBankSearch").value="";
+    renderBankOptions("");
+  }
+});
+$("smBankSearch").addEventListener("input",e=>renderBankOptions(e.target.value));
+
+document.addEventListener("click",e=>{
+  if(!e.target.closest(".sm-bank-picker")){
+    $("smBankMenu").classList.remove("open");
+  }
+});
+
+/* Keep the footer wallet/profile navigation working on this page. */
+window.addEventListener("statusmint:navigate",e=>{
+  const target=e.detail?.target;
+  if(target==="wallet")openWallet();
+  if(target==="profile")openProfile();
+  if(target==="home")location.href="./dashboard.html";
+  if(target==="status")location.href="./status.html";
+});
+
+/* Refresh when dashboard balance changes in the same tab. */
+[
+  "statusmint:balance-updated",
+  "statusmint:earnings-updated",
+  "statusmint:status-earned",
+  "storage"
+].forEach(eventName=>{
+  window.addEventListener(eventName,refreshBalance);
+});
+
+window.addEventListener("pageshow",()=>{
+  loadProfile();
+  renderPayout();
+});
+
+loadProfile();
+renderPayout();
+renderBankOptions("");
+})();
+</script>
+
+<script src="./footer.js" defer></script>
+</body>
+</html>
