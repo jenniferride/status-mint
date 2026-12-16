@@ -207,6 +207,7 @@ main{padding:22px 20px 28px}
  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 </style>
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css">
 </head>
 
 <body>
@@ -242,11 +243,8 @@ main{padding:22px 20px 28px}
 </header>
 
 <main>
-
-<!-- MEMBERSHIP ACTIVATION GATE -->
 <section id="membershipView">
   <h1 class="page-title">Membership Upgrade</h1>
-
   <article class="plan-card">
     <div class="plan-top">
       <div class="plan-symbol"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.7 6.3.9-4.55 4.45 1.08 6.28L12 17.15l-5.63 2.98 1.08-6.28L2.9 9.4l6.3-.9L12 2.8Z"/></svg></div>
@@ -262,7 +260,6 @@ main{padding:22px 20px 28px}
     </ul>
     <button class="plan-cta" type="button" data-plan="lite">Get started now</button>
   </article>
-
   <article class="plan-card">
     <div class="plan-top">
       <div class="plan-symbol"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.7 6.3.9-4.55 4.45 1.08 6.28L12 17.15l-5.63 2.98 1.08-6.28L2.9 9.4l6.3-.9L12 2.8Z"/></svg></div>
@@ -280,7 +277,6 @@ main{padding:22px 20px 28px}
   </article>
 </section>
 
-<!-- PAYMENT CHECKOUT -->
 <section id="paymentView" class="page-hidden">
   <div class="payment-head">
     <button class="back-button" id="paymentBack" type="button" aria-label="Go back">
@@ -294,7 +290,6 @@ main{padding:22px 20px 28px}
     <small id="paymentPlanLabel">STATUSMINT</small>
     <strong id="paymentAmount">₦0</strong>
   </div>
-
   <div id="amountSelection">
     <div class="section-divider"></div>
     <p class="muted-heading">Choose membership amount</p>
@@ -305,28 +300,12 @@ main{padding:22px 20px 28px}
     <button class="primary-button" id="generateDetails" type="button" style="margin-top:22px">Continue</button>
     <p class="inline-error" id="amountError">Please select a membership amount first.</p>
   </div>
-
   <div id="paymentDetails" class="page-hidden">
     <div class="section-divider"></div>
     <p class="muted-heading">Or pay with bank transfer</p>
-    <div class="account-box">
-      <div class="account-row">
-        <div><div class="account-label">BANK</div><div class="account-value">Paga</div></div>
-        <span class="verified">✓ Placeholder</span>
-      </div>
-    </div>
-    <div class="account-box">
-      <div class="account-row">
-        <div><div class="account-label">ACCOUNT NUMBER</div><div class="account-value" id="accountNumber">0000000000</div></div>
-        <button class="account-copy" type="button" data-copy="accountNumber">▢ Copy</button>
-      </div>
-    </div>
-    <div class="account-box">
-      <div class="account-row">
-        <div><div class="account-label">ACCOUNT NAME</div><div class="account-value">STATUSMINT PLACEHOLDER</div></div>
-        <span class="verified">✓ Placeholder</span>
-      </div>
-    </div>
+    <div class="account-box"><div class="account-row"><div><div class="account-label">BANK</div><div class="account-value">Paga</div></div><span class="verified">✓ Placeholder</span></div></div>
+    <div class="account-box"><div class="account-row"><div><div class="account-label">ACCOUNT NUMBER</div><div class="account-value" id="accountNumber">0000000000</div></div><button class="account-copy" type="button" data-copy="accountNumber">▢ Copy</button></div></div>
+    <div class="account-box"><div class="account-row"><div><div class="account-label">ACCOUNT NAME</div><div class="account-value">STATUSMINT PLACEHOLDER</div></div><span class="verified">✓ Placeholder</span></div></div>
     <div class="instructions">
       <h3>Steps</h3>
       <div class="steps">
@@ -345,15 +324,10 @@ main{padding:22px 20px 28px}
   <div class="fetch-screen"><div class="spinner"></div><p>Fetching details…</p></div>
 </section>
 
-<!-- DASHBOARD HOME -->
 <section id="homeView" class="page-hidden">
-
-  <!-- Membership status replaces the old welcome container -->
   <div class="membership-status">
     <div class="membership-left">
-      <div class="membership-mark">
-        <svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </div>
+      <div class="membership-mark"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div>
         <div class="membership-caption">MEMBERSHIP STATUS</div>
         <div class="membership-plan" id="homePlanName">Mint Lite</div>
@@ -363,25 +337,20 @@ main{padding:22px 20px 28px}
     <span class="membership-badge" id="membershipBadge">ACTIVE</span>
   </div>
 
-  <!-- Two balance views inside one Mastercard-style card -->
   <div class="wallet-shell">
     <div class="wallet-card">
       <div class="wallet-top">
         <div class="wallet-owner">
-          <div class="wallet-avatar">
-            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c.5-4 3.2-6 8-6s7.5 2 8 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          </div>
+          <div class="wallet-avatar"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c.5-4 3.2-6 8-6s7.5 2 8 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
           <span class="wallet-owner-name" id="walletUsername">STATUSMINT MEMBER</span>
         </div>
         <div class="mastercard" aria-label="Mastercard style icon"><span></span><span></span></div>
       </div>
-
       <div class="wallet-main">
         <div class="balance-type" id="balanceTypeLabel">Total Balance</div>
         <div class="balance-number" id="homeBalance">₦0.00</div>
         <div class="balance-subtitle" id="balanceSubtitle">Your available platform balance</div>
       </div>
-
       <div class="wallet-bottom">
         <span class="wallet-owner-label">STATUSMINT ACCOUNT</span>
         <div class="balance-switch" aria-label="Switch balance">
@@ -390,7 +359,6 @@ main{padding:22px 20px 28px}
         </div>
       </div>
     </div>
-
     <div class="wallet-actions">
       <button class="wallet-action" id="withdrawButton" type="button">
         <svg viewBox="0 0 24 24" fill="none"><path d="M3 7h16a2 2 0 0 1 2 2v10H5a2 2 0 0 1-2-2V7Zm0 0V5a2 2 0 0 1 2-2h13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z" stroke="currentColor" stroke-width="1.8"/></svg>
@@ -403,93 +371,53 @@ main{padding:22px 20px 28px}
     </div>
   </div>
 
-  <!-- Three shortcuts -->
   <div class="shortcut-grid">
     <button class="shortcut" id="statusShortcut" type="button">
-      <span class="shortcut-icon">
-        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      </span>
+      <span class="shortcut-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
       <span class="shortcut-label">Status</span>
     </button>
     <button class="shortcut" id="promoteShortcut" type="button">
-      <span class="shortcut-icon">
-        <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.3" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M15 15c3.5-.3 5.5 1.4 6 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-      </span>
+      <span class="shortcut-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.3" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M15 15c3.5-.3 5.5 1.4 6 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
       <span class="shortcut-label">Promote</span>
     </button>
     <button class="shortcut" id="supportShortcut" type="button">
-      <span class="shortcut-icon">
-        <svg viewBox="0 0 24 24" fill="none"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 13H3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2v-6H4Zm16 0h1a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2v-6h1ZM16 20c-1 1-2.2 1.5-4 1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      </span>
+      <span class="shortcut-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 13H3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2v-6H4Zm16 0h1a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2v-6h1ZM16 20c-1 1-2.2 1.5-4 1.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       <span class="shortcut-label">Support</span>
     </button>
   </div>
 
-  <!-- Referral link -->
   <div class="referral-link-card" id="referralLinkCard">
-    <div class="referral-icon">
-      <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.2" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M15 15c3.5-.3 5.5 1.4 6 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    </div>
-    <div class="referral-copy">
-      <small>Your referral link</small>
-      <div class="referral-url" id="referralUrl">Preparing your link…</div>
-    </div>
-    <button class="copy-referral" id="copyReferral" type="button" aria-label="Copy referral link">
-      <svg viewBox="0 0 24 24" fill="none"><rect x="8" y="8" width="12" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-    </button>
+    <div class="referral-icon"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="9" r="2.2" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M15 15c3.5-.3 5.5 1.4 6 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+    <div class="referral-copy"><small>Your referral link</small><div class="referral-url" id="referralUrl">Preparing your link…</div></div>
+    <button class="copy-referral" id="copyReferral" type="button" aria-label="Copy referral link"><svg viewBox="0 0 24 24" fill="none"><rect x="8" y="8" width="12" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
   </div>
 
-  <!-- Promotional banner -->
   <div class="promo-banner" id="promoBanner">
     <div class="promo-copy">
       <div class="promo-kicker">STATUSMINT COMMUNITY</div>
       <div class="promo-title">Grow your network.<br>Grow your rewards.</div>
       <div class="promo-description">Invite friends to STATUSMINT and build your referral network.</div>
     </div>
-    <div class="promo-decor">
-      <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="9" r="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M15 15c3.5-.3 5.5 1.4 6 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
-    </div>
+    <div class="promo-decor"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="9" r="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M15 15c3.5-.3 5.5 1.4 6 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
   </div>
 
-  <!-- Referral overview -->
   <div id="referralOverview">
-    <div class="overview-heading">
-      <h2>Referral overview</h2>
-      <span class="overview-period">All time⌄</span>
-    </div>
+    <div class="overview-heading"><h2>Referral overview</h2><span class="overview-period">All time⌄</span></div>
     <div class="overview-card">
       <div class="overview-top">
-        <div>
-          <small>Total referral earnings</small>
-          <div class="overview-total" id="overviewEarnings">₦0.00</div>
-        </div>
-        <div class="overview-wallet">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M3 7h16a2 2 0 0 1 2 2v10H5a2 2 0 0 1-2-2V7Zm0 0V5a2 2 0 0 1 2-2h13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z" stroke="currentColor" stroke-width="1.8"/></svg>
-        </div>
+        <div><small>Total referral earnings</small><div class="overview-total" id="overviewEarnings">₦0.00</div></div>
+        <div class="overview-wallet"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7h16a2 2 0 0 1 2 2v10H5a2 2 0 0 1-2-2V7Zm0 0V5a2 2 0 0 1 2-2h13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z" stroke="currentColor" stroke-width="1.8"/></svg></div>
       </div>
       <div class="overview-today">Today: <strong id="todayEarnings">+₦0.00</strong></div>
       <div class="overview-divider"></div>
       <div class="overview-stats">
-        <div class="overview-stat">
-          <svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M16 5a3 3 0 0 1 0 6m2 4c2 .5 3 2 3 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <strong id="friendsJoined">0</strong>
-          <span>Friends joined</span>
-        </div>
-        <div class="overview-stat">
-          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="m8 12 2.5 2.5L16 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <strong id="qualifiedReferrals">0</strong>
-          <span>Qualified</span>
-        </div>
-        <div class="overview-stat">
-          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
-          <strong id="pendingReferrals">0</strong>
-          <span>Pending</span>
-        </div>
+        <div class="overview-stat"><svg viewBox="0 0 24 24" fill="none"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.8"/><path d="M3 20c.3-3.5 2.2-5.3 6-5.3s5.7 1.8 6 5.3M16 5a3 3 0 0 1 0 6m2 4c2 .5 3 2 3 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><strong id="friendsJoined">0</strong><span>Friends joined</span></div>
+        <div class="overview-stat"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="m8 12 2.5 2.5L16 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><strong id="qualifiedReferrals">0</strong><span>Qualified</span></div>
+        <div class="overview-stat"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><strong id="pendingReferrals">0</strong><span>Pending</span></div>
       </div>
     </div>
   </div>
 </section>
-
 </main>
 </div>
 
@@ -502,11 +430,9 @@ main{padding:22px 20px 28px}
 if(window.StatusMintDashboardV2)return;
 window.StatusMintDashboardV2=true;
 
-/* CONFIGURATION */
 const SUPPORT_URL="https://example.com";
 const PROMO_IMAGE_URL="";
 
-/* STORAGE */
 const PROFILE_KEY="statusmint_profile_v1";
 const ACTIVATION_KEY="statusmint_activation_v1";
 const THEME_KEY="statusmint_theme_v1";
@@ -558,9 +484,7 @@ function applyTheme(theme){
   $("themeToggle").setAttribute("aria-label",theme==="dark"?"Switch to light theme":"Switch to dark theme");
   document.querySelector('meta[name="theme-color"]').content=theme==="dark"?"#171717":"#F6F4F1";
 }
-function getSalesBalance(){
-  return Number(localStorage.getItem(SALES_BALANCE_KEY)||0);
-}
+function getSalesBalance(){return Number(localStorage.getItem(SALES_BALANCE_KEY)||0);}
 function getTotalBalance(){
   const saved=localStorage.getItem(TOTAL_BALANCE_KEY);
   if(saved!==null)return Number(saved||0);
@@ -655,18 +579,27 @@ function activate(){
   setView("homeView");
   window.dispatchEvent(new CustomEvent("statusmint:activated",{detail:{plan,amount:selectedAmount}}));
 }
+
+/* PAGE NAVIGATION: SEPARATE HTML FILES */
 function navigate(target){
   if(!isActivated()){
     setView("membershipView");
     return;
   }
-  if(target==="home")setView("homeView");
-  else if(target==="status"){
-    window.dispatchEvent(new CustomEvent("statusmint:open-status"));
-  }else if(target==="profile"){
-    window.dispatchEvent(new CustomEvent("statusmint:open-profile"));
-  }else if(target==="withdraw"){
-    window.dispatchEvent(new CustomEvent("statusmint:navigate",{detail:{target:"withdraw"}}));
+
+  const destinations={
+    home:"./dashboard.html",
+    status:"./status.html",
+    profile:"./profile.html"
+  };
+
+  if(destinations[target]){
+    window.location.href=destinations[target];
+    return;
+  }
+
+  if(target==="withdraw"){
+    window.dispatchEvent(new CustomEvent("statusmint:open-withdraw"));
   }else if(target==="promote"){
     $("referralOverview").scrollIntoView({behavior:"smooth",block:"start"});
   }
@@ -745,14 +678,14 @@ $("copyReferral").addEventListener("click",async()=>{
   showToast("Referral link copied");
 });
 
-/* SHARED PAGE EVENTS */
+/* FOOTER NAVIGATION */
 window.addEventListener("statusmint:navigate",event=>{
   const target=event.detail&&event.detail.target;
-  if(target==="home")navigate("home");
-  else if(target==="status")navigate("status");
-  else if(target==="profile")navigate("profile");
-  else if(target==="withdraw")navigate("withdraw");
+  if(["home","status","profile","withdraw","promote"].includes(target)){
+    navigate(target);
+  }
 });
+
 window.addEventListener("statusmint:balance-updated",renderBalance);
 window.addEventListener("statusmint:referral-updated",renderReferralOverview);
 window.addEventListener("storage",event=>{
