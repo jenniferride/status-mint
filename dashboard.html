@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F4F1">
+<title>STATUSMINT — Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --paper:#F6F4F1; --stone:#E4DED2; --coral:#F95C4B; --black:#000000;
+  --muted:#77736D; --white:#FFFFFF; --surface:#FFFFFF; --input:#F0EDE7;
+  --border:#E5DFD6; --shadow:0 8px 24px rgba(0,0,0,.055);
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#171717; --stone:#292929; --coral:#F95C4B; --black:#FFFFFF;
+  --muted:#A5A5AA; --white:#FFFFFF; --surface:#202020; --input:#292929;
+  --border:#383838; --shadow:0 8px 24px rgba(0,0,0,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{min-height:100%;background:var(--paper)}
+body{min-height:100vh;background:var(--paper);color:var(--black);font-family:'Poppins',sans-serif;letter-spacing:-.5px;-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid rgba(249,92,75,.3);outline-offset:3px}
+.app{width:100%;max-width:520px;min-height:100vh;margin:0 auto;padding-bottom:112px;overflow:hidden;background:var(--paper)}
+.header{height:78px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--border);background:var(--paper)}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}
+.brand-logo{width:43px;height:43px;border-radius:14px;background:var(--coral);display:grid;place-items:center;flex-shrink:0;box-shadow:0 4px 12px rgba(249,92,75,.14)}
+.brand-logo svg{width:27px;height:27px}
+.brand-name{font-size:19px;font-weight:800;letter-spacing:-1px;line-height:1.15}
+.brand-tagline{font-size:9px;font-weight:500;color:var(--muted);letter-spacing:.2px;margin-top:3px}
+.header-actions{display:flex;align-items:center;gap:10px}
+.icon-button{width:43px;height:43px;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--black);display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.035);transition:transform .2s,background .2s}
+.icon-button:active{transform:scale(.94)}
+.icon-button svg{width:21px;height:21px}
+.avatar-button{background:rgba(249,92,75,.12);border-color:transparent;color:var(--coral)}
+.avatar-button svg{width:25px;height:25px}
+main{padding:24px 20px 24px}
+.page-title{font-size:25px;font-weight:800;letter-spacing:-1.1px;line-height:1.25;margin:4px 0 25px}
+.balance-card{min-height:142px;border-radius:28px;background:#111;color:#fff;padding:22px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;overflow:hidden;box-shadow:var(--shadow);margin-bottom:24px}
+.balance-card:before,.balance-card:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.09);border-radius:50%;pointer-events:none}
+.balance-card:before{width:220px;height:220px;right:-70px;top:-65px}
+.balance-card:after{width:165px;height:165px;right:-40px;top:-38px}
+.balance-info,.add-money{position:relative;z-index:1}
+.balance-label{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:500;color:#F4F4F4}
+.balance-icon{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center}
+.balance-icon svg{width:20px;height:20px}
+.balance-amount{font-size:32px;font-weight:800;letter-spacing:-1.4px;margin-top:12px;line-height:1}
+.add-money{border:0;border-radius:35px;background:var(--coral);color:#fff;padding:13px 18px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 5px 12px rgba(249,92,75,.16);transition:transform .2s}
+.add-money:active{transform:scale(.96)}
+.plan-card{background:var(--surface);border:1px solid var(--border);border-radius:28px;padding:22px 20px 19px;margin-bottom:17px;box-shadow:var(--shadow);animation:rise .35s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.plan-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.plan-symbol{width:54px;height:54px;border-radius:16px;background:rgba(249,92,75,.11);display:grid;place-items:center;color:var(--coral)}
+.plan-symbol svg{width:26px;height:26px}
+.plan-price{text-align:right}
+.plan-price strong{display:block;color:var(--coral);font-size:26px;line-height:1.15;font-weight:800;letter-spacing:-1.2px}
+.plan-price span{font-size:11px;color:var(--muted);font-weight:500}
+.plan-name{font-size:23px;font-weight:800;letter-spacing:-1px;margin-top:16px;line-height:1.25}
+.plan-subtitle{font-size:13px;color:var(--muted);font-weight:500;margin-top:3px}
+.benefits{list-style:none;display:grid;gap:13px;margin:21px 0 22px}
+.benefits li{display:flex;align-items:center;gap:11px;font-size:13px;font-weight:600;line-height:1.45}
+.benefit-icon{width:37px;height:37px;flex-shrink:0;border-radius:12px;background:var(--input);color:var(--black);display:grid;place-items:center}
+.benefit-icon svg{width:20px;height:20px}
+.plan-cta,.primary-button{width:100%;min-height:52px;border:0;border-radius:36px;background:var(--coral);color:#fff;font-size:14px;font-weight:750;letter-spacing:-.3px;box-shadow:0 6px 14px rgba(249,92,75,.17);transition:transform .2s,opacity .2s}
+.plan-cta:active,.primary-button:active{transform:scale(.985)}
+.plan-cta:disabled,.primary-button:disabled{opacity:.65;cursor:wait}
+.active-card{border-color:rgba(249,92,75,.35)}
+.active-label{display:inline-flex;align-items:center;gap:6px;color:var(--coral);font-size:11px;font-weight:700;margin-top:8px}
+.active-label svg{width:15px;height:15px}
+.status-panel{background:var(--surface);border:1px solid var(--border);border-radius:25px;padding:22px;box-shadow:var(--shadow)}
+.status-panel h2{font-size:20px;font-weight:800;letter-spacing:-.8px}
+.status-panel p{font-size:13px;color:var(--muted);line-height:1.7;margin-top:7px}
+.payment-head{display:flex;align-items:center;justify-content:center;position:relative;height:54px;margin:-3px 0 22px}
+.back-button{position:absolute;left:0;width:38px;height:38px;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--black);display:grid;place-items:center}
+.back-button svg{width:19px;height:19px}
+.payment-head h1{font-size:20px;font-weight:800;letter-spacing:-.6px}
+.payment-title{font-size:25px;font-weight:800;letter-spacing:-1px;margin:22px 0 27px}
+.payment-balance{border-radius:24px;background:var(--coral);color:#fff;padding:23px 20px;position:relative;overflow:hidden;min-height:150px;box-shadow:0 8px 20px rgba(249,92,75,.12)}
+.payment-balance:after{content:"";position:absolute;width:200px;height:200px;border:1px solid rgba(255,255,255,.14);border-radius:50%;right:-55px;top:-60px}
+.payment-balance small{font-size:13px;font-weight:500;position:relative;z-index:1}
+.payment-balance strong{display:block;font-size:32px;font-weight:800;letter-spacing:-1.2px;margin-top:10px;position:relative;z-index:1}
+.section-divider{height:1px;background:var(--border);margin:24px 0}
+.muted-heading{font-size:15px;font-weight:600;color:var(--muted);margin-bottom:15px}
+.amount-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.amount-option{min-height:62px;border:1.5px solid var(--border);border-radius:17px;background:var(--surface);color:var(--black);font-size:16px;font-weight:750;transition:border .2s,background .2s}
+.amount-option.selected{border-color:var(--coral);background:rgba(249,92,75,.09);color:var(--coral)}
+.account-box{border:1px solid var(--border);border-radius:20px;padding:17px;margin:14px 0;background:var(--surface)}
+.account-row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.account-label{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.4px}
+.account-value{font-size:17px;font-weight:800;letter-spacing:-.4px;margin-top:4px;overflow-wrap:anywhere}
+.account-copy{border:1px solid rgba(249,92,75,.35);border-radius:25px;background:rgba(249,92,75,.08);color:var(--coral);padding:9px 13px;font-size:11px;font-weight:750;white-space:nowrap}
+.verified{border:1px solid rgba(249,92,75,.3);border-radius:25px;background:rgba(249,92,75,.08);color:var(--coral);padding:8px 12px;font-size:11px;font-weight:750;white-space:nowrap}
+.instructions{border:1px solid var(--border);border-radius:20px;padding:16px;margin:17px 0;background:var(--surface)}
+.instructions h3{font-size:17px;font-weight:800;margin-bottom:9px}
+.steps{display:grid;gap:13px}
+.step{display:flex;align-items:flex-start;gap:11px;font-size:12px;line-height:1.55;color:var(--black)}
+.step-number{width:27px;height:27px;border:1px solid rgba(249,92,75,.35);border-radius:50%;display:grid;place-items:center;flex-shrink:0;color:var(--coral);font-size:11px;font-weight:800;background:rgba(249,92,75,.07)}
+.helper-text{font-size:12px;color:var(--muted);line-height:1.7;margin:15px 0}
+.notice{font-size:11px;color:var(--muted);line-height:1.6;margin-top:12px;text-align:center}
+.inline-error{font-size:12px;color:#E43E3E;margin-top:12px;display:none}
+.inline-error.show{display:block}
+.fetch-screen{min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:15px}
+.spinner{width:38px;height:38px;border:3px solid var(--border);border-top-color:var(--coral);border-radius:50%;animation:spin .8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fetch-screen p{font-size:14px;font-weight:650;color:var(--muted)}
+.page-hidden{display:none!important}
+@media(min-width:600px){body{padding:28px 15px}.app{min-height:calc(100vh - 56px);border-radius:25px;box-shadow:0 10px 50px rgba(0,0,0,.07)}}
+@media(max-width:360px){.header{padding:0 15px}.brand-name{font-size:17px}.header-actions{gap:7px}.icon-button{width:39px;height:39px}main{padding-left:15px;padding-right:15px}.balance-card{padding:19px 16px}.add-money{padding:12px 14px;font-size:12px}.plan-card{padding:19px 16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="header">
+    <div class="brand">
+      <div class="brand-logo" aria-label="STATUSMINT logo">
+        <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <path d="M9 12.5L20 6L31 12.5V27.5L20 34L9 27.5V12.5Z" stroke="white" stroke-width="2.3" stroke-linejoin="round"/>
+          <path d="M14 16H26M14 21H23M14 26H20" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="29" cy="27" r="3.5" fill="#000"/>
+          <circle cx="29" cy="27" r="1.5" fill="#F6F4F1"/>
+        </svg>
+      </div>
+      <div><div class="brand-name">STATUSMINT</div><div class="brand-tagline">YOUR MONEY. YOUR MOMENTUM.</div></div>
+    </div>
+    <div class="header-actions">
+      <button class="icon-button" id="themeToggle" type="button" aria-label="Switch theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+      <button class="icon-button avatar-button" id="profileShortcut" type="button" aria-label="Profile">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.4-4.4 3.8-7 8.5-7s8.1 2.6 8.5 7H3.5Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="membershipView">
+      <h1 class="page-title">Membership Upgrade</h1>
+
+      <div class="balance-card">
+        <div class="balance-info">
+          <div class="balance-label">
+            <span class="balance-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M3 7.5h16.5A1.5 1.5 0 0 1 21 9v10a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 19V5.5A1.5 1.5 0 0 1 4.5 4H18" stroke="white" stroke-width="1.7" stroke-linejoin="round"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z" fill="white"/><circle cx="16.5" cy="14" r=".8" fill="#111"/></svg></span>
+            Deposit Balance
+          </div>
+          <div class="balance-amount" id="depositBalance">₦0.00</div>
+        </div>
+        <button class="add-money" id="addMoneyButton" type="button">Add Money</button>
+      </div>
+
+      <article class="plan-card">
+        <div class="plan-top">
+          <div class="plan-symbol"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2.8 2.8 5.7 6.3.9-4.55 4.45 1.08 6.28L12 17.15l-5.63 2.98 1.08-6.28L2.9 9.4l6.3-.9L12 2.8Z"/></svg></div>
+          <div class="plan-price"><strong>₦3,700</strong><span>One-time fee</span></div>
+        </div>
+        <h2 class="plan-name">Mint Lite</h2>
+        <p class="plan-subtitle">Lifetime membership access</p>
+        <ul class="benefits">
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M7 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Instant Cashback</li>
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M19 5 5 19M7 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM17 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Up to ₦2,500 engagement commission</li>
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M5 7h14M5 17h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m8 4-3 3 3 3M16 14l3 3-3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>40% Bonus Lifts</li>
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>₦1,550 daily earnings</li>
+        </ul>
+        <button class="plan-cta" type="button" data-plan="lite">Get started now</button>
+      </article>
+
+      <article class="plan-card">
+        <div class="plan-top">
+          <div class="plan-symbol"><svg viewBox="0 0 24 24" fill="none"><path d="m12 2.8 2.8 5.7 6.3.9-4.55 4.45 1.08 6.28L12 17.15l-5.63 2.98 1.08-6.28L2.9 9.4l6.3-.9L12 2.8Z" fill="currentColor"/></svg></div>
+          <div class="plan-price"><strong>₦5,500</strong><span>One-time fee</span></div>
+        </div>
+        <h2 class="plan-name">Mint Pro</h2>
+        <p class="plan-subtitle">Premium lifetime membership</p>
+        <ul class="benefits">
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M3 9h18M7 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Instant Cashback</li>
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M19 5 5 19M7 8a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM17 20a2 2 0 1 0 0-4 2 2 0 0 0 0-4Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Up to ₦5,000 engagement commission</li>
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M5 7h14M5 17h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="m8 4-3 3 3 3M16 14l3 3-3 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>55% Bonus Lifts</li>
+          <li><span class="benefit-icon"><svg viewBox="0 0 24 24" fill="none"><path d="M12 3v18M7 8l5-5 5 5M7 16l5 5 5-5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>₦2,750 daily earnings</li>
+        </ul>
+        <button class="plan-cta" type="button" data-plan="pro">Get started now</button>
+      </article>
+    </section>
+
+    <section id="paymentView" class="page-hidden">
+      <div class="payment-head">
+        <button class="back-button" id="paymentBack" type="button" aria-label="Go back"><svg viewBox="0 0 24 24" fill="none"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <h1>Checkout</h1>
+      </div>
+      <h2 class="payment-title">Select Payment Method</h2>
+
+      <p class="muted-heading">Pay with Wallet</p>
+      <div class="payment-balance">
+        <small id="paymentPlanLabel">STATUSMINT</small>
+        <strong id="paymentAmount">₦0.00</strong>
+      </div>
+
+      <div id="amountSelection">
+        <div class="section-divider"></div>
+        <p class="muted-heading">Choose membership amount</p>
+        <div class="amount-options">
+          <button class="amount-option" type="button" data-amount="3700">Mint Lite<br>₦3,700</button>
+          <button class="amount-option" type="button" data-amount="5500">Mint Pro<br>₦5,500</button>
+        </div>
+        <button class="primary-button" id="generateDetails" type="button" style="margin-top:22px">Continue</button>
+        <p class="inline-error" id="amountError">Please select a membership amount first.</p>
+      </div>
+
+      <div id="paymentDetails" class="page-hidden">
+        <div class="section-divider"></div>
+        <p class="muted-heading">Or pay with bank transfer</p>
+
+        <div class="account-box">
+          <div class="account-row">
+            <div><div class="account-label">BANK</div><div class="account-value">Paga</div></div>
+            <span class="verified">✓ Placeholder</span>
+          </div>
+        </div>
+        <div class="account-box">
+          <div class="account-row">
+            <div><div class="account-label">ACCOUNT NUMBER</div><div class="account-value" id="accountNumber">0000000000</div></div>
+            <button class="account-copy" type="button" data-copy="accountNumber">▢ Copy</button>
+          </div>
+        </div>
+        <div class="account-box">
+          <div class="account-row">
+            <div><div class="account-label">ACCOUNT NAME</div><div class="account-value">STATUSMINT PLACEHOLDER</div></div>
+            <span class="verified">✓ Placeholder</span>
+          </div>
+        </div>
+
+        <div class="instructions">
+          <h3>Steps</h3>
+          <div class="steps">
+            <div class="step"><span class="step-number">1</span><span>Tap copy to copy the account number.</span></div>
+            <div class="step"><span class="step-number">2</span><span>Open your bank app and transfer exactly <strong id="instructionAmount">₦0</strong> to the account above.</span></div>
+            <div class="step"><span class="step-number">3</span><span>After making the transfer, tap the confirmation button below.</span></div>
+          </div>
+        </div>
+        <p class="helper-text">Copy the account details and make your payment. After payment, tap “I've made payment” to continue.</p>
+        <button class="primary-button" id="confirmPayment" type="button">I've made payment</button>
+        <p class="notice">Demo mode: payment details are placeholders. Confirmation activates this account locally for frontend testing only.</p>
+      </div>
+    </section>
+
+    <section id="fetchView" class="page-hidden">
+      <div class="fetch-screen"><div class="spinner"></div><p>Fetching details…</p></div>
+    </section>
+
+    <section id="homeView" class="page-hidden">
+      <h1 class="page-title">Dashboard</h1>
+      <div class="balance-card">
+        <div class="balance-info"><div class="balance-label">Membership status</div><div class="balance-amount" style="font-size:25px">Activated</div><div class="active-label"><svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Account active</div></div>
+      </div>
+      <div class="status-panel"><h2 id="welcomeName">Welcome to STATUSMINT</h2><p>Your membership is active. Your dashboard home is ready for the next build stage.</p></div>
+    </section>
+
+    <section id="statusView" class="page-hidden">
+      <h1 class="page-title">Status</h1>
+      <div class="status-panel"><h2>Status page</h2><p>This section will be built next. Your activated membership is ready.</p></div>
+    </section>
+
+    <section id="profileView" class="page-hidden">
+      <h1 class="page-title">My Profile</h1>
+      <div class="status-panel"><h2 id="profileName">STATUSMINT Member</h2><p id="profileEmail">Your account details will appear here.</p><p id="profileUsername"></p><div class="active-label">✓ Membership activated</div></div>
+    </section>
+  </main>
+</div>
+
+<script src="./footer.js" defer></script>
+<script>
+(function(){
+  "use strict";
+  if(window.StatusMintDashboardV1) return;
+  window.StatusMintDashboardV1 = true;
+
+  const PROFILE_KEY = "statusmint_profile_v1";
+  const ACTIVATION_KEY = "statusmint_activation_v1";
+  const THEME_KEY = "statusmint_theme_v1";
+  const DEPOSIT_KEY = "statusmint_deposit_balance_v1";
+
+  const $ = id => document.getElementById(id);
+  const views = ["membershipView","paymentView","fetchView","homeView","statusView","profileView"];
+  let selectedAmount = null;
+  let paymentSource = "topup";
+  let currentView = "membershipView";
+
+  function money(value){ return "₦" + Number(value || 0).toLocaleString("en-NG"); }
+  function profile(){ try{return JSON.parse(localStorage.getItem(PROFILE_KEY)||"{}");}catch(e){return {};} }
+  function activation(){ try{return JSON.parse(localStorage.getItem(ACTIVATION_KEY)||"null");}catch(e){return null;} }
+  function isActivated(){ return !!activation()?.active; }
+
+  function setView(id){
+    currentView = id;
+    views.forEach(view => $(view).classList.toggle("page-hidden", view !== id));
+    window.scrollTo({top:0,behavior:"smooth"});
+    if(window.StatusMintFooterSetActive) window.StatusMintFooterSetActive(id);
+  }
+
+  function applyTheme(theme){
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem(THEME_KEY,theme);
+    $("themeIcon").innerHTML = theme === "dark"
+      ? '<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'
+      : '<path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
+    document.querySelector('meta[name="theme-color"]').content = theme === "dark" ? "#171717" : "#F6F4F1";
+  }
+
+  function updateBalance(){
+    const balance = Number(localStorage.getItem(DEPOSIT_KEY)||0);
+    $("depositBalance").textContent = money(balance) + ".00";
+  }
+
+  function openPayment(amount, source){
+    paymentSource = source;
+    selectedAmount = amount || null;
+    $("amountSelection").classList.toggle("page-hidden",!!amount);
+    $("paymentDetails").classList.toggle("page-hidden",!amount);
+    $("amountError").classList.remove("show");
+    $("paymentAmount").textContent = amount ? money(amount) : "Select amount";
+    $("paymentPlanLabel").textContent = amount === 3700 ? "MINT LITE MEMBERSHIP" : amount === 5500 ? "MINT PRO MEMBERSHIP" : "ADD MONEY";
+    $("instructionAmount").textContent = amount ? money(amount) : "₦0";
+    document.querySelectorAll(".amount-option").forEach(btn => btn.classList.toggle("selected",Number(btn.dataset.amount)===amount));
+    setView("paymentView");
+  }
+
+  function choosePlan(plan){
+    const amount = plan === "pro" ? 5500 : 3700;
+    paymentSource = "membership";
+    setView("fetchView");
+    window.setTimeout(function(){ openPayment(amount,"membership"); },650);
+  }
+
+  function activate(){
+    const plan = selectedAmount === 5500 ? "Mint Pro" : "Mint Lite";
+    try{
+      localStorage.setItem(ACTIVATION_KEY,JSON.stringify({
+        active:true,
+        plan:plan,
+        amount:selectedAmount,
+        activatedAt:new Date().toISOString()
+      }));
+    }catch(e){
+      alert("Unable to save activation on this device. Please try again.");
+      return;
+    }
+    updateBalance();
+    showActivatedHome();
+    setView("homeView");
+    if(window.StatusMintFooterSetActive) window.StatusMintFooterSetActive("homeView");
+  }
+
+  function showActivatedHome(){
+    const p = profile();
+    $("welcomeName").textContent = p.fullName ? "Welcome, "+p.fullName.split(/\s+/)[0] : "Welcome to STATUSMINT";
+    $("profileName").textContent = p.fullName || "STATUSMINT Member";
+    $("profileEmail").textContent = p.email || "No email saved";
+    $("profileUsername").textContent = p.username ? "@"+p.username : "";
+  }
+
+  function navigate(target){
+    if(!isActivated()){
+      setView("membershipView");
+      return;
+    }
+    if(target === "home") setView("homeView");
+    else if(target === "status") setView("statusView");
+    else if(target === "profile") setView("profileView");
+  }
+
+  $("themeToggle").addEventListener("click",function(){
+    applyTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+  });
+  $("profileShortcut").addEventListener("click",function(){ navigate("profile"); });
+  $("addMoneyButton").addEventListener("click",function(){ openPayment(null,"topup"); });
+  $("paymentBack").addEventListener("click",function(){ setView(isActivated() ? "homeView" : "membershipView"); });
+
+  document.querySelectorAll("[data-plan]").forEach(btn => {
+    btn.addEventListener("click",function(){ choosePlan(btn.dataset.plan); });
+  });
+
+  document.querySelectorAll(".amount-option").forEach(btn => {
+    btn.addEventListener("click",function(){
+      selectedAmount = Number(btn.dataset.amount);
+      document.querySelectorAll(".amount-option").forEach(option => option.classList.toggle("selected",option===btn));
+      $("paymentAmount").textContent = money(selectedAmount);
+      $("paymentPlanLabel").textContent = selectedAmount===3700 ? "MINT LITE MEMBERSHIP" : "MINT PRO MEMBERSHIP";
+      $("amountError").classList.remove("show");
+    });
+  });
+
+  $("generateDetails").addEventListener("click",function(){
+    if(!selectedAmount){ $("amountError").classList.add("show"); return; }
+    $("amountSelection").classList.add("page-hidden");
+    $("paymentDetails").classList.remove("page-hidden");
+    $("instructionAmount").textContent = money(selectedAmount);
+  });
+
+  document.querySelectorAll("[data-copy]").forEach(btn => {
+    btn.addEventListener("click",async function(){
+      const value = $(btn.dataset.copy).textContent.trim();
+      try{
+        await navigator.clipboard.writeText(value);
+        btn.textContent = "Copied";
+        setTimeout(()=>btn.textContent="▢ Copy",1300);
+      }catch(e){
+        const temp=document.createElement("textarea");
+        temp.value=value;document.body.appendChild(temp);temp.select();
+        document.execCommand("copy");temp.remove();
+        btn.textContent="Copied";
+        setTimeout(()=>btn.textContent="▢ Copy",1300);
+      }
+    });
+  });
+
+  $("confirmPayment").addEventListener("click",activate);
+
+  window.addEventListener("statusmint:navigate",function(event){
+    navigate(event.detail && event.detail.target);
+  });
+
+  window.StatusMintNavigate = navigate;
+
+  const savedTheme = localStorage.getItem(THEME_KEY);
+  applyTheme(savedTheme === "dark" ? "dark" : "light");
+  updateBalance();
+
+  if(isActivated()){
+    showActivatedHome();
+    setView("homeView");
+  }else{
+    setView("membershipView");
+  }
+})();
+</script>
+</body>
+</html>
