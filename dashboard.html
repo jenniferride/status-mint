@@ -40,8 +40,8 @@ button:focus-visible{outline:3px solid rgba(249,92,75,.3);outline-offset:3px}
 .header-actions{display:flex;align-items:center;gap:10px}
 .icon-button{width:43px;height:43px;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--black);display:grid;place-items:center;box-shadow:0 2px 6px rgba(0,0,0,.035)}
 .icon-button svg{width:21px;height:21px}
-.avatar-button{background:rgba(249,92,75,.12);border-color:transparent;color:var(--coral)}
-.avatar-button svg{width:25px;height:25px}
+.menu-button{font-size:0}
+.menu-button svg{width:22px;height:22px}
 main{padding:22px 20px 28px}
 .page-title{font-size:25px;font-weight:800;letter-spacing:-1.1px;line-height:1.25;margin:4px 0 20px}
 .page-hidden{display:none!important}
@@ -97,9 +97,8 @@ main{padding:22px 20px 28px}
 .fetch-screen{min-height:55vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:15px}
 .spinner{width:38px;height:38px;border:3px solid var(--border);border-top-color:var(--coral);border-radius:50%;animation:spin .8s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-.fetch-screen p{font-size:14px;font-weight:650;color:var(--muted)}
 
-/* HOME: MEMBERSHIP STATUS */
+/* HOME */
 .membership-status{background:var(--surface);border:1px solid var(--border);border-radius:25px;padding:18px 19px;margin-bottom:17px;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:space-between;gap:12px}
 .membership-left{display:flex;align-items:center;gap:13px;min-width:0}
 .membership-mark{width:47px;height:47px;flex-shrink:0;border-radius:15px;background:rgba(249,92,75,.12);color:var(--coral);display:grid;place-items:center}
@@ -109,8 +108,6 @@ main{padding:22px 20px 28px}
 .membership-state{display:flex;align-items:center;gap:5px;color:#25A56A;font-size:10px;font-weight:700;margin-top:3px}
 .membership-state i{width:7px;height:7px;background:#25A56A;border-radius:50%}
 .membership-badge{font-size:10px;font-weight:750;color:var(--coral);background:rgba(249,92,75,.1);padding:8px 11px;border-radius:20px;white-space:nowrap}
-
-/* HOME: BALANCE CARD */
 .wallet-shell{background:#202020;border:1px solid #333;border-radius:31px;padding:12px;margin-bottom:17px;box-shadow:0 9px 25px rgba(0,0,0,.1)}
 .wallet-card{min-height:260px;border-radius:26px;padding:23px 20px 18px;color:#fff;background:linear-gradient(135deg,#171717 0%,#050505 75%,#202020 100%);position:relative;overflow:hidden}
 .wallet-card:before,.wallet-card:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.10);border-radius:50%;pointer-events:none}
@@ -139,16 +136,12 @@ main{padding:22px 20px 28px}
 .wallet-action svg{width:19px;height:19px}
 .wallet-action.upgrade{background:var(--coral);border-color:var(--coral)}
 .wallet-action:disabled{opacity:.4;cursor:not-allowed}
-
-/* HOME: SHORTCUTS */
 .shortcut-grid{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border:1px solid var(--border);border-radius:25px;padding:17px 9px;margin-bottom:17px;box-shadow:var(--shadow)}
 .shortcut{border:0;background:transparent;color:var(--black);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;min-width:0;padding:4px}
 .shortcut+.shortcut{border-left:1px solid var(--border)}
 .shortcut-icon{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:rgba(249,92,75,.10);color:var(--coral)}
 .shortcut-icon svg{width:25px;height:25px}
 .shortcut-label{font-size:12px;font-weight:650}
-
-/* HOME: REFERRAL LINK */
 .referral-link-card{background:var(--surface);border:1px solid var(--border);border-radius:26px;padding:14px;display:flex;align-items:center;gap:12px;margin-bottom:17px;box-shadow:var(--shadow)}
 .referral-icon{width:49px;height:49px;flex-shrink:0;border-radius:50%;background:rgba(249,92,75,.10);color:var(--coral);display:grid;place-items:center}
 .referral-icon svg{width:23px;height:23px}
@@ -157,8 +150,6 @@ main{padding:22px 20px 28px}
 .referral-url{font-size:12px;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:4px}
 .copy-referral{width:47px;height:47px;flex-shrink:0;border:0;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;box-shadow:0 5px 13px rgba(249,92,75,.2)}
 .copy-referral svg{width:21px;height:21px}
-
-/* HOME: PROMOTION */
 .promo-banner{height:145px;border-radius:25px;margin-bottom:18px;overflow:hidden;position:relative;background:linear-gradient(115deg,#171717 0%,#292020 57%,#F95C4B 150%);border:1px solid rgba(249,92,75,.3);display:flex;align-items:center;padding:18px 19px;color:#fff}
 .promo-banner:before{content:"";position:absolute;width:170px;height:170px;border-radius:50%;right:-44px;top:-78px;border:1px solid rgba(255,255,255,.18);box-shadow:0 0 0 14px rgba(255,255,255,.035),0 0 0 30px rgba(255,255,255,.025)}
 .promo-copy{position:relative;z-index:1;max-width:78%}
@@ -167,8 +158,6 @@ main{padding:22px 20px 28px}
 .promo-description{font-size:11px;line-height:1.5;margin-top:6px;color:#F1E8E6}
 .promo-decor{position:absolute;right:17px;bottom:15px;width:70px;height:70px;border-radius:50%;background:rgba(249,92,75,.22);display:grid;place-items:center;border:1px solid rgba(255,255,255,.18)}
 .promo-decor svg{width:37px;height:37px;color:#fff}
-
-/* HOME: REFERRAL OVERVIEW */
 .overview-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:5px 0 13px}
 .overview-heading h2{font-size:18px;font-weight:800;letter-spacing:-.7px}
 .overview-period{font-size:11px;color:var(--muted);font-weight:600}
@@ -187,8 +176,35 @@ main{padding:22px 20px 28px}
 .overview-stat:nth-child(3) svg{color:#E4A33E}
 .overview-stat strong{display:block;font-size:24px;line-height:1.2;font-weight:800;margin-top:4px}
 .overview-stat span{font-size:10px;color:var(--muted);display:block;margin-top:4px;white-space:nowrap}
-.toast{position:fixed;z-index:1000;left:50%;bottom:28px;transform:translate(-50%,15px);background:#202020;color:#fff;padding:11px 17px;border-radius:30px;font-size:12px;font-weight:650;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
+.toast{position:fixed;z-index:3000;left:50%;bottom:28px;transform:translate(-50%,15px);background:#202020;color:#fff;padding:11px 17px;border-radius:30px;font-size:12px;font-weight:650;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
 .toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* RIGHT-SIDE DRAWER */
+.drawer-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.48);z-index:2000;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.drawer-backdrop.open{opacity:1;visibility:visible}
+.drawer{position:absolute;right:0;top:0;width:min(390px,88vw);height:100%;height:100dvh;background:var(--paper);color:var(--black);padding:env(safe-area-inset-top) 20px calc(25px + env(safe-area-inset-bottom));overflow-y:auto;transform:translateX(100%);transition:transform .28s ease;display:flex;flex-direction:column}
+.drawer-backdrop.open .drawer{transform:translateX(0)}
+.drawer-top{display:flex;justify-content:flex-end;padding-top:30px;margin-bottom:25px}
+.drawer-close{width:39px;height:39px;border:1px solid var(--border);background:var(--surface);color:var(--black);border-radius:50%;display:grid;place-items:center}
+.drawer-close svg{width:20px;height:20px}
+.drawer-profile{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:17px 14px;display:flex;align-items:center;gap:12px;box-shadow:var(--shadow);margin-bottom:25px}
+.drawer-avatar{width:46px;height:46px;flex-shrink:0;border-radius:50%;background:rgba(249,92,75,.13);color:var(--coral);display:grid;place-items:center}
+.drawer-avatar svg{width:25px;height:25px}
+.drawer-profile-info{flex:1;min-width:0}
+.drawer-username{font-size:13px;font-weight:750;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.drawer-plan{font-size:11px;color:var(--muted);font-weight:550;margin-top:4px}
+.drawer-theme{width:42px;height:42px;flex-shrink:0;border:1px solid var(--border);background:var(--input);color:var(--black);border-radius:50%;display:grid;place-items:center}
+.drawer-theme svg{width:20px;height:20px}
+.drawer-menu{display:grid;gap:7px}
+.drawer-menu-item{width:100%;min-height:59px;padding:0 13px;border:0;border-radius:15px;background:transparent;color:var(--black);display:flex;align-items:center;gap:14px;text-align:left;font-size:13px;font-weight:650}
+.drawer-menu-item:active{background:var(--input)}
+.drawer-menu-item svg{width:21px;height:21px;color:var(--muted);flex-shrink:0}
+.drawer-spacer{flex:1;min-height:100px}
+.drawer-logout-area{border-top:1px solid var(--border);padding-top:22px;margin-top:25px;display:flex;align-items:center;justify-content:space-between;gap:15px}
+.drawer-logout-label{font-size:12px;font-weight:700;background:var(--input);border:1px solid var(--border);padding:11px 20px;border-radius:30px}
+.drawer-logout-button{border:0;background:transparent;color:#E34B43;display:flex;align-items:center;gap:12px}
+.drawer-logout-button svg{width:22px;height:22px}
+body.drawer-open{overflow:hidden}
 
 @media(min-width:600px){
  body{padding:28px 15px}
@@ -207,7 +223,6 @@ main{padding:22px 20px 28px}
  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 </style>
-<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css">
 </head>
 
 <body>
@@ -228,15 +243,9 @@ main{padding:22px 20px 28px}
     </div>
   </div>
   <div class="header-actions">
-    <button class="icon-button" id="themeToggle" type="button" aria-label="Switch theme">
-      <svg id="themeIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-    </button>
-    <button class="icon-button avatar-button" id="profileShortcut" type="button" aria-label="Profile">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <circle cx="12" cy="8" r="4.2"/>
-        <path d="M3.5 21c.4-4.4 3.8-7 8.5-7s8.1 2.6 8.5 7H3.5Z"/>
+    <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
       </svg>
     </button>
   </div>
@@ -421,14 +430,68 @@ main{padding:22px 20px 28px}
 </main>
 </div>
 
+<!-- DRAWER -->
+<div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true">
+  <aside class="drawer" role="dialog" aria-modal="true" aria-label="Account menu">
+    <div class="drawer-top">
+      <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">
+        <svg viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+
+    <div class="drawer-profile">
+      <div class="drawer-avatar">
+        <svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21c.4-4.4 3.8-7 8.5-7s8.1 2.6 8.5 7H3.5Z"/></svg>
+      </div>
+      <div class="drawer-profile-info">
+        <div class="drawer-username" id="drawerUsername">STATUSMINT MEMBER</div>
+        <div class="drawer-plan" id="drawerPlan">Membership</div>
+      </div>
+      <button class="drawer-theme" id="themeToggle" type="button" aria-label="Switch theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="drawer-menu">
+      <button class="drawer-menu-item" type="button" data-drawer-route="status">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Watch Status
+      </button>
+      <button class="drawer-menu-item" type="button" data-drawer-route="withdraw">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M3 7h16a2 2 0 0 1 2 2v10H5a2 2 0 0 1-2-2V7Zm0 0V5a2 2 0 0 1 2-2h13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M16 12h5v4h-5a2 2 0 0 1 0-4Z" stroke="currentColor" stroke-width="1.8"/></svg>
+        Withdraw
+      </button>
+      <button class="drawer-menu-item" type="button" data-drawer-route="profile">
+        <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c.5-4 3.2-6 8-6s7.5 2 8 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        Profile
+      </button>
+      <button class="drawer-menu-item" id="needHelpButton" type="button">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 13H3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h2v-6H4Zm16 0h1a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-2v-6h1Z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Need Help
+      </button>
+    </nav>
+
+    <div class="drawer-spacer"></div>
+
+    <div class="drawer-logout-area">
+      <span class="drawer-logout-label">Logout</span>
+      <button class="drawer-logout-button" id="logoutButton" type="button" aria-label="Logout">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M10 17l5-5-5-5m5 5H3m9-9h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </aside>
+</div>
+
 <div class="toast" id="toast">Copied successfully</div>
 <script src="./footer.js" defer></script>
 
 <script>
 (function(){
 "use strict";
-if(window.StatusMintDashboardV2)return;
-window.StatusMintDashboardV2=true;
+if(window.StatusMintDashboardV3)return;
+window.StatusMintDashboardV3=true;
 
 const SUPPORT_URL="https://example.com";
 const PROMO_IMAGE_URL="";
@@ -440,6 +503,7 @@ const DEPOSIT_KEY="statusmint_deposit_balance_v1";
 const TOTAL_BALANCE_KEY="statusmint_total_balance_v1";
 const SALES_BALANCE_KEY="statusmint_referral_earnings_v1";
 const REFERRAL_STATS_KEY="statusmint_referral_stats_v1";
+const SESSION_KEY="statusmint_session_v1";
 
 const $=id=>document.getElementById(id);
 const views=["membershipView","paymentView","fetchView","homeView"];
@@ -512,6 +576,12 @@ function renderMembership(){
   $("upgradeButton").disabled=!isLite;
   $("upgradeButton").title=isLite?"Upgrade to Mint Pro":"You are already on the highest plan";
 }
+function refreshDrawer(){
+  const p=profile();
+  const a=activation()||{};
+  $("drawerUsername").textContent=p.username?"@"+p.username:(p.fullName||"STATUSMINT MEMBER");
+  $("drawerPlan").textContent=a.plan||"Membership";
+}
 function buildReferralLink(){
   const username=getUsername();
   const base=window.location.origin+window.location.pathname;
@@ -526,7 +596,7 @@ function renderReferralOverview(){
   const activatedFromList=referrals.filter(r=>r&&(
     r.active===true||r.activated===true||r.status==="active"||r.status==="activated"
   )).length;
-  const joined=Number(stats.activatedFriends??stats.friendsJoined??activatedFromList??0);
+  const joined=Number(stats.activatedFriends??stats.friendsJoined??activatedFromList);
   const pending=Number(stats.pending??0);
   const earnings=Number(stats.totalEarnings??getSalesBalance());
   const today=Number(stats.todayEarnings??0);
@@ -541,6 +611,7 @@ function renderHome(){
   renderBalance();
   buildReferralLink();
   renderReferralOverview();
+  refreshDrawer();
   if(PROMO_IMAGE_URL){
     $("promoBanner").style.backgroundImage="url('"+PROMO_IMAGE_URL+"')";
     $("promoBanner").style.backgroundSize="cover";
@@ -580,24 +651,21 @@ function activate(){
   window.dispatchEvent(new CustomEvent("statusmint:activated",{detail:{plan,amount:selectedAmount}}));
 }
 
-/* PAGE NAVIGATION: SEPARATE HTML FILES */
+/* PAGE NAVIGATION */
 function navigate(target){
   if(!isActivated()){
     setView("membershipView");
     return;
   }
-
   const destinations={
     home:"./dashboard.html",
     status:"./status.html",
     profile:"./profile.html"
   };
-
   if(destinations[target]){
     window.location.href=destinations[target];
     return;
   }
-
   if(target==="withdraw"){
     window.dispatchEvent(new CustomEvent("statusmint:open-withdraw"));
   }else if(target==="promote"){
@@ -605,11 +673,76 @@ function navigate(target){
   }
 }
 
-/* HEADER AND THEME */
+/* DRAWER OPEN/CLOSE */
+function openDrawer(){
+  refreshDrawer();
+  $("drawerBackdrop").classList.add("open");
+  $("drawerBackdrop").setAttribute("aria-hidden","false");
+  document.body.classList.add("drawer-open");
+  $("menuToggle").setAttribute("aria-expanded","true");
+}
+function closeDrawer(){
+  $("drawerBackdrop").classList.remove("open");
+  $("drawerBackdrop").setAttribute("aria-hidden","true");
+  document.body.classList.remove("drawer-open");
+  $("menuToggle").setAttribute("aria-expanded","false");
+}
+$("menuToggle").addEventListener("click",openDrawer);
+$("drawerClose").addEventListener("click",closeDrawer);
+$("drawerBackdrop").addEventListener("click",event=>{
+  if(event.target===$("drawerBackdrop"))closeDrawer();
+});
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape")closeDrawer();
+});
+
+/* THEME */
 $("themeToggle").addEventListener("click",()=>{
   applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
 });
-$("profileShortcut").addEventListener("click",()=>navigate("profile"));
+
+/* DRAWER NAVIGATION */
+document.querySelectorAll("[data-drawer-route]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const target=button.dataset.drawerRoute;
+    closeDrawer();
+    navigate(target);
+  });
+});
+$("needHelpButton").addEventListener("click",()=>{
+  closeDrawer();
+  if(SUPPORT_URL&&SUPPORT_URL!=="https://example.com"){
+    window.open(SUPPORT_URL,"_blank","noopener,noreferrer");
+  }else{
+    showToast("Support link has not been configured yet");
+  }
+});
+
+/* LOGOUT */
+$("logoutButton").addEventListener("click",async()=>{
+  const button=$("logoutButton");
+  button.disabled=true;
+
+  const token=sessionStorage.getItem(SESSION_KEY);
+
+  try{
+    await fetch("/api/logout",{
+      method:"POST",
+      credentials:"include",
+      headers:{
+        "Content-Type":"application/json",
+        ...(token?{"Authorization":"Bearer "+token}:{})
+      },
+      body:JSON.stringify({})
+    });
+  }catch(error){
+    /* Local logout continues if the endpoint is not available yet. */
+  }
+
+  sessionStorage.removeItem(SESSION_KEY);
+  closeDrawer();
+  window.location.assign("/?mode=login");
+});
 
 /* CHECKOUT */
 document.querySelectorAll("[data-plan]").forEach(btn=>{
