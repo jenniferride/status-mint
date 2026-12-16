@@ -77,7 +77,9 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 .viewer{display:none;position:fixed;inset:0;z-index:200;background:#080808;color:#fff;flex-direction:column}
 .viewer.open{display:flex}
 .bars{display:flex;gap:4px;padding:12px}
-.bars i{height:3px;flex:1;border-radius:4px;background:#ffffff66}
+.bars i{height:3px;flex:1;border-radius:4px;background:#ffffff66;overflow:hidden;position:relative}
+.bars i.active:after{content:"";position:absolute;inset:0;background:#fff;transform-origin:left;animation:statusProgress 5s linear forwards}
+@keyframes statusProgress{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .viewer-head{display:flex;align-items:center;gap:10px;padding:10px 16px}
 .back{border:0;background:none;color:#fff;font-size:29px}
 .vbrand{flex:1;font-size:14px;font-weight:700}
@@ -168,7 +170,7 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 </div>
 
 <div class="viewer" id="viewer">
-<div class="bars" id="bars"></div>
+<div class="bars" id="bars"><i class="active"></i></div>
 <div class="viewer-head">
 <button class="back" id="back">‹</button>
 <div class="vbrand" id="vbrand"></div>
@@ -195,10 +197,13 @@ activation:"statusmint_activation_v1",
 theme:"statusmint_theme_v1",
 uploads:"statusmint_user_status_v1",
 claims:"statusmint_status_claims_v1",
-earn:"statusmint_referral_earnings_v1",
+total:"statusmint_total_balance_v1",
 ledger:"statusmint_status_reward_ledger_v1",
 mediaCache:"statusmint_brand_media_cache_v1"
 };
+
+const REWARD=1750;
+const VIEW_DURATION=5000;
 
 const get=(k,d)=>{
 try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}
@@ -218,6 +223,8 @@ const limits=()=>plan()==="pro"
 :{views:2,uploads:1};
 
 let feed=[],query="",file=null,mode="media",previewURL="";
+let viewerTimer=null;
+let viewerSession=0;
 
 function toast(t){
 $("toast").textContent=t;
@@ -330,9 +337,7 @@ let result=null;
 
 try{
 const results=await openverseSearch(brand.search);
-if(results.length){
-result=results[0];
-}
+if(results.length)result=results[0];
 }catch(e){
 console.warn("Openverse unavailable for",brand.name,e);
 }
@@ -355,11 +360,7 @@ source:""
 };
 }
 
-const item={
-...result,
-date:day()
-};
-
+const item={...result,date:day()};
 cache[brand.name]=item;
 put(K.mediaCache,cache);
 return item;
@@ -452,6 +453,45 @@ x.onclick=()=>openMine(+x.dataset.mine);
 });
 }
 
+/* Credit the status reward to the dashboard TOTAL BALANCE */
+function creditReward(brandId){
+const ledger=get(K.ledger,{});
+const p=get(K.profile,{});
+const user=p.username||p.email||p.fullName||"member";
+const key=day()+"_"+user+"_"+brandId;
+
+if(ledger[key])return false;
+
+const current=Number(localStorage.getItem(K.total))||0;
+const updated=current+REWARD;
+
+/* Record the claim before dispatching balance events */
+ledger[key]=true;
+put(K.ledger,ledger);
+
+/* Update dashboard total balance */
+localStorage.setItem(K.total,String(updated));
+
+window.dispatchEvent(new CustomEvent("statusmint:balance-updated",{
+detail:{
+amount:REWARD,
+balance:updated,
+source:"status-view",
+brandId
+}
+}));
+
+window.dispatchEvent(new CustomEvent("statusmint:status-earned",{
+detail:{amount:REWARD,brandId}
+}));
+
+window.dispatchEvent(new CustomEvent("statusmint:earnings-updated",{
+detail:{amount:REWARD,source:"status-view",balance:updated}
+}));
+
+return true;
+}
+
 function openBrand(id){
 let b=feed.find(x=>x.id===id);
 if(!b)return;
@@ -470,26 +510,8 @@ let all=get(K.claims,{});
 all[day()]=[...c,id];
 put(K.claims,all);
 
-let ledger=get(K.ledger,{});
-let p=get(K.profile,{});
-let key=day()+"_"+(p.username||p.email||"member")+"_"+id;
-
-if(!ledger[key]){
-ledger[key]=true;
-put(K.ledger,ledger);
-
-localStorage.setItem(
-K.earn,
-+(localStorage.getItem(K.earn)||0)+1750
-);
-
-window.dispatchEvent(new CustomEvent("statusmint:status-earned",{
-detail:{amount:1750,brandId:id}
-}));
-
-window.dispatchEvent(new CustomEvent("statusmint:earnings-updated",{
-detail:{amount:1750,source:"status-view"}
-}));
+if(creditReward(id)){
+toast("₦1,750 added to your total balance.");
 }
 }
 
@@ -501,7 +523,27 @@ let s=uploads()[i];
 if(s)showViewer({...s,user:true});
 }
 
+function closeViewer(){
+viewerSession++;
+if(viewerTimer){
+clearTimeout(viewerTimer);
+viewerTimer=null;
+}
+$("viewer").classList.remove("open");
+
+const video=$("vmedia").querySelector("video");
+if(video){
+video.pause();
+video.removeAttribute("src");
+video.load();
+}
+}
+
 function showViewer(item){
+closeViewer();
+
+const session=viewerSession;
+
 $("vbrand").innerHTML=safe(item.name)+
 "<small>"+(item.user?"Your status":"Today's brand update")+"</small>";
 
@@ -538,8 +580,15 @@ $("mediaCredit").textContent=item.user
 :(item.credit||"Today's update");
 
 $("reward").textContent=item.user?"Your status":"Task reward ₦1,750";
-$("bars").innerHTML="<i></i>";
+$("bars").innerHTML="<i class='active'></i>";
 $("viewer").classList.add("open");
+
+/* Automatically close every status after five seconds */
+viewerTimer=setTimeout(()=>{
+if(session===viewerSession&&$("viewer").classList.contains("open")){
+closeViewer();
+}
+},VIEW_DURATION);
 }
 
 function openModal(m){
@@ -648,7 +697,7 @@ $("publish").disabled=false;
 };
 
 $("publish").onclick=publish;
-$("back").onclick=()=>$("viewer").classList.remove("open");
+$("back").onclick=closeViewer;
 $("menu").onclick=()=>toast("STATUSMINT updates");
 
 /* Footer navigation */
