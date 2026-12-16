@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -52,13 +53,14 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 .brand-row{display:flex;align-items:center;gap:13px;min-height:84px;padding:9px 4px;border-bottom:1px solid var(--border);cursor:pointer}
 .avatar{width:64px;height:64px;border-radius:50%;padding:3px;flex-shrink:0;background:conic-gradient(var(--coral) 0 85%,var(--stone) 85%)}
 .avatar-in{width:100%;height:100%;border:3px solid var(--paper);border-radius:50%;background:var(--surface);display:grid;place-items:center;overflow:hidden;color:var(--coral);font-weight:800;font-size:19px}
-.avatar-in img{width:100%;height:100%;object-fit:cover}
+.avatar-in img{width:100%;height:100%;object-fit:cover;display:block}
 .brand-meta{flex:1;min-width:0}
 .brand-meta strong{display:block;font-size:15px;font-weight:800}
 .brand-meta span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
 .tag{font-size:10px;color:var(--coral);font-weight:700;background:#f95c4b16;border-radius:20px;padding:6px 9px}
 .empty{text-align:center;padding:25px;color:var(--muted);font-size:13px}
 .note{text-align:center;padding:13px;color:var(--muted);font-size:11px}
+.credit{font-size:9px!important;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:210px}
 .toast{position:fixed;z-index:300;left:50%;bottom:100px;transform:translateX(-50%);background:#171717;color:white;padding:11px 16px;border-radius:24px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
 .toast.show{opacity:1}
 .modal{display:none;position:fixed;inset:0;z-index:100;background:#0009;align-items:flex-end;justify-content:center;padding:12px}
@@ -83,7 +85,8 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 .vmedia{flex:1;min-height:0;display:grid;place-items:center;position:relative;overflow:hidden}
 .vmedia img,.vmedia video{width:100%;height:100%;max-height:100%;object-fit:contain}
 .caption{position:absolute;bottom:20px;left:18px;right:18px;text-align:center;text-shadow:0 1px 5px #000;font-size:14px}
-.vbottom{padding:12px 18px 25px;display:flex;justify-content:space-between;color:#ddd;font-size:12px}
+.vbottom{padding:12px 18px 25px;display:flex;justify-content:space-between;gap:10px;color:#ddd;font-size:12px}
+.vbottom span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -139,7 +142,7 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 <div class="brand-list" id="brands">
 <div class="empty">Loading today's brand updates…</div>
 </div>
-<div class="note" id="feedNote">Brand updates refresh daily.</div>
+<div class="note" id="feedNote">Brand photos and updates refresh daily.</div>
 </section>
 </div>
 
@@ -172,7 +175,7 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 </div>
 <div class="vmedia" id="vmedia"></div>
 <div class="vbottom">
-<span>Today</span>
+<span id="mediaCredit">Today</span>
 <span id="reward">Task reward ₦1,750</span>
 </div>
 </div>
@@ -181,8 +184,8 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 (()=>{
 "use strict";
 
-if(window.StatusMintStatusV1)return;
-window.StatusMintStatusV1=true;
+if(window.StatusMintStatusV2)return;
+window.StatusMintStatusV2=true;
 
 const $=id=>document.getElementById(id);
 
@@ -193,7 +196,8 @@ theme:"statusmint_theme_v1",
 uploads:"statusmint_user_status_v1",
 claims:"statusmint_status_claims_v1",
 earn:"statusmint_referral_earnings_v1",
-ledger:"statusmint_status_reward_ledger_v1"
+ledger:"statusmint_status_reward_ledger_v1",
+mediaCache:"statusmint_brand_media_cache_v1"
 };
 
 const get=(k,d)=>{
@@ -239,47 +243,171 @@ return String(s||"").replace(/[&<>"']/g,c=>({
 
 function brands(){
 return [
-["Milo","M","Malt drink"],
-["Chowdeck","C","Food delivery"],
-["Meta","∞","Technology"],
-["Sun King","S","Solar energy"],
-["MTN Nigeria","MTN","Telecommunications"],
-["Jumia","J","E-commerce"],
-["Dangote","D","Consumer goods"],
-["Paystack","P","Payments"],
-["Flutterwave","F","Payments"],
-["Netflix","N","Entertainment"],
-["Coca-Cola","C","Beverages"],
-["Google","G","Technology"]
+{name:"Milo",initial:"M",category:"Malt drink",search:"Milo malt beverage product packaging"},
+{name:"Chowdeck",initial:"C",category:"Food delivery",search:"Chowdeck Nigeria food delivery"},
+{name:"Meta",initial:"∞",category:"Technology",search:"Meta company technology products"},
+{name:"Sun King",initial:"S",category:"Solar energy",search:"Sun King solar products Africa"},
+{name:"MTN Nigeria",initial:"MTN",category:"Telecommunications",search:"MTN Nigeria telecommunications brand"},
+{name:"Jumia",initial:"J",category:"E-commerce",search:"Jumia Nigeria shopping brand"},
+{name:"Dangote",initial:"D",category:"Consumer goods",search:"Dangote Nigeria products company"},
+{name:"Paystack",initial:"P",category:"Payments",search:"Paystack payments brand"},
+{name:"Flutterwave",initial:"F",category:"Payments",search:"Flutterwave payments brand"},
+{name:"Netflix",initial:"N",category:"Entertainment",search:"Netflix entertainment brand"},
+{name:"Coca-Cola",initial:"C",category:"Beverages",search:"Coca Cola beverage product"},
+{name:"Google",initial:"G",category:"Technology",search:"Google technology brand"}
 ];
+}
+
+function validImage(url){
+return typeof url==="string"&&/^https?:\/\//i.test(url);
+}
+
+async function openverseSearch(term){
+const url="https://api.openverse.org/v1/images/?q="+
+encodeURIComponent(term)+"&page_size=8&mature=false";
+
+const response=await fetch(url,{headers:{Accept:"application/json"}});
+if(!response.ok)throw new Error("Openverse search failed");
+
+const data=await response.json();
+const results=Array.isArray(data.results)?data.results:[];
+
+return results
+.filter(x=>validImage(x.url||x.thumbnail))
+.filter(x=>x.mature!==true)
+.map(x=>({
+media:x.url||x.thumbnail,
+thumbnail:x.thumbnail||x.url,
+title:x.title||"",
+creator:x.creator||"",
+source:x.source||"Openverse",
+credit:x.attribution||(
+(x.creator?"Photo by "+x.creator:"Openly licensed image")+
+" · "+(x.license||"")
+),
+link:x.foreign_landing_url||x.detail_url||""
+}));
+}
+
+async function commonsSearch(term){
+const url="https://commons.wikimedia.org/w/api.php?"+
+"action=query&generator=search&gsrsearch="+encodeURIComponent(term)+
+"&gsrnamespace=6&gsrlimit=8&prop=imageinfo&iiprop=url|extmetadata"+
+"&iiurlwidth=900&format=json&origin=*";
+
+const response=await fetch(url);
+if(!response.ok)throw new Error("Commons search failed");
+
+const data=await response.json();
+const pages=Object.values(data.query?.pages||{});
+
+return pages.map(p=>{
+const info=p.imageinfo?.[0];
+const meta=info?.extmetadata||{};
+const author=meta.Artist?.value||"Wikimedia Commons";
+const license=meta.LicenseShortName?.value||"";
+return{
+media:info?.thumburl||info?.url,
+thumbnail:info?.thumburl||info?.url,
+title:p.title||"",
+creator:author.replace(/<[^>]*>/g,""),
+source:"Wikimedia Commons",
+credit:(author+" · "+license).replace(/<[^>]*>/g,""),
+link:info?.descriptionurl||""
+};
+}).filter(x=>validImage(x.media));
+}
+
+async function getBrandMedia(brand){
+const cache=get(K.mediaCache,{});
+const cached=cache[brand.name];
+
+if(cached&&cached.date===day()&&validImage(cached.media)){
+return cached;
+}
+
+let result=null;
+
+try{
+const results=await openverseSearch(brand.search);
+if(results.length){
+result=results[0];
+}
+}catch(e){
+console.warn("Openverse unavailable for",brand.name,e);
+}
+
+if(!result){
+try{
+const results=await commonsSearch(brand.name+" "+brand.category);
+if(results.length)result=results[0];
+}catch(e){
+console.warn("Wikimedia unavailable for",brand.name,e);
+}
+}
+
+if(!result){
+return{
+media:"",
+thumbnail:"",
+credit:"No matching public image found",
+source:""
+};
+}
+
+const item={
+...result,
+date:day()
+};
+
+cache[brand.name]=item;
+put(K.mediaCache,cache);
+return item;
 }
 
 async function loadFeed(){
 const list=brands();
-const n=Math.floor(Date.now()/86400000)%list.length;
-const rot=list.slice(n).concat(list.slice(0,n));
+const dateNumber=Number(day().replace(/-/g,""))||0;
+const offset=dateNumber%list.length;
+const rotated=list.slice(offset).concat(list.slice(0,offset));
 
-feed=await Promise.all(rot.map(async([name,initial,category])=>{
-let media="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1000&q=85";
+$("feedNote").textContent="Finding today's brand photos…";
 
-try{
-const q=encodeURIComponent(name+" brand");
-const r=await fetch(
-"https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch="+q+"&gsrnamespace=6&gsrlimit=1&prop=imageinfo&iiprop=url&iiurlwidth=500&format=json&origin=*"
-);
-const j=await r.json();
-const p=Object.values(j.query?.pages||{})[0];
-if(p?.imageinfo?.[0]?.thumburl)media=p.imageinfo[0].thumburl;
-}catch(e){}
+feed=await Promise.all(rotated.map(async brand=>{
+const media=await getBrandMedia(brand);
 
 return{
-id:"b-"+name.toLowerCase().replace(/[^a-z0-9]/g,""),
-name,initial,category,media,logo:"",
-time:"Today",caption:name+" brand update"
+id:"b-"+brand.name.toLowerCase().replace(/[^a-z0-9]/g,""),
+name:brand.name,
+initial:brand.initial,
+category:brand.category,
+media:media.media,
+thumbnail:media.thumbnail,
+credit:media.credit,
+source:media.source,
+link:media.link,
+time:"Today",
+caption:brand.name+" brand update",
+type:"image"
 };
 }));
 
 render();
+
+const found=feed.filter(x=>x.media).length;
+$("feedNote").textContent=found
+?found+" brand image"+(found===1?"":"s")+" loaded · Media refreshes daily."
+:"No matching public images could be loaded. Please refresh later.";
+}
+
+function imageMarkup(item){
+if(!item.media)return safe(item.initial);
+
+return `<img src="${safe(item.thumbnail||item.media)}"
+alt="${safe(item.name)}"
+loading="lazy"
+referrerpolicy="no-referrer"
+onerror="this.remove();this.parentElement.textContent='${safe(item.initial)}'">`;
 }
 
 function render(){
@@ -290,7 +418,9 @@ $("viewCount").textContent=c.length+"/"+l.views+" viewed";
 
 $("mine").innerHTML=u.map((s,i)=>`
 <div class="brand-row" data-mine="${i}">
-<div class="avatar"><div class="avatar-in">${s.type==="text"?safe(s.name):"✓"}</div></div>
+<div class="avatar"><div class="avatar-in">
+${s.type==="text"?safe(s.name):"✓"}
+</div></div>
 <div class="brand-meta">
 <strong>${safe(s.name)}</strong>
 <span>Your status · ${safe(s.caption||"Today")}</span>
@@ -303,10 +433,11 @@ let rows=feed.filter(b=>b.name.toLowerCase().includes(query));
 
 $("brands").innerHTML=rows.length?rows.map(b=>`
 <div class="brand-row" data-brand="${b.id}">
-<div class="avatar"><div class="avatar-in">${safe(b.initial)}</div></div>
+<div class="avatar"><div class="avatar-in">${imageMarkup(b)}</div></div>
 <div class="brand-meta">
 <strong>${safe(b.name)}</strong>
 <span>${safe(b.category)} · ${c.includes(b.id)?"Viewed today":"Today's update"}</span>
+${b.credit&&b.media?`<span class="credit">${safe(b.credit)}</span>`:""}
 </div>
 <span class="tag">${c.includes(b.id)?"VIEWED":c.length<l.views?"VIEW":"LOCKED"}</span>
 </div>
@@ -367,12 +498,12 @@ render();
 
 function openMine(i){
 let s=uploads()[i];
-if(s)showViewer(s);
+if(s)showViewer({...s,user:true});
 }
 
 function showViewer(item){
 $("vbrand").innerHTML=safe(item.name)+
-"<small>"+(item.user?"Your status":"Today")+"</small>";
+"<small>"+(item.user?"Your status":"Today's brand update")+"</small>";
 
 $("vmedia").innerHTML="";
 
@@ -380,16 +511,31 @@ if(item.type==="text"){
 $("vmedia").innerHTML=
 `<div style="padding:30px;text-align:center;font-size:25px;font-weight:700">${safe(item.caption)}</div>`;
 }else if(item.type==="video"){
-$("vmedia").innerHTML=
-`<video src="${item.media}" controls autoplay playsinline></video>`;
+const video=document.createElement("video");
+video.src=item.media;
+video.controls=true;
+video.autoplay=true;
+video.playsInline=true;
+$("vmedia").appendChild(video);
+}else if(item.media){
+const img=document.createElement("img");
+img.src=item.media;
+img.alt=item.name+" status";
+img.referrerPolicy="no-referrer";
+$("vmedia").appendChild(img);
 }else{
-$("vmedia").innerHTML=`<img src="${item.media}" alt="Status">`;
+$("vmedia").innerHTML=
+`<div style="padding:30px;text-align:center">Image unavailable</div>`;
 }
 
 if(item.caption&&item.type!=="text"){
 $("vmedia").insertAdjacentHTML("beforeend",
 `<div class="caption">${safe(item.caption)}</div>`);
 }
+
+$("mediaCredit").textContent=item.user
+?"Your uploaded status"
+:(item.credit||"Today's update");
 
 $("reward").textContent=item.user?"Your status":"Task reward ₦1,750";
 $("bars").innerHTML="<i></i>";
@@ -505,7 +651,7 @@ $("publish").onclick=publish;
 $("back").onclick=()=>$("viewer").classList.remove("open");
 $("menu").onclick=()=>toast("STATUSMINT updates");
 
-/* Existing global footer navigation connection */
+/* Footer navigation */
 window.StatusMintFooterSetActive?.("statusView");
 
 window.addEventListener("statusmint:navigate",e=>{
@@ -530,13 +676,16 @@ location.href="./profile.html";
 document.documentElement.dataset.theme=
 localStorage.getItem(K.theme)==="dark"?"dark":"light";
 
-loadFeed().catch(()=>{
+loadFeed().catch(error=>{
+console.error("STATUSMINT media feed error:",error);
 $("brands").innerHTML=
-'<div class="empty">Could not load brand updates. Check your connection and refresh.</div>';
+'<div class="empty">Could not load brand images. Check your connection and refresh.</div>';
+$("feedNote").textContent="Media feed temporarily unavailable.";
 });
 
 })();
 </script>
+
+<script src="./footer.js" defer></script>
 </body>
 </html>
-<script src="./footer.js" defer></script>
