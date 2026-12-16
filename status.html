@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F6F4F1">
+<title>STATUSMINT — Status</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--paper:#F6F4F1;--stone:#E4DED2;--coral:#F95C4B;--black:#000;
+--muted:#77736D;--surface:#fff;--input:#F0EDE7;
+--border:#E5DFD6;--shadow:0 8px 24px #0000000e
+}
+:root[data-theme=dark]{
+--paper:#171717;--stone:#292929;--black:#fff;
+--muted:#A5A5AA;--surface:#202020;--input:#292929;
+--border:#383838;--shadow:0 8px 24px #0003
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{min-height:100%;background:var(--paper);color:var(--black);font-family:Poppins,sans-serif;letter-spacing:-.4px}
+button,input{font:inherit}
+button{cursor:pointer}
+.app{max-width:520px;min-height:100vh;margin:auto;padding-bottom:110px;overflow:hidden}
+.header{padding:22px 20px 18px}
+.top{display:flex;justify-content:space-between;margin-bottom:22px}
+.round{width:43px;height:43px;border:1px solid var(--border);border-radius:50%;background:var(--surface);color:var(--black);font-size:20px}
+h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
+.search{height:54px;margin-top:19px;padding:0 17px;border-radius:30px;background:var(--stone);display:flex;align-items:center;gap:11px}
+.search svg{width:21px;flex-shrink:0}
+.search input{width:100%;min-width:0;border:0;outline:0;background:none;color:var(--black);font-size:16px;letter-spacing:0;appearance:none;-webkit-appearance:none}
+.search input:focus{font-size:16px}
+.search input::-webkit-search-cancel-button{-webkit-appearance:none}
+.section{padding:0 16px;margin-top:17px}
+.section-head{display:flex;justify-content:space-between;align-items:center;margin:0 4px 14px}
+.section-head h2{font-size:20px;font-weight:800}
+.section-head small{font-size:11px;color:var(--muted);font-weight:600}
+.upload-card{display:flex;align-items:center;gap:12px;padding:13px;background:var(--surface);border:1px solid var(--border);border-radius:25px;box-shadow:var(--shadow);margin-bottom:10px}
+.upload-avatar{width:62px;height:62px;border-radius:50%;background:#f95c4b1c;color:var(--coral);display:grid;place-items:center;position:relative;flex-shrink:0}
+.upload-avatar:after{content:"+";position:absolute;right:-2px;bottom:-1px;width:27px;height:27px;border-radius:50%;background:var(--coral);color:white;text-align:center;font-size:22px;line-height:25px;border:3px solid var(--surface)}
+.upload-avatar svg{width:27px}
+.upload-copy{flex:1;min-width:0}
+.upload-copy strong{display:block;font-size:15px;font-weight:800}
+.upload-copy span{font-size:12px;color:var(--muted)}
+.upload-actions{display:flex;gap:7px}
+.upload-action{width:42px;height:42px;border:1px solid var(--border);border-radius:50%;background:var(--input);color:var(--black);display:grid;place-items:center}
+.upload-action svg{width:20px}
+.brand-list{display:grid}
+.brand-row{display:flex;align-items:center;gap:13px;min-height:84px;padding:9px 4px;border-bottom:1px solid var(--border);cursor:pointer}
+.avatar{width:64px;height:64px;border-radius:50%;padding:3px;flex-shrink:0;background:conic-gradient(var(--coral) 0 85%,var(--stone) 85%)}
+.avatar-in{width:100%;height:100%;border:3px solid var(--paper);border-radius:50%;background:var(--surface);display:grid;place-items:center;overflow:hidden;color:var(--coral);font-weight:800;font-size:19px}
+.avatar-in img{width:100%;height:100%;object-fit:cover}
+.brand-meta{flex:1;min-width:0}
+.brand-meta strong{display:block;font-size:15px;font-weight:800}
+.brand-meta span{display:block;color:var(--muted);font-size:12px;margin-top:3px}
+.tag{font-size:10px;color:var(--coral);font-weight:700;background:#f95c4b16;border-radius:20px;padding:6px 9px}
+.empty{text-align:center;padding:25px;color:var(--muted);font-size:13px}
+.note{text-align:center;padding:13px;color:var(--muted);font-size:11px}
+.toast{position:fixed;z-index:300;left:50%;bottom:100px;transform:translateX(-50%);background:#171717;color:white;padding:11px 16px;border-radius:24px;font-size:12px;opacity:0;pointer-events:none;transition:.2s;white-space:nowrap}
+.toast.show{opacity:1}
+.modal{display:none;position:fixed;inset:0;z-index:100;background:#0009;align-items:flex-end;justify-content:center;padding:12px}
+.modal.open{display:flex}
+.sheet{width:100%;max-width:500px;max-height:86vh;overflow:auto;background:var(--surface);border-radius:26px;padding:20px}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.sheet-head h3{font-size:18px;font-weight:800}
+.close{width:35px;height:35px;border:0;border-radius:50%;background:var(--input);color:var(--black);font-size:22px}
+.field-label{display:block;margin:12px 0 7px;color:var(--muted);font-size:12px;font-weight:700}
+.field{width:100%;height:48px;border:1px solid var(--border);border-radius:14px;background:var(--input);color:var(--black);padding:0 13px;font-size:16px;outline:none}
+.preview{display:none;max-width:100%;max-height:280px;margin:12px auto;border-radius:15px}
+.primary{width:100%;height:51px;border:0;border-radius:28px;background:var(--coral);color:#fff;font-size:14px;font-weight:800;margin-top:13px}
+.primary:disabled{opacity:.5}
+.viewer{display:none;position:fixed;inset:0;z-index:200;background:#080808;color:#fff;flex-direction:column}
+.viewer.open{display:flex}
+.bars{display:flex;gap:4px;padding:12px}
+.bars i{height:3px;flex:1;border-radius:4px;background:#ffffff66}
+.viewer-head{display:flex;align-items:center;gap:10px;padding:10px 16px}
+.back{border:0;background:none;color:#fff;font-size:29px}
+.vbrand{flex:1;font-size:14px;font-weight:700}
+.vbrand small{display:block;color:#bbb;font-size:11px;font-weight:400}
+.vmedia{flex:1;min-height:0;display:grid;place-items:center;position:relative;overflow:hidden}
+.vmedia img,.vmedia video{width:100%;height:100%;max-height:100%;object-fit:contain}
+.caption{position:absolute;bottom:20px;left:18px;right:18px;text-align:center;text-shadow:0 1px 5px #000;font-size:14px}
+.vbottom{padding:12px 18px 25px;display:flex;justify-content:space-between;color:#ddd;font-size:12px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+
+<body>
+<div class="app">
+<header class="header">
+<div class="top">
+<button class="round" id="menu" aria-label="Menu">•••</button>
+<button class="round" id="theme" aria-label="Theme">◐</button>
+</div>
+<h1>Updates</h1>
+<label class="search">
+<svg viewBox="0 0 24 24" fill="none">
+<circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="2.5"/>
+<path d="m16 16 5 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+<input id="search" type="search" placeholder="Search" autocomplete="off" autocapitalize="off" spellcheck="false">
+</label>
+</header>
+
+<section class="section">
+<div class="section-head">
+<h2>Status</h2>
+<small id="uploadCount"></small>
+</div>
+
+<div class="upload-card">
+<div class="upload-avatar">
+<svg viewBox="0 0 24 24" fill="none">
+<rect x="3" y="4" width="18" height="16" rx="3" stroke="currentColor" stroke-width="1.8"/>
+<circle cx="8.5" cy="9" r="1.7" fill="currentColor"/>
+<path d="m5 17 5-5 3 3 2-2 4 4" stroke="currentColor" stroke-width="1.8"/>
+</svg>
+</div>
+<div class="upload-copy">
+<strong>Add status</strong>
+<span>Your brand update in one photo or video</span>
+</div>
+<div class="upload-actions">
+<button class="upload-action" id="addMedia" aria-label="Add media">＋</button>
+<button class="upload-action" id="addText" aria-label="Add text">✎</button>
+</div>
+</div>
+<div id="mine"></div>
+</section>
+
+<section class="section" style="margin-top:27px">
+<div class="section-head">
+<h2>Brand status</h2>
+<small id="viewCount"></small>
+</div>
+<div class="brand-list" id="brands">
+<div class="empty">Loading today's brand updates…</div>
+</div>
+<div class="note" id="feedNote">Brand updates refresh daily.</div>
+</section>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<div class="modal" id="modal">
+<div class="sheet">
+<div class="sheet-head">
+<h3 id="modalTitle">Add status</h3>
+<button class="close" id="close">×</button>
+</div>
+<label class="field-label" for="displayName">Brand / display name</label>
+<input class="field" id="displayName" maxlength="40" placeholder="Your brand name">
+<label class="field-label" for="captionInput">Caption (optional)</label>
+<input class="field" id="captionInput" maxlength="100" placeholder="Write something…">
+<input id="file" type="file" accept="image/*,video/*" hidden>
+<img class="preview" id="imgPreview" alt="Preview">
+<video class="preview" id="vidPreview" controls playsinline></video>
+<button class="primary" id="choose">Choose photo or video</button>
+<button class="primary" id="publish" disabled>Publish status</button>
+<p style="font-size:11px;color:var(--muted);margin-top:9px">Your uploaded status is saved in this browser.</p>
+</div>
+</div>
+
+<div class="viewer" id="viewer">
+<div class="bars" id="bars"></div>
+<div class="viewer-head">
+<button class="back" id="back">‹</button>
+<div class="vbrand" id="vbrand"></div>
+</div>
+<div class="vmedia" id="vmedia"></div>
+<div class="vbottom">
+<span>Today</span>
+<span id="reward">Task reward ₦1,750</span>
+</div>
+</div>
+
+<script>
+(()=>{
+"use strict";
+
+if(window.StatusMintStatusV1)return;
+window.StatusMintStatusV1=true;
+
+const $=id=>document.getElementById(id);
+
+const K={
+profile:"statusmint_profile_v1",
+activation:"statusmint_activation_v1",
+theme:"statusmint_theme_v1",
+uploads:"statusmint_user_status_v1",
+claims:"statusmint_status_claims_v1",
+earn:"statusmint_referral_earnings_v1",
+ledger:"statusmint_status_reward_ledger_v1"
+};
+
+const get=(k,d)=>{
+try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}
+catch(e){return d}
+};
+
+const put=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const day=()=>new Date().toLocaleDateString("en-CA");
+
+const plan=()=>{
+const a=get(K.activation,{});
+return String(a.plan||"").toLowerCase().includes("pro")?"pro":"lite";
+};
+
+const limits=()=>plan()==="pro"
+?{views:5,uploads:3}
+:{views:2,uploads:1};
+
+let feed=[],query="",file=null,mode="media",previewURL="";
+
+function toast(t){
+$("toast").textContent=t;
+$("toast").classList.add("show");
+setTimeout(()=>$("toast").classList.remove("show"),2100);
+}
+
+function claims(){
+let x=get(K.claims,{});
+return x[day()]||[];
+}
+
+function uploads(){
+let x=get(K.uploads,{});
+return x[day()]||[];
+}
+
+function safe(s){
+return String(s||"").replace(/[&<>"']/g,c=>({
+"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+}[c]));
+}
+
+function brands(){
+return [
+["Milo","M","Malt drink"],
+["Chowdeck","C","Food delivery"],
+["Meta","∞","Technology"],
+["Sun King","S","Solar energy"],
+["MTN Nigeria","MTN","Telecommunications"],
+["Jumia","J","E-commerce"],
+["Dangote","D","Consumer goods"],
+["Paystack","P","Payments"],
+["Flutterwave","F","Payments"],
+["Netflix","N","Entertainment"],
+["Coca-Cola","C","Beverages"],
+["Google","G","Technology"]
+];
+}
+
+async function loadFeed(){
+const list=brands();
+const n=Math.floor(Date.now()/86400000)%list.length;
+const rot=list.slice(n).concat(list.slice(0,n));
+
+feed=await Promise.all(rot.map(async([name,initial,category])=>{
+let media="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1000&q=85";
+
+try{
+const q=encodeURIComponent(name+" brand");
+const r=await fetch(
+"https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrsearch="+q+"&gsrnamespace=6&gsrlimit=1&prop=imageinfo&iiprop=url&iiurlwidth=500&format=json&origin=*"
+);
+const j=await r.json();
+const p=Object.values(j.query?.pages||{})[0];
+if(p?.imageinfo?.[0]?.thumburl)media=p.imageinfo[0].thumburl;
+}catch(e){}
+
+return{
+id:"b-"+name.toLowerCase().replace(/[^a-z0-9]/g,""),
+name,initial,category,media,logo:"",
+time:"Today",caption:name+" brand update"
+};
+}));
+
+render();
+}
+
+function render(){
+const l=limits(),c=claims(),u=uploads();
+
+$("uploadCount").textContent=u.length+"/"+l.uploads+" uploads";
+$("viewCount").textContent=c.length+"/"+l.views+" viewed";
+
+$("mine").innerHTML=u.map((s,i)=>`
+<div class="brand-row" data-mine="${i}">
+<div class="avatar"><div class="avatar-in">${s.type==="text"?safe(s.name):"✓"}</div></div>
+<div class="brand-meta">
+<strong>${safe(s.name)}</strong>
+<span>Your status · ${safe(s.caption||"Today")}</span>
+</div>
+<span class="tag">YOURS</span>
+</div>
+`).join("");
+
+let rows=feed.filter(b=>b.name.toLowerCase().includes(query));
+
+$("brands").innerHTML=rows.length?rows.map(b=>`
+<div class="brand-row" data-brand="${b.id}">
+<div class="avatar"><div class="avatar-in">${safe(b.initial)}</div></div>
+<div class="brand-meta">
+<strong>${safe(b.name)}</strong>
+<span>${safe(b.category)} · ${c.includes(b.id)?"Viewed today":"Today's update"}</span>
+</div>
+<span class="tag">${c.includes(b.id)?"VIEWED":c.length<l.views?"VIEW":"LOCKED"}</span>
+</div>
+`).join(""):'<div class="empty">No brands found.</div>';
+
+document.querySelectorAll("[data-brand]").forEach(x=>{
+x.onclick=()=>openBrand(x.dataset.brand);
+});
+
+document.querySelectorAll("[data-mine]").forEach(x=>{
+x.onclick=()=>openMine(+x.dataset.mine);
+});
+}
+
+function openBrand(id){
+let b=feed.find(x=>x.id===id);
+if(!b)return;
+
+let c=claims();
+
+if(!c.includes(id)&&c.length>=limits().views){
+toast("Daily status view limit reached.");
+return;
+}
+
+showViewer(b);
+
+if(!c.includes(id)){
+let all=get(K.claims,{});
+all[day()]=[...c,id];
+put(K.claims,all);
+
+let ledger=get(K.ledger,{});
+let p=get(K.profile,{});
+let key=day()+"_"+(p.username||p.email||"member")+"_"+id;
+
+if(!ledger[key]){
+ledger[key]=true;
+put(K.ledger,ledger);
+
+localStorage.setItem(
+K.earn,
++(localStorage.getItem(K.earn)||0)+1750
+);
+
+window.dispatchEvent(new CustomEvent("statusmint:status-earned",{
+detail:{amount:1750,brandId:id}
+}));
+
+window.dispatchEvent(new CustomEvent("statusmint:earnings-updated",{
+detail:{amount:1750,source:"status-view"}
+}));
+}
+}
+
+render();
+}
+
+function openMine(i){
+let s=uploads()[i];
+if(s)showViewer(s);
+}
+
+function showViewer(item){
+$("vbrand").innerHTML=safe(item.name)+
+"<small>"+(item.user?"Your status":"Today")+"</small>";
+
+$("vmedia").innerHTML="";
+
+if(item.type==="text"){
+$("vmedia").innerHTML=
+`<div style="padding:30px;text-align:center;font-size:25px;font-weight:700">${safe(item.caption)}</div>`;
+}else if(item.type==="video"){
+$("vmedia").innerHTML=
+`<video src="${item.media}" controls autoplay playsinline></video>`;
+}else{
+$("vmedia").innerHTML=`<img src="${item.media}" alt="Status">`;
+}
+
+if(item.caption&&item.type!=="text"){
+$("vmedia").insertAdjacentHTML("beforeend",
+`<div class="caption">${safe(item.caption)}</div>`);
+}
+
+$("reward").textContent=item.user?"Your status":"Task reward ₦1,750";
+$("bars").innerHTML="<i></i>";
+$("viewer").classList.add("open");
+}
+
+function openModal(m){
+mode=m;
+file=null;
+
+const p=get(K.profile,{});
+$("displayName").value=p.brandName||p.fullName||p.username||"";
+$("captionInput").value="";
+$("file").value="";
+
+$("imgPreview").style.display="none";
+$("vidPreview").style.display="none";
+
+$("choose").style.display=m==="text"?"none":"block";
+$("publish").disabled=m!=="text";
+$("modalTitle").textContent=m==="text"?"Create text status":"Add status";
+$("modal").classList.add("open");
+}
+
+function closeModal(){
+$("modal").classList.remove("open");
+if(previewURL)URL.revokeObjectURL(previewURL);
+previewURL="";
+}
+
+function publish(){
+let u=uploads();
+let l=limits().uploads;
+
+if(u.length>=l){
+toast("Daily upload limit reached.");
+return;
+}
+
+let name=$("displayName").value.trim();
+let caption=$("captionInput").value.trim();
+
+if(!name){
+toast("Enter a brand or display name.");
+return;
+}
+
+if(mode==="media"&&!file){
+toast("Choose a photo or video.");
+return;
+}
+
+const save=(media,type)=>{
+u.push({
+id:"u"+Date.now(),
+name,caption,media,type,
+createdAt:new Date().toISOString()
+});
+
+let all=get(K.uploads,{});
+all[day()]=u;
+put(K.uploads,all);
+
+closeModal();
+render();
+toast("Status added to your queue.");
+
+window.dispatchEvent(new CustomEvent("statusmint:status-uploaded"));
+};
+
+if(mode==="text"){
+save("","text");
+}else{
+const reader=new FileReader();
+reader.onload=()=>{
+save(reader.result,file.type.startsWith("video/")?"video":"image");
+};
+reader.readAsDataURL(file);
+}
+}
+
+$("theme").onclick=()=>{
+let t=document.documentElement.dataset.theme==="dark"?"light":"dark";
+document.documentElement.dataset.theme=t;
+localStorage.setItem(K.theme,t);
+document.querySelector('meta[name="theme-color"]').content=
+t==="dark"?"#171717":"#F6F4F1";
+};
+
+$("search").oninput=e=>{
+query=e.target.value.toLowerCase().trim();
+render();
+};
+
+$("addMedia").onclick=()=>openModal("media");
+$("addText").onclick=()=>openModal("text");
+$("close").onclick=closeModal;
+$("choose").onclick=()=>$("file").click();
+
+$("file").onchange=e=>{
+file=e.target.files[0];
+if(!file)return;
+
+previewURL=URL.createObjectURL(file);
+let video=file.type.startsWith("video/");
+
+$(video?"vidPreview":"imgPreview").src=previewURL;
+$(video?"vidPreview":"imgPreview").style.display="block";
+$("publish").disabled=false;
+};
+
+$("publish").onclick=publish;
+$("back").onclick=()=>$("viewer").classList.remove("open");
+$("menu").onclick=()=>toast("STATUSMINT updates");
+
+/* Existing global footer navigation connection */
+window.StatusMintFooterSetActive?.("statusView");
+
+window.addEventListener("statusmint:navigate",e=>{
+const target=e.detail?.target;
+
+if(target==="status"){
+window.StatusMintFooterSetActive?.("statusView");
+return;
+}
+
+if(target==="home"){
+window.StatusMintFooterSetActive?.("homeView");
+location.href="./dashboard.html";
+}
+
+if(target==="profile"){
+window.StatusMintFooterSetActive?.("profileView");
+location.href="./profile.html";
+}
+});
+
+document.documentElement.dataset.theme=
+localStorage.getItem(K.theme)==="dark"?"dark":"light";
+
+loadFeed().catch(()=>{
+$("brands").innerHTML=
+'<div class="empty">Could not load brand updates. Check your connection and refresh.</div>';
+});
+
+})();
+</script>
+</body>
+</html>
