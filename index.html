@@ -417,6 +417,10 @@ button {
   }
 }
 </style>
+
+<!-- CSS_ADSBLOCK_START -->
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
+<!-- CSS_ADSBLOCK_END -->
 </head>
 
 <body>
@@ -455,7 +459,6 @@ button {
 
   </header>
 
-
   <!-- PROMOTIONAL BANNER -->
 
   <div class="banner-wrap">
@@ -480,8 +483,7 @@ button {
     </div>
   </div>
 
-
-  <!-- SIGNUP FORM -->
+  <!-- SIGNUP AND LOGIN FORMS -->
 
   <main class="form-section">
 
@@ -607,7 +609,6 @@ button {
 
     </section>
 
-
     <!-- LOGIN FORM -->
 
     <section id="loginPanel" class="form-panel hidden">
@@ -683,7 +684,6 @@ button {
   </footer>
 
 </div>
-
 
 <script>
 (function () {
@@ -863,7 +863,6 @@ button {
     }
   });
 
-
   // LOGIN: BACKEND AUTHENTICATION
 
   loginForm.addEventListener("submit", async function (event) {
@@ -911,6 +910,18 @@ button {
       loginButton.textContent = "Login to Account";
     }
   });
+
+  // INITIAL MODE: SUPPORT LOGOUT REDIRECT
+
+  const requestedMode = new URLSearchParams(
+    window.location.search
+  ).get("mode");
+
+  if (requestedMode === "login") {
+    switchMode("login");
+  } else {
+    switchMode("signup");
+  }
 
   document.getElementById("year").textContent =
     new Date().getFullYear();
