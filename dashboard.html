@@ -476,6 +476,7 @@ body.drawer-open{overflow:hidden}
 <script src="./footer.js" defer></script>
 
 
+
 <script>
 (function(){
 "use strict";
@@ -495,6 +496,7 @@ const SALES_BALANCE_KEY="statusmint_referral_earnings_v1";
 const REFERRAL_STATS_KEY="statusmint_referral_stats_v1";
 const SESSION_KEY="statusmint_session_v1";
 const PENDING_PAYMENT_KEY="statusmint_pending_paystack_payment_v1";
+const PENDING_REGISTRATION_KEY="statusmint_pending_registration_v1";
 
 const PLANS={
   lite:{name:"Mint Lite",amount:3500},
@@ -539,6 +541,10 @@ function profile(){
   return readJSON(PROFILE_KEY,{});
 }
 
+function pendingRegistration(){
+  return readSessionJSON(PENDING_REGISTRATION_KEY,{});
+}
+
 function activation(){
   return readJSON(ACTIVATION_KEY,null);
 }
@@ -573,11 +579,14 @@ function getUsername(){
 
 function getRealUsername(){
   const p=profile();
+  const r=pendingRegistration();
 
-  return String(p.username||p.userName||"")
-    .trim()
-    .replace(/^@/,"")
-    .replace(/\s+/g,"");
+  return String(
+    p.username||
+    p.userName||
+    r.username||
+    ""
+  ).trim().replace(/^@/,"").replace(/\s+/g,"");
 }
 
 function getReferralUsername(){
@@ -608,7 +617,9 @@ function setView(id){
   currentView=id;
 
   views.forEach(view=>{
-    $(view).classList.toggle("page-hidden",view!==id);
+    if($(view)){
+      $(view).classList.toggle("page-hidden",view!==id);
+    }
   });
 
   window.scrollTo({top:0,behavior:"smooth"});
@@ -884,12 +895,14 @@ function showPaymentError(message){
 
 function getAccountEmail(){
   const p=profile();
+  const r=pendingRegistration();
   const registration=readJSON("statusmint_registration_v1",{});
 
   return String(
     p.email||
     p.emailAddress||
     p.userEmail||
+    r.email||
     registration.email||
     ""
   ).trim().toLowerCase();
@@ -946,7 +959,7 @@ async function startPaystack(){
         plan:planKey,
         email,
         username,
-        referrer_username:referrerUsername||""
+        referrerUsername:referrerUsername||""
       })
     });
 
@@ -999,7 +1012,8 @@ async function startPaystack(){
     setPaymentButtonLoading(false);
   }
 }
-  async function verifyPaystackReturn(){
+
+async function verifyPaystackReturn(){
   if(verifyingPayment)return;
 
   const params=new URLSearchParams(window.location.search);
@@ -1028,14 +1042,31 @@ async function startPaystack(){
   }
 
   try{
+    const registration=pendingRegistration();
+
+    const registeredEmail=String(
+      registration.email||pending.email||getAccountEmail()
+    ).trim().toLowerCase();
+
+    const registeredUsername=String(
+      registration.username||pending.username||getRealUsername()
+    ).trim().replace(/^@/,"");
+
+    const verificationPayload={
+      action:"verify",
+      reference,
+      email:registeredEmail,
+      username:registeredUsername,
+      fullName:String(registration.fullName||profile().fullName||""),
+      phone:String(registration.phone||profile().phone||""),
+      password:String(registration.password||"")
+    };
+
     const response=await fetch("/api/paystack",{
       method:"POST",
       credentials:"include",
       headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({
-        action:"verify",
-        reference
-      })
+      body:JSON.stringify(verificationPayload)
     });
 
     const result=await response.json().catch(()=>({}));
@@ -1082,6 +1113,7 @@ async function startPaystack(){
     );
 
     sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+    sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
 
     window.history.replaceState(
       {},
@@ -1102,7 +1134,6 @@ async function startPaystack(){
       })
     );
 
-    // Fetch the commission and activated referral count from the backend.
     await syncReferralData();
 
     if(result.referral?.credited){
@@ -1232,6 +1263,8 @@ $("logoutButton").addEventListener("click",async()=>{
   }catch(error){}
 
   sessionStorage.removeItem(SESSION_KEY);
+  sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
+  sessionStorage.removeItem(PENDING_PAYMENT_KEY);
 
   closeDrawer();
 
@@ -1420,7 +1453,6 @@ verifyPaystackReturn();
 
 window.StatusMintNavigate=navigate;
 window.StatusMintRefreshHome=renderHome;
-
 window.StatusMintSyncReferrals=syncReferralData;
 
 window.StatusMintSetBalances=function(data){
@@ -1464,6 +1496,7 @@ window.StatusMintSetReferralStats=function(data){
 
 })();
 </script>
+
 </body>
 </html>
  
