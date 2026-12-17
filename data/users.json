@@ -7,5 +7,17 @@
     "paymentReference": "SM-1797538166070-47681415128f",
     "activated": true,
     "activatedAt": "2026-12-17T20:10:10.000Z"
+  },
+  {
+    "id": "9bd0c15cd3c74b1bc0d158e98250ae1fd4fa17b2473bd590e89081f25b2d58ab",
+    "email": "ouiu@gmail.com",
+    "username": "Kiiiuy",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797543937469-abd0643b3b1d",
+    "passwordSalt": "9c7e011c1e9506337400f7ab4b5c705b",
+    "passwordHash": "8b78963a5e0ae596a8b6a25b17b8aeb8418d19df6165964928fcade50f95773089c0272efd0c02e783fe09d38b9cc5dce0fd0a5eacd3a482c401967414b24063",
+    "activated": true,
+    "activatedAt": "2026-12-17T21:46:26.000Z"
   }
 ]
