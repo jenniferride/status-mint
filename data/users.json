@@ -92,6 +92,56 @@
     "passwordSalt": "69d47b9a256c331b34e73a5f7c6003cb",
     "passwordHash": "0d614ae52dd0fda115c7cc048456bc0b3582b7d41a65668a7b7e62af81af7f6a5f09213782c41bf6e4b0ea92da2ad9648b2081a272663002691e0dc1da17425b",
     "activated": true,
-    "activatedAt": "2026-12-17T22:23:10.000Z"
+    "activatedAt": "2026-12-17T22:23:10.000Z",
+    "referrals": [
+      {
+        "username": "Otuyu",
+        "email": "itug@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1797546577431-2a35a489a2a1",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-17T22:30:12.000Z"
+      }
+    ],
+    "salesBalance": 55,
+    "referralEarnings": 55,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 55,
+      "todayEarnings": 55,
+      "referrals": [
+        {
+          "username": "Otuyu",
+          "email": "itug@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1797546577431-2a35a489a2a1",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-17T22:30:12.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "b05284ccd9a92fdc2faf3233f07e9af38700a52d2f5b6ecc9546641651b15ae1",
+    "email": "itug@gmail.com",
+    "username": "Otuyu",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797546577431-2a35a489a2a1",
+    "passwordSalt": "fda0cf12f6e41eb5befed208cb9a60be",
+    "passwordHash": "21f9eaac0f247d170fa5e475e24a9f688cfed331e7530be095cefa087d75562f85362e36ba47d07c9a0072373014d231e5ff560032c4fc6ba61e2f268a4199b2",
+    "activated": true,
+    "activatedAt": "2026-12-17T22:30:12.000Z"
   }
 ]
