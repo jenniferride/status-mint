@@ -477,18 +477,53 @@ body.drawer-open{overflow:hidden}
 
 
 
+
 <script>
 (function(){
 "use strict";
 
 if(window.StatusMintDashboardV3)return;
+
+const PROFILE_KEY="statusmint_profile_v1";
+const ACTIVATION_KEY="statusmint_activation_v1";
+
+/* REGISTRATION GATE */
+function hasCreatedAccount(){
+  try{
+    const p=JSON.parse(localStorage.getItem(PROFILE_KEY)||"null");
+
+    return !!(
+      p &&
+      typeof p==="object" &&
+      (
+        p.username ||
+        p.userName ||
+        p.email ||
+        p.emailAddress ||
+        p.fullName
+      )
+    );
+  }catch(e){
+    return false;
+  }
+}
+
+if(!hasCreatedAccount()){
+  const signupURL=new URL("./index.html",window.location.href);
+  const params=new URLSearchParams(window.location.search);
+  const ref=params.get("ref");
+
+  if(ref)signupURL.searchParams.set("ref",ref);
+
+  window.location.replace(signupURL.toString());
+  return;
+}
+
 window.StatusMintDashboardV3=true;
 
 const SUPPORT_URL="https://example.com";
 const PROMO_IMAGE_URL="";
 
-const PROFILE_KEY="statusmint_profile_v1";
-const ACTIVATION_KEY="statusmint_activation_v1";
 const THEME_KEY="statusmint_theme_v1";
 const DEPOSIT_KEY="statusmint_deposit_balance_v1";
 const TOTAL_BALANCE_KEY="statusmint_total_balance_v1";
@@ -738,7 +773,7 @@ function refreshDrawer(){
 
 function buildReferralLink(){
   const username=getUsername();
-  const base=window.location.origin+window.location.pathname;
+  const base=window.location.origin+"/index.html";
 
   const url=base+"?ref="+encodeURIComponent(username);
 
