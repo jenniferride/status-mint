@@ -881,17 +881,19 @@ function renderReferralOverview(){
   $("pendingReferrals").textContent=String(pending);
 }
 
+
+
+  
 async function syncReferralData(){
   if(referralSyncing)return;
 
   const username=getRealUsername();
+  const token=sessionStorage.getItem(SESSION_KEY);
 
   if(!username||!isActivated())return;
 
-  const token=sessionStorage.getItem(SESSION_KEY);
-
   if(!token){
-    console.warn("STATUSMINT referral sync: Login session token is missing.");
+    console.warn("STATUSMINT referral sync: Session token missing.");
     return;
   }
 
@@ -899,7 +901,7 @@ async function syncReferralData(){
 
   try{
     const response=await fetch(
-      "/api/referrals?username="+encodeURIComponent(username),
+      "/api/referrals",
       {
         method:"GET",
         credentials:"include",
@@ -922,7 +924,10 @@ async function syncReferralData(){
 
     const stats=result.stats||result.referralStats||{};
 
-    localStorage.setItem(SALES_BALANCE_KEY,String(sales));
+    localStorage.setItem(
+      SALES_BALANCE_KEY,
+      String(sales)
+    );
 
     localStorage.setItem(
       REFERRAL_STATS_KEY,
@@ -935,7 +940,9 @@ async function syncReferralData(){
         friendsJoined:Number(
           stats.friendsJoined??stats.activatedFriends??0
         ),
-        referrals:Array.isArray(stats.referrals)?stats.referrals:[]
+        referrals:Array.isArray(stats.referrals)
+          ?stats.referrals
+          :[]
       })
     );
 
@@ -947,11 +954,16 @@ async function syncReferralData(){
     );
 
   }catch(error){
-    console.warn("STATUSMINT referral sync:",error.message);
+    console.warn(
+      "STATUSMINT referral sync:",
+      error.message
+    );
   }finally{
     referralSyncing=false;
   }
 }
+
+
 
 function renderHome(){
   renderMembership();
