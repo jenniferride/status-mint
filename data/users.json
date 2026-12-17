@@ -30,7 +30,45 @@
     "passwordSalt": "199d7688c5a94be6bd2a11a66cc29af5",
     "passwordHash": "5ed52285a085266eafdef970747ee201601a709e24ec06049ed98a414a8bd4ad65648356237cde418fca40f718ecf89f93c0f989dac49e9d52e78fb5aef76199",
     "activated": true,
-    "activatedAt": "2026-12-17T22:07:41.000Z"
+    "activatedAt": "2026-12-17T22:07:41.000Z",
+    "referrals": [
+      {
+        "username": "Orpi",
+        "email": "olag@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1797546150506-64d8c7f2f28c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-17T22:23:10.000Z"
+      }
+    ],
+    "salesBalance": 55,
+    "referralEarnings": 55,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 55,
+      "todayEarnings": 55,
+      "referrals": [
+        {
+          "username": "Orpi",
+          "email": "olag@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1797546150506-64d8c7f2f28c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-17T22:23:10.000Z"
+        }
+      ]
+    }
   },
   {
     "id": "c5c21273f27d49c9b56b1899cde85de6797bcf1de05e1169d944357e6d408fa0",
@@ -43,5 +81,17 @@
     "passwordHash": "15c8fb5c6b164161258dba70745716ad300182e2aa0d3595673b0b03da69b11f29d6e1af20f0c33ad2733dbd03dc7d9f5a8876f854f23a23121bfb8595bdb415",
     "activated": true,
     "activatedAt": "2026-12-17T22:14:25.000Z"
+  },
+  {
+    "id": "1f681af1d3f91db8dd856f243f944f9b7a52c2748c4b519deae4458c87c9a7cf",
+    "email": "olag@gmail.com",
+    "username": "Orpi",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797546150506-64d8c7f2f28c",
+    "passwordSalt": "69d47b9a256c331b34e73a5f7c6003cb",
+    "passwordHash": "0d614ae52dd0fda115c7cc048456bc0b3582b7d41a65668a7b7e62af81af7f6a5f09213782c41bf6e4b0ea92da2ad9648b2081a272663002691e0dc1da17425b",
+    "activated": true,
+    "activatedAt": "2026-12-17T22:23:10.000Z"
   }
 ]
