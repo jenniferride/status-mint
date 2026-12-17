@@ -154,6 +154,56 @@
     "passwordSalt": "68fec05571d991d103ee9a2c97b2e2ee",
     "passwordHash": "de72db8a3634671333a85f78ac7ee1d2573e709008489f8183bfefc970616f6849513ed2be17aa55127186cc7bfc01e97161523e95461f46bcda56b7450cdef5",
     "activated": true,
-    "activatedAt": "2026-12-17T23:24:06.000Z"
+    "activatedAt": "2026-12-17T23:24:06.000Z",
+    "referrals": [
+      {
+        "username": "Oioyi",
+        "email": "pour@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1797549931941-4900a50fc2bd",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-17T23:26:24.000Z"
+      }
+    ],
+    "salesBalance": 55,
+    "referralEarnings": 55,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 55,
+      "todayEarnings": 55,
+      "referrals": [
+        {
+          "username": "Oioyi",
+          "email": "pour@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1797549931941-4900a50fc2bd",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-17T23:26:24.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "85deea553f8b3bbd871d334d18c9a2283f8946e5087f7f476f688e5f3e9c5d55",
+    "email": "pour@gmail.com",
+    "username": "Oioyi",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797549931941-4900a50fc2bd",
+    "passwordSalt": "6aa0eba9c1cbbc9a5d201a5d5806e970",
+    "passwordHash": "08ae2dee0d30cbeb218e2efcd9f5dd8e948d28979b7dfc09ad10039e30fd5e69a677e440cb4500db366df54a3d48419752fb6c7e6261482d6a01e3099262ebb6",
+    "activated": true,
+    "activatedAt": "2026-12-17T23:26:24.000Z"
   }
 ]
