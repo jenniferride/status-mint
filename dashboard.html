@@ -478,11 +478,13 @@ body.drawer-open{overflow:hidden}
 <script>
 (function(){
 "use strict";
+
 if(window.StatusMintDashboardV3)return;
 window.StatusMintDashboardV3=true;
 
 const SUPPORT_URL="https://example.com";
 const PROMO_IMAGE_URL="";
+
 const PROFILE_KEY="statusmint_profile_v1";
 const ACTIVATION_KEY="statusmint_activation_v1";
 const THEME_KEY="statusmint_theme_v1";
@@ -491,248 +493,537 @@ const TOTAL_BALANCE_KEY="statusmint_total_balance_v1";
 const SALES_BALANCE_KEY="statusmint_referral_earnings_v1";
 const REFERRAL_STATS_KEY="statusmint_referral_stats_v1";
 const SESSION_KEY="statusmint_session_v1";
+const PENDING_PAYMENT_KEY="statusmint_pending_paystack_payment_v1";
 
 const PLANS={
   lite:{name:"Mint Lite",amount:3500},
   pro:{name:"Mint Pro",amount:5500},
   creator:{name:"Mint Creator",amount:10500}
 };
-const PLAN_BY_AMOUNT={3500:"lite",5500:"pro",10500:"creator"};
+
+const PLAN_BY_AMOUNT={
+  3500:"lite",
+  5500:"pro",
+  10500:"creator"
+};
+
 const PLAN_ORDER=["lite","pro","creator"];
 
 const $=id=>document.getElementById(id);
 const views=["membershipView","paymentView","fetchView","homeView"];
+
 let selectedAmount=null;
 let balanceMode="total";
 let currentView="membershipView";
+let verifyingPayment=false;
 
 function readJSON(key,fallback){
-  try{return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback));}
-  catch(e){return fallback;}
+  try{
+    return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback));
+  }catch(e){
+    return fallback;
+  }
 }
-function profile(){return readJSON(PROFILE_KEY,{});}
-function activation(){return readJSON(ACTIVATION_KEY,null);}
+
+function readSessionJSON(key,fallback){
+  try{
+    return JSON.parse(sessionStorage.getItem(key)||JSON.stringify(fallback));
+  }catch(e){
+    return fallback;
+  }
+}
+
+function profile(){
+  return readJSON(PROFILE_KEY,{});
+}
+
+function activation(){
+  return readJSON(ACTIVATION_KEY,null);
+}
+
 function isActivated(){
   const a=activation();
-  return !!(a?.active&&a?.paymentVerified===true);
+
+  return !!(
+    a &&
+    a.active===true &&
+    a.paymentVerified===true
+  );
 }
+
 function money(value){
-  return "₦"+Number(value||0).toLocaleString("en-NG",{minimumFractionDigits:2,maximumFractionDigits:2});
+  return "₦"+Number(value||0).toLocaleString("en-NG",{
+    minimumFractionDigits:2,
+    maximumFractionDigits:2
+  });
 }
+
 function getUsername(){
   const p=profile();
-  return String(p.username||p.userName||p.fullName||"member").trim().replace(/^@/,"").replace(/\s+/g,"");
+
+  return String(
+    p.username||
+    p.userName||
+    p.fullName||
+    "member"
+  ).trim().replace(/^@/,"").replace(/\s+/g,"");
 }
+
 function showToast(message){
   const toast=$("toast");
+
   toast.textContent=message;
   toast.classList.add("show");
+
   clearTimeout(showToast.timer);
-  showToast.timer=setTimeout(()=>toast.classList.remove("show"),1900);
+
+  showToast.timer=setTimeout(()=>{
+    toast.classList.remove("show");
+  },1900);
 }
+
 function setView(id){
   if(!$(id))return;
+
   currentView=id;
-  views.forEach(view=>$(view).classList.toggle("page-hidden",view!==id));
+
+  views.forEach(view=>{
+    $(view).classList.toggle("page-hidden",view!==id);
+  });
+
   window.scrollTo({top:0,behavior:"smooth"});
-  if(window.StatusMintFooterSetActive)window.StatusMintFooterSetActive(id);
+
+  if(window.StatusMintFooterSetActive){
+    window.StatusMintFooterSetActive(id);
+  }
 }
+
 function applyTheme(theme){
   document.documentElement.dataset.theme=theme;
   localStorage.setItem(THEME_KEY,theme);
+
   $("themeIcon").innerHTML=theme==="dark"
     ?'<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'
     :'<path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
-  $("themeToggle").setAttribute("aria-label",theme==="dark"?"Switch to light theme":"Switch to dark theme");
-  document.querySelector('meta[name="theme-color"]').content=theme==="dark"?"#171717":"#F6F4F1";
+
+  $("themeToggle").setAttribute(
+    "aria-label",
+    theme==="dark"?"Switch to light theme":"Switch to dark theme"
+  );
+
+  const themeMeta=document.querySelector('meta[name="theme-color"]');
+
+  if(themeMeta){
+    themeMeta.content=theme==="dark"?"#171717":"#F6F4F1";
+  }
 }
+
 function getSalesBalance(){
   return Number(localStorage.getItem(SALES_BALANCE_KEY)||0);
 }
+
 function getTotalBalance(){
   const saved=localStorage.getItem(TOTAL_BALANCE_KEY);
+
   if(saved!==null)return Number(saved||0);
+
   return Number(localStorage.getItem(DEPOSIT_KEY)||0);
 }
+
 function renderBalance(){
   const total=getTotalBalance();
   const sales=getSalesBalance();
+
   const value=balanceMode==="sales"?sales:total;
+
   $("homeBalance").textContent=money(value);
-  $("balanceTypeLabel").textContent=balanceMode==="sales"?"Sales Balance":"Total Balance";
-  $("balanceSubtitle").textContent=balanceMode==="sales"?"Your referral and sales earnings":"Your available platform balance";
-  document.querySelectorAll("[data-balance]").forEach(btn=>btn.classList.toggle("active",btn.dataset.balance===balanceMode));
+
+  $("balanceTypeLabel").textContent=
+    balanceMode==="sales"?"Sales Balance":"Total Balance";
+
+  $("balanceSubtitle").textContent=
+    balanceMode==="sales"
+      ?"Your referral and sales earnings"
+      :"Your available platform balance";
+
+  document.querySelectorAll("[data-balance]").forEach(btn=>{
+    btn.classList.toggle(
+      "active",
+      btn.dataset.balance===balanceMode
+    );
+  });
 }
+
 function getPlanKey(plan){
   const normalized=String(plan||"").toLowerCase();
+
   if(normalized.includes("creator"))return "creator";
   if(normalized.includes("pro"))return "pro";
+
   return "lite";
 }
+
 function renderMembership(){
   const a=activation()||{};
   const p=profile();
+
   const plan=a.plan||"Mint Lite";
   const planKey=getPlanKey(plan);
+
   $("homePlanName").textContent=plan;
   $("membershipBadge").textContent="ACTIVE";
-  $("walletUsername").textContent=(p.username?"@"+p.username:(p.fullName||"STATUSMINT MEMBER")).toUpperCase();
+
+  $("walletUsername").textContent=(
+    p.username
+      ?"@"+p.username
+      :(p.fullName||"STATUSMINT MEMBER")
+  ).toUpperCase();
 
   const canUpgrade=planKey!=="creator";
+
   $("upgradeButton").disabled=!canUpgrade;
-  $("upgradeButton").title=planKey==="lite"?"Upgrade to Mint Pro":planKey==="pro"?"Upgrade to Mint Creator":"You are already on the highest plan";
+
+  $("upgradeButton").title=
+    planKey==="lite"
+      ?"Upgrade to Mint Pro"
+      :planKey==="pro"
+        ?"Upgrade to Mint Creator"
+        :"You are already on the highest plan";
+
   $("upgradeButton").innerHTML=canUpgrade
     ?'<svg viewBox="0 0 24 24" fill="none"><path d="m12 3 2.3 5 5.5.8-4 3.9.9 5.5-4.7-2.6-4.7 2.6.9-5.5-4-3.9 5.5-.8L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M7 21h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Upgrade'
     :'<svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Highest plan';
 }
+
 function refreshDrawer(){
   const p=profile();
   const a=activation()||{};
-  $("drawerUsername").textContent=p.username?"@"+p.username:(p.fullName||"STATUSMINT MEMBER");
+
+  $("drawerUsername").textContent=
+    p.username?"@"+p.username:(p.fullName||"STATUSMINT MEMBER");
+
   $("drawerPlan").textContent=a.plan||"Membership";
 }
+
 function buildReferralLink(){
   const username=getUsername();
   const base=window.location.origin+window.location.pathname;
+
   const url=base+"?ref="+encodeURIComponent(username);
+
   $("referralUrl").textContent=url;
   $("referralUrl").title=url;
+
   return url;
 }
+
 function renderReferralOverview(){
   const stats=readJSON(REFERRAL_STATS_KEY,{});
+
   const referrals=Array.isArray(stats.referrals)?stats.referrals:[];
-  const activatedFromList=referrals.filter(r=>r&&(r.active===true||r.activated===true||r.status==="active"||r.status==="activated")).length;
-  const joined=Number(stats.activatedFriends??stats.friendsJoined??activatedFromList);
+
+  const activatedFromList=referrals.filter(r=>
+    r&&(
+      r.active===true||
+      r.activated===true||
+      r.status==="active"||
+      r.status==="activated"
+    )
+  ).length;
+
+  const joined=Number(
+    stats.activatedFriends??stats.friendsJoined??activatedFromList
+  );
+
   const pending=Number(stats.pending??0);
   const earnings=Number(stats.totalEarnings??getSalesBalance());
   const today=Number(stats.todayEarnings??0);
+
   $("overviewEarnings").textContent=money(earnings);
   $("todayEarnings").textContent="+"+money(today);
   $("friendsJoined").textContent=String(joined);
   $("qualifiedReferrals").textContent=String(Number(stats.qualified??joined));
   $("pendingReferrals").textContent=String(pending);
 }
+
 function renderHome(){
   renderMembership();
   renderBalance();
   buildReferralLink();
   renderReferralOverview();
   refreshDrawer();
+
   if(PROMO_IMAGE_URL){
     $("promoBanner").style.backgroundImage="url('"+PROMO_IMAGE_URL+"')";
     $("promoBanner").style.backgroundSize="cover";
     $("promoBanner").style.backgroundPosition="center";
   }
 }
+
 function openPayment(amount){
   selectedAmount=amount||null;
+
   $("amountSelection").classList.toggle("page-hidden",!!amount);
   $("paymentDetails").classList.toggle("page-hidden",!amount);
+
   $("amountError").classList.remove("show");
   $("paymentError").textContent="";
   $("paymentError").classList.remove("show");
+
   $("paymentAmount").textContent=amount?money(amount):"Select amount";
-  $("paymentPlanLabel").textContent=amount?(PLANS[PLAN_BY_AMOUNT[amount]]?.name.toUpperCase()+" MEMBERSHIP"):"MEMBERSHIP";
+
+  $("paymentPlanLabel").textContent=amount
+    ?PLANS[PLAN_BY_AMOUNT[amount]]?.name.toUpperCase()+" MEMBERSHIP"
+    :"MEMBERSHIP";
+
   setView("paymentView");
 }
+
 function choosePlan(plan){
   const chosen=PLANS[plan];
+
   if(!chosen)return;
+
   setView("fetchView");
-  window.setTimeout(()=>openPayment(chosen.amount),350);
+
+  window.setTimeout(()=>{
+    openPayment(chosen.amount);
+  },350);
 }
+
 function showPaymentError(message){
   const el=$("paymentError");
+
   el.textContent=message||"Unable to start payment. Please try again.";
   el.classList.add("show");
 }
+
 function getAccountEmail(){
   const p=profile();
-  return String(p.email||p.emailAddress||p.userEmail||readJSON("statusmint_registration_v1",{}).email||"").trim();
+  const registration=readJSON("statusmint_registration_v1",{});
+
+  return String(
+    p.email||
+    p.emailAddress||
+    p.userEmail||
+    registration.email||
+    ""
+  ).trim().toLowerCase();
 }
+
+function setPaymentButtonLoading(loading){
+  const button=$("confirmPayment");
+
+  button.disabled=loading;
+
+  button.textContent=loading
+    ?"Connecting to Paystack…"
+    :"Continue to Paystack";
+}
+
 async function startPaystack(){
   const planKey=PLAN_BY_AMOUNT[selectedAmount];
   const chosen=PLANS[planKey];
+
   if(!chosen){
     $("amountError").classList.add("show");
     return;
   }
+
   const email=getAccountEmail();
+
   if(!email){
     showPaymentError("Your registered email was not found. Please sign in again.");
     return;
   }
-  const button=$("confirmPayment");
-  button.disabled=true;
-  button.textContent="Connecting to Paystack…";
+
+  setPaymentButtonLoading(true);
   $("paymentError").classList.remove("show");
+
   try{
     const response=await fetch("/api/paystack",{
       method:"POST",
       credentials:"include",
       headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({action:"initialize",plan:planKey,email})
+      body:JSON.stringify({
+        action:"initialize",
+        plan:planKey,
+        email
+      })
     });
+
     const result=await response.json().catch(()=>({}));
     const payload=result.data||result;
-    const authorizationUrl=payload.authorization_url||payload.authorizationUrl;
-    const reference=payload.reference||result.reference;
-    if(!response.ok||result.success===false||!authorizationUrl){
-      throw new Error(result.message||payload.message||"Paystack could not initialize this payment.");
+
+    const authorizationUrl=
+      payload.authorization_url||
+      payload.authorizationUrl;
+
+    const reference=
+      payload.reference||
+      result.reference;
+
+    if(
+      !response.ok||
+      result.success!==true||
+      !authorizationUrl||
+      !reference
+    ){
+      throw new Error(
+        result.message||
+        payload.message||
+        "Paystack could not initialize this payment."
+      );
     }
-    sessionStorage.setItem("statusmint_pending_paystack_payment_v1",JSON.stringify({reference,plan:planKey,amount:selectedAmount,email,createdAt:Date.now()}));
-    window.location.assign(authorizationUrl);
+
+    const pending={
+      reference,
+      plan:planKey,
+      amount:selectedAmount,
+      email,
+      createdAt:Date.now()
+    };
+
+    sessionStorage.setItem(
+      PENDING_PAYMENT_KEY,
+      JSON.stringify(pending)
+    );
+
+    window.location.href=authorizationUrl;
+
   }catch(error){
-    showPaymentError(error.message||"Payment initialization failed. Please try again.");
-    button.disabled=false;
-    button.textContent="Continue to Paystack";
+    showPaymentError(
+      error.message||"Payment initialization failed. Please try again."
+    );
+
+    setPaymentButtonLoading(false);
   }
 }
-async function verifyPaystackReturn(){
+  async function verifyPaystackReturn(){
+  if(verifyingPayment)return;
+
   const params=new URLSearchParams(window.location.search);
-  const reference=params.get("reference")||params.get("trxref");
-  if(!reference)return;
-  const pending=readJSON("statusmint_pending_paystack_payment_v1",null);
-  if(!pending||!pending.plan)return;
+
+  const pending=readSessionJSON(PENDING_PAYMENT_KEY,null);
+
+  const urlReference=
+    params.get("reference")||
+    params.get("trxref");
+
+  // Use the saved reference if Paystack returns without a query reference.
+  const reference=urlReference||pending?.reference;
+
+  if(!reference||!pending?.plan){
+    return;
+  }
+
+  // Never verify a reference different from the one initialized for this session.
+  if(pending.reference&&reference!==pending.reference){
+    showToast("Payment reference mismatch. Please contact support.");
+    return;
+  }
+
+  verifyingPayment=true;
+
   setView("fetchView");
+
   const statusText=$("fetchView").querySelector("p");
-  if(statusText)statusText.textContent="Verifying your Paystack payment…";
+
+  if(statusText){
+    statusText.textContent="Verifying your Paystack payment…";
+  }
+
   try{
     const response=await fetch("/api/paystack",{
       method:"POST",
       credentials:"include",
       headers:{"Content-Type":"application/json"},
-      body:JSON.stringify({action:"verify",reference})
+      body:JSON.stringify({
+        action:"verify",
+        reference
+      })
     });
+
     const result=await response.json().catch(()=>({}));
+
     const user=result.user||result.data?.user||{};
-    const verified=(result.success===true||result.status==="success") &&
-      (user.activated===true||result.activated===true||result.membership?.active===true);
-    if(!response.ok||!verified)throw new Error(result.message||"Payment could not be verified. Your membership has not been activated.");
-    const planName=user.plan||PLANS[pending.plan]?.name||"Membership";
-    const amount=Number(user.amount||pending.amount||PLANS[pending.plan]?.amount||0);
-    localStorage.setItem(ACTIVATION_KEY,JSON.stringify({
-      active:true,
-      paymentVerified:true,
-      plan:planName,
-      amount,
-      paymentReference:reference,
-      activatedAt:user.activatedAt||new Date().toISOString()
-    }));
-    sessionStorage.removeItem("statusmint_pending_paystack_payment_v1");
-    window.history.replaceState({},document.title,window.location.pathname);
+
+    const verified=
+      response.ok&&
+      result.success===true&&
+      (
+        user.activated===true||
+        result.activated===true||
+        result.membership?.active===true
+      );
+
+    if(!verified){
+      throw new Error(
+        result.message||
+        "Payment could not be verified. Your membership has not been activated."
+      );
+    }
+
+    const planName=
+      user.plan||
+      PLANS[pending.plan]?.name||
+      "Membership";
+
+    const amount=Number(
+      user.amount||
+      pending.amount||
+      PLANS[pending.plan]?.amount||
+      0
+    );
+
+    // Only verified backend responses can write an active membership.
+    localStorage.setItem(
+      ACTIVATION_KEY,
+      JSON.stringify({
+        active:true,
+        paymentVerified:true,
+        plan:planName,
+        amount,
+        paymentReference:reference,
+        activatedAt:user.activatedAt||new Date().toISOString()
+      })
+    );
+
+    sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+
+    window.history.replaceState(
+      {},
+      document.title,
+      window.location.pathname
+    );
+
     renderHome();
     setView("homeView");
-    window.dispatchEvent(new CustomEvent("statusmint:activated",{detail:{plan:planName,amount,reference}}));
+
+    window.dispatchEvent(
+      new CustomEvent("statusmint:activated",{
+        detail:{
+          plan:planName,
+          amount,
+          reference
+        }
+      })
+    );
+
   }catch(error){
-    sessionStorage.removeItem("statusmint_pending_paystack_payment_v1");
-    window.history.replaceState({},document.title,window.location.pathname);
+    // Keep the pending reference so the user can retry verification.
     setView("membershipView");
-    showToast(error.message||"Payment verification failed");
+
+    showToast(
+      error.message||"Payment verification failed. Please try again."
+    );
+
+  }finally{
+    verifyingPayment=false;
   }
 }
- /* PAGE NAVIGATION */
+
+/* PAGE NAVIGATION */
 function navigate(target){
   if(!isActivated()){
     setView("membershipView");
@@ -752,23 +1043,31 @@ function navigate(target){
   }
 
   if(target==="promote"){
-    $("referralOverview").scrollIntoView({behavior:"smooth",block:"start"});
+    $("referralOverview").scrollIntoView({
+      behavior:"smooth",
+      block:"start"
+    });
   }
 }
 
 /* DRAWER OPEN/CLOSE */
 function openDrawer(){
   refreshDrawer();
+
   $("drawerBackdrop").classList.add("open");
   $("drawerBackdrop").setAttribute("aria-hidden","false");
+
   document.body.classList.add("drawer-open");
+
   $("menuToggle").setAttribute("aria-expanded","true");
 }
 
 function closeDrawer(){
   $("drawerBackdrop").classList.remove("open");
   $("drawerBackdrop").setAttribute("aria-hidden","true");
+
   document.body.classList.remove("drawer-open");
+
   $("menuToggle").setAttribute("aria-expanded","false");
 }
 
@@ -785,13 +1084,18 @@ document.addEventListener("keydown",event=>{
 
 /* THEME */
 $("themeToggle").addEventListener("click",()=>{
-  applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+  applyTheme(
+    document.documentElement.dataset.theme==="dark"
+      ?"light"
+      :"dark"
+  );
 });
 
 /* DRAWER NAVIGATION */
 document.querySelectorAll("[data-drawer-route]").forEach(button=>{
   button.addEventListener("click",()=>{
     const target=button.dataset.drawerRoute;
+
     closeDrawer();
     navigate(target);
   });
@@ -810,6 +1114,7 @@ $("needHelpButton").addEventListener("click",()=>{
 /* LOGOUT */
 $("logoutButton").addEventListener("click",async()=>{
   const button=$("logoutButton");
+
   button.disabled=true;
 
   const token=sessionStorage.getItem(SESSION_KEY);
@@ -827,7 +1132,9 @@ $("logoutButton").addEventListener("click",async()=>{
   }catch(error){}
 
   sessionStorage.removeItem(SESSION_KEY);
+
   closeDrawer();
+
   window.location.assign("/?mode=login");
 });
 
@@ -870,6 +1177,7 @@ $("generateDetails").addEventListener("click",()=>{
 
   $("amountSelection").classList.add("page-hidden");
   $("paymentDetails").classList.remove("page-hidden");
+
   $("paymentError").classList.remove("show");
 });
 
@@ -881,6 +1189,7 @@ document.querySelectorAll("[data-copy]").forEach(btn=>{
       await navigator.clipboard.writeText(value);
     }catch(e){
       const temp=document.createElement("textarea");
+
       temp.value=value;
       document.body.appendChild(temp);
       temp.select();
@@ -943,6 +1252,7 @@ $("copyReferral").addEventListener("click",async()=>{
     await navigator.clipboard.writeText(url);
   }catch(e){
     const temp=document.createElement("textarea");
+
     temp.value=url;
     document.body.appendChild(temp);
     temp.select();
@@ -957,7 +1267,13 @@ $("copyReferral").addEventListener("click",async()=>{
 window.addEventListener("statusmint:navigate",event=>{
   const target=event.detail&&event.detail.target;
 
-  if(["home","status","profile","withdraw","promote"].includes(target)){
+  if([
+    "home",
+    "status",
+    "profile",
+    "withdraw",
+    "promote"
+  ].includes(target)){
     navigate(target);
   }
 });
@@ -966,7 +1282,11 @@ window.addEventListener("statusmint:balance-updated",renderBalance);
 window.addEventListener("statusmint:referral-updated",renderReferralOverview);
 
 window.addEventListener("storage",event=>{
-  if([TOTAL_BALANCE_KEY,DEPOSIT_KEY,SALES_BALANCE_KEY].includes(event.key)){
+  if([
+    TOTAL_BALANCE_KEY,
+    DEPOSIT_KEY,
+    SALES_BALANCE_KEY
+  ].includes(event.key)){
     renderBalance();
   }
 
@@ -992,6 +1312,7 @@ if(isActivated()){
   setView("membershipView");
 }
 
+// Check for Paystack's return immediately after the page loads.
 verifyPaystackReturn();
 
 window.StatusMintNavigate=navigate;
@@ -1001,11 +1322,17 @@ window.StatusMintSetBalances=function(data){
   if(!data)return;
 
   if(data.total!==undefined){
-    localStorage.setItem(TOTAL_BALANCE_KEY,String(Number(data.total)||0));
+    localStorage.setItem(
+      TOTAL_BALANCE_KEY,
+      String(Number(data.total)||0)
+    );
   }
 
   if(data.sales!==undefined){
-    localStorage.setItem(SALES_BALANCE_KEY,String(Number(data.sales)||0));
+    localStorage.setItem(
+      SALES_BALANCE_KEY,
+      String(Number(data.sales)||0)
+    );
   }
 
   renderBalance();
@@ -1014,11 +1341,13 @@ window.StatusMintSetBalances=function(data){
 window.StatusMintSetReferralStats=function(data){
   if(!data)return;
 
-  localStorage.setItem(REFERRAL_STATS_KEY,JSON.stringify(data));
+  localStorage.setItem(
+    REFERRAL_STATS_KEY,
+    JSON.stringify(data)
+  );
+
   renderReferralOverview();
 };
 
 })();
 </script>
-</body>
-</html>   
