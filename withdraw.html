@@ -1,0 +1,1624 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F6F4F1">
+<title>STATUSMINT — Withdraw</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --paper:#F6F4F1;
+  --surface:#FFFFFF;
+  --soft:#F0EDE7;
+  --stone:#E4DED2;
+  --coral:#F95C4B;
+  --black:#000000;
+  --muted:#77736D;
+  --border:#E5E0D8;
+  --green:#21834C;
+  --shadow:0 8px 25px rgba(0,0,0,.045);
+}
+
+:root[data-theme="dark"] {
+  --paper:#171717;
+  --surface:#202020;
+  --soft:#292929;
+  --stone:#383838;
+  --black:#FFFFFF;
+  --muted:#AAA49B;
+  --border:#383838;
+  --shadow:0 8px 25px rgba(0,0,0,.15);
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  -webkit-tap-highlight-color:transparent;
+}
+
+body {
+  min-height:100vh;
+  background:var(--paper);
+  color:var(--black);
+  font-family:'Poppins',sans-serif;
+  letter-spacing:-.45px;
+  -webkit-font-smoothing:antialiased;
+}
+
+button,input {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+.page {
+  width:100%;
+  max-width:520px;
+  min-height:100vh;
+  margin:auto;
+  padding-bottom:105px;
+  overflow:hidden;
+}
+
+/* HEADER */
+
+.header {
+  height:91px;
+  padding:0 22px;
+  display:flex;
+  align-items:center;
+  gap:15px;
+  background:var(--surface);
+  border-bottom:1px solid var(--border);
+}
+
+.menu-button {
+  width:43px;
+  height:43px;
+  flex-shrink:0;
+  border:0;
+  border-radius:15px;
+  background:var(--soft);
+  color:var(--black);
+  display:grid;
+  place-items:center;
+}
+
+.menu-button svg {
+  width:23px;
+  height:23px;
+}
+
+.header-copy {
+  flex:1;
+  min-width:0;
+}
+
+.header-title {
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:-.9px;
+}
+
+.header-subtitle {
+  font-size:12px;
+  color:var(--muted);
+  margin-top:2px;
+}
+
+.header-add {
+  width:43px;
+  height:43px;
+  border:0;
+  border-radius:50%;
+  background:var(--soft);
+  color:var(--black);
+  display:grid;
+  place-items:center;
+}
+
+.header-add svg {
+  width:22px;
+  height:22px;
+}
+
+/* CONTENT */
+
+.content {
+  padding:23px 22px 30px;
+}
+
+/* TOTAL WITHDRAWN */
+
+.total-card {
+  min-height:174px;
+  padding:25px 23px;
+  border-radius:23px;
+  background:var(--coral);
+  color:#FFFFFF;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 9px 22px rgba(249,92,75,.14);
+}
+
+.total-card::before {
+  content:"";
+  position:absolute;
+  width:180px;
+  height:180px;
+  border-radius:50%;
+  border:1px solid rgba(255,255,255,.15);
+  right:-65px;
+  top:-85px;
+}
+
+.total-card::after {
+  content:"";
+  position:absolute;
+  width:115px;
+  height:115px;
+  border-radius:50%;
+  background:rgba(0,0,0,.055);
+  right:-24px;
+  top:-28px;
+}
+
+.total-label {
+  position:relative;
+  z-index:1;
+  display:flex;
+  align-items:center;
+  gap:9px;
+  font-size:13px;
+  font-weight:650;
+  color:rgba(255,255,255,.9);
+}
+
+.total-label svg {
+  width:18px;
+  height:18px;
+  flex-shrink:0;
+}
+
+.total-value {
+  position:relative;
+  z-index:1;
+  margin-top:27px;
+  font-size:35px;
+  line-height:1.2;
+  font-weight:800;
+  letter-spacing:-1.7px;
+}
+
+/* WALLET TABS */
+
+.wallet-tabs {
+  width:100%;
+  margin-top:23px;
+  padding:6px;
+  min-height:63px;
+  display:flex;
+  border:1px solid var(--border);
+  background:var(--soft);
+  border-radius:40px;
+}
+
+.wallet-tab {
+  flex:1;
+  min-width:0;
+  border:0;
+  border-radius:35px;
+  background:transparent;
+  color:var(--muted);
+  font-size:13px;
+  font-weight:750;
+  transition:.2s ease;
+}
+
+.wallet-tab.active {
+  background:var(--coral);
+  color:#FFFFFF;
+  box-shadow:0 5px 13px rgba(249,92,75,.18);
+}
+
+/* BALANCE */
+
+.balance-section {
+  padding:43px 10px 33px;
+  text-align:center;
+}
+
+.balance-label {
+  color:var(--muted);
+  font-size:14px;
+  font-weight:600;
+}
+
+.balance-value {
+  font-size:37px;
+  font-weight:800;
+  letter-spacing:-1.7px;
+  margin-top:12px;
+  line-height:1.2;
+}
+
+.minimum-label {
+  color:var(--muted);
+  font-size:12px;
+  margin-top:17px;
+}
+
+/* BANK EMPTY STATE */
+
+.bank-empty {
+  border:1px solid var(--border);
+  border-radius:23px;
+  background:var(--surface);
+  padding:29px 20px 21px;
+  text-align:center;
+  box-shadow:var(--shadow);
+}
+
+.bank-icon {
+  width:52px;
+  height:52px;
+  margin:0 auto 15px;
+  border-radius:17px;
+  display:grid;
+  place-items:center;
+  background:rgba(249,92,75,.09);
+  color:var(--coral);
+}
+
+.bank-icon svg {
+  width:29px;
+  height:29px;
+}
+
+.bank-empty h3 {
+  font-size:17px;
+  font-weight:800;
+  margin-bottom:7px;
+}
+
+.bank-empty p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.7;
+}
+
+.primary-button {
+  width:100%;
+  min-height:57px;
+  margin-top:21px;
+  border:0;
+  border-radius:17px;
+  background:var(--coral);
+  color:#FFFFFF;
+  font-size:14px;
+  font-weight:750;
+  box-shadow:0 6px 15px rgba(249,92,75,.17);
+}
+
+.primary-button svg {
+  width:19px;
+  height:19px;
+  vertical-align:middle;
+  margin-right:7px;
+}
+
+/* WITHDRAW FORM */
+
+.withdraw-form {
+  border:1px solid var(--border);
+  border-radius:23px;
+  background:var(--surface);
+  padding:21px 18px;
+  box-shadow:var(--shadow);
+}
+
+.section-label {
+  font-size:14px;
+  font-weight:750;
+  margin-bottom:11px;
+}
+
+.amount-wrap {
+  min-height:61px;
+  border:1.3px solid var(--border);
+  background:var(--soft);
+  border-radius:16px;
+  display:flex;
+  align-items:center;
+  padding:0 15px;
+  gap:8px;
+  transition:.2s ease;
+}
+
+.amount-wrap:focus-within {
+  border-color:var(--coral);
+  box-shadow:0 0 0 3px rgba(249,92,75,.08);
+}
+
+.currency-symbol {
+  font-size:18px;
+  font-weight:750;
+  color:var(--muted);
+}
+
+.amount-wrap input {
+  width:100%;
+  min-width:0;
+  height:58px;
+  border:0;
+  outline:0;
+  background:transparent;
+  color:var(--black);
+  font-size:21px;
+  font-weight:750;
+  letter-spacing:-.7px;
+}
+
+.amount-wrap input::placeholder {
+  color:var(--muted);
+  opacity:.65;
+}
+
+.amount-hint {
+  margin-top:8px;
+  font-size:11px;
+  color:var(--muted);
+}
+
+.saved-bank {
+  margin-top:21px;
+}
+
+.saved-bank-row {
+  min-height:65px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:12px 13px;
+  background:var(--soft);
+  border:1px solid var(--border);
+  border-radius:15px;
+}
+
+.saved-bank-icon {
+  width:39px;
+  height:39px;
+  flex-shrink:0;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  background:rgba(249,92,75,.1);
+  color:var(--coral);
+}
+
+.saved-bank-icon svg {
+  width:21px;
+  height:21px;
+}
+
+.saved-bank-copy {
+  flex:1;
+  min-width:0;
+}
+
+.saved-bank-copy strong {
+  display:block;
+  font-size:12px;
+  font-weight:750;
+  overflow-wrap:anywhere;
+}
+
+.saved-bank-copy span {
+  display:block;
+  font-size:11px;
+  color:var(--muted);
+  margin-top:3px;
+}
+
+.change-bank {
+  border:0;
+  background:transparent;
+  color:var(--coral);
+  font-size:11px;
+  font-weight:750;
+  padding:6px 0 6px 5px;
+}
+
+.withdraw-button {
+  width:100%;
+  min-height:57px;
+  margin-top:19px;
+  border:0;
+  border-radius:17px;
+  background:var(--coral);
+  color:#FFFFFF;
+  font-size:15px;
+  font-weight:750;
+  box-shadow:0 6px 15px rgba(249,92,75,.17);
+}
+
+.withdraw-button:disabled {
+  opacity:.45;
+  cursor:not-allowed;
+  box-shadow:none;
+}
+
+/* HISTORY */
+
+.history-section {
+  margin-top:31px;
+}
+
+.history-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:13px;
+}
+
+.history-heading h3 {
+  font-size:16px;
+  font-weight:800;
+}
+
+.history-heading span {
+  color:var(--muted);
+  font-size:10px;
+}
+
+.history-list {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.history-item {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:15px 14px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:16px;
+}
+
+.history-left {
+  min-width:0;
+}
+
+.history-amount {
+  font-size:14px;
+  font-weight:800;
+}
+
+.history-date {
+  color:var(--muted);
+  font-size:10px;
+  margin-top:4px;
+}
+
+.history-status {
+  flex-shrink:0;
+  font-size:10px;
+  font-weight:750;
+  padding:7px 10px;
+  border-radius:20px;
+  background:var(--soft);
+  color:var(--muted);
+}
+
+.history-status.approved {
+  color:var(--green);
+  background:rgba(33,131,76,.1);
+}
+
+.history-status.rejected {
+  color:#D92F2F;
+  background:rgba(217,47,47,.09);
+}
+
+.history-empty {
+  padding:28px 15px;
+  text-align:center;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:17px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+.history-empty svg {
+  width:30px;
+  height:30px;
+  display:block;
+  margin:0 auto 10px;
+  opacity:.55;
+}
+
+/* DRAWER */
+
+.drawer-backdrop {
+  position:fixed;
+  inset:0;
+  z-index:1000;
+  background:rgba(0,0,0,.42);
+  opacity:0;
+  visibility:hidden;
+  transition:.25s ease;
+}
+
+.drawer-backdrop.show {
+  opacity:1;
+  visibility:visible;
+}
+
+.account-drawer {
+  position:fixed;
+  z-index:1001;
+  top:0;
+  right:0;
+  width:min(360px,88vw);
+  height:100dvh;
+  padding:55px 20px 28px;
+  background:var(--paper);
+  transform:translateX(105%);
+  transition:transform .28s ease;
+  display:flex;
+  flex-direction:column;
+  overflow-y:auto;
+  box-shadow:-12px 0 35px rgba(0,0,0,.1);
+}
+
+.account-drawer.open {
+  transform:translateX(0);
+}
+
+.drawer-close {
+  position:absolute;
+  top:17px;
+  right:18px;
+  width:37px;
+  height:37px;
+  border:0;
+  border-radius:50%;
+  background:var(--soft);
+  color:var(--black);
+  display:grid;
+  place-items:center;
+}
+
+.drawer-close svg {
+  width:19px;
+  height:19px;
+}
+
+.drawer-profile {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  padding:15px 12px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:18px;
+}
+
+.drawer-avatar {
+  width:43px;
+  height:43px;
+  border-radius:14px;
+  background:rgba(249,92,75,.12);
+  color:var(--coral);
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+}
+
+.drawer-avatar svg {
+  width:23px;
+  height:23px;
+}
+
+.drawer-profile-copy {
+  flex:1;
+  min-width:0;
+}
+
+.drawer-profile-copy strong {
+  display:block;
+  font-size:12px;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.drawer-profile-copy span {
+  display:block;
+  font-size:10px;
+  color:var(--muted);
+  margin-top:3px;
+}
+
+.drawer-theme {
+  width:37px;
+  height:37px;
+  flex-shrink:0;
+  border:0;
+  border-radius:50%;
+  background:var(--soft);
+  color:var(--black);
+  display:grid;
+  place-items:center;
+}
+
+.drawer-theme svg {
+  width:19px;
+  height:19px;
+}
+
+.drawer-menu {
+  margin-top:25px;
+  display:flex;
+  flex-direction:column;
+  gap:7px;
+}
+
+.drawer-link {
+  width:100%;
+  min-height:53px;
+  border:0;
+  border-radius:14px;
+  padding:0 13px;
+  background:transparent;
+  color:var(--black);
+  display:flex;
+  align-items:center;
+  gap:13px;
+  text-align:left;
+  font-size:13px;
+  font-weight:650;
+}
+
+.drawer-link:active {
+  background:var(--soft);
+}
+
+.drawer-link svg {
+  width:21px;
+  height:21px;
+  color:var(--muted);
+}
+
+.drawer-logout {
+  margin-top:auto;
+  padding-top:35px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-top:1px solid var(--border);
+}
+
+.logout-pill {
+  padding:11px 20px;
+  border-radius:30px;
+  background:var(--soft);
+  color:#D92F2F;
+  font-size:12px;
+  font-weight:750;
+}
+
+.logout-icon {
+  width:43px;
+  height:43px;
+  border:0;
+  border-radius:50%;
+  background:rgba(217,47,47,.09);
+  color:#D92F2F;
+  display:grid;
+  place-items:center;
+}
+
+.logout-icon svg {
+  width:21px;
+  height:21px;
+}
+
+/* BANK MODAL */
+
+.modal-backdrop {
+  position:fixed;
+  inset:0;
+  z-index:1100;
+  background:rgba(0,0,0,.48);
+  display:none;
+  align-items:flex-end;
+  justify-content:center;
+  padding:15px;
+}
+
+.modal-backdrop.show {
+  display:flex;
+}
+
+.bank-modal {
+  width:100%;
+  max-width:490px;
+  background:var(--surface);
+  color:var(--black);
+  border-radius:24px;
+  padding:23px 20px 25px;
+  animation:modalIn .22s ease;
+}
+
+@keyframes modalIn {
+  from {transform:translateY(20px);opacity:0}
+  to {transform:translateY(0);opacity:1}
+}
+
+.modal-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:21px;
+}
+
+.modal-heading h3 {
+  font-size:18px;
+  font-weight:800;
+}
+
+.modal-close {
+  width:35px;
+  height:35px;
+  border:0;
+  border-radius:50%;
+  background:var(--soft);
+  color:var(--black);
+  display:grid;
+  place-items:center;
+}
+
+.modal-close svg {
+  width:18px;
+  height:18px;
+}
+
+.modal-field {
+  margin-bottom:15px;
+}
+
+.modal-field label {
+  display:block;
+  font-size:12px;
+  font-weight:700;
+  margin-bottom:7px;
+}
+
+.modal-field input {
+  width:100%;
+  height:53px;
+  padding:0 14px;
+  border:1px solid var(--border);
+  border-radius:14px;
+  outline:0;
+  background:var(--soft);
+  color:var(--black);
+  font-size:14px;
+}
+
+.modal-field input:focus {
+  border-color:var(--coral);
+}
+
+.modal-error {
+  min-height:16px;
+  color:#D92F2F;
+  font-size:11px;
+  margin-top:5px;
+}
+
+.save-bank {
+  width:100%;
+  height:55px;
+  border:0;
+  border-radius:16px;
+  background:var(--coral);
+  color:#FFFFFF;
+  font-size:14px;
+  font-weight:750;
+}
+
+/* TOAST */
+
+.toast {
+  position:fixed;
+  z-index:2000;
+  left:50%;
+  bottom:105px;
+  transform:translate(-50%,15px);
+  opacity:0;
+  visibility:hidden;
+  width:max-content;
+  max-width:calc(100% - 35px);
+  padding:12px 17px;
+  border-radius:13px;
+  background:#171717;
+  color:#FFFFFF;
+  font-size:11px;
+  font-weight:600;
+  text-align:center;
+  transition:.22s ease;
+}
+
+.toast.show {
+  opacity:1;
+  visibility:visible;
+  transform:translate(-50%,0);
+}
+
+body.drawer-open {
+  overflow:hidden;
+}
+
+@media(max-width:360px) {
+  .header {padding:0 15px}
+  .content {padding-left:15px;padding-right:15px}
+  .total-value {font-size:32px}
+  .balance-value {font-size:34px}
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+  <header class="header">
+    <button class="menu-button" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <div class="header-copy">
+      <div class="header-title">Withdraw funds</div>
+      <div class="header-subtitle">Get paid to your bank account</div>
+    </div>
+
+    <button class="header-add" id="headerAddBank" type="button" aria-label="Add bank account">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </header>
+
+  <main class="content">
+
+    <section class="total-card">
+      <div class="total-label">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="9" fill="white" fill-opacity=".23"/>
+          <path d="M12 16V8M8.5 11.5L12 8L15.5 11.5" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Total withdrawn all-time on STATUSMINT
+      </div>
+      <div class="total-value" id="totalWithdrawn">₦0.00</div>
+    </section>
+
+    <section class="wallet-tabs" aria-label="Choose wallet">
+      <button class="wallet-tab active" type="button" data-wallet="status">Status Wallet</button>
+      <button class="wallet-tab" type="button" data-wallet="sales">Sales Wallet</button>
+    </section>
+
+    <section class="balance-section">
+      <div class="balance-label" id="balanceLabel">Status Wallet balance</div>
+      <div class="balance-value" id="walletBalance">₦0.00</div>
+      <div class="minimum-label">Minimum withdrawal: ₦1,000.00</div>
+    </section>
+
+    <!-- BANK NOT ADDED -->
+
+    <section class="bank-empty" id="bankEmpty">
+      <div class="bank-icon">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M3 9L12 3L21 9H3Z" fill="currentColor"/>
+          <path d="M5 10V17M9 10V17M15 10V17M19 10V17M3 19H21M2 21H22" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h3>Add your bank account</h3>
+      <p>You need a payout bank before you can withdraw.</p>
+      <button class="primary-button" id="addBankButton" type="button">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        Add Bank Account
+      </button>
+    </section>
+
+    <!-- BANK ADDED -->
+
+    <section class="withdraw-form" id="withdrawForm" hidden>
+      <div class="section-label">Withdrawal amount</div>
+
+      <div class="amount-wrap">
+        <span class="currency-symbol">₦</span>
+        <input
+          id="withdrawAmount"
+          type="text"
+          inputmode="decimal"
+          autocomplete="off"
+          placeholder="Enter amount"
+          aria-label="Withdrawal amount">
+      </div>
+
+      <div class="amount-hint" id="amountHint">Enter an amount from ₦1,000.00.</div>
+
+      <div class="saved-bank">
+        <div class="section-label">Payout account</div>
+        <div class="saved-bank-row">
+          <div class="saved-bank-icon">
+            <svg viewBox="0 0 24 24" fill="none">
+              <path d="M3 9L12 3L21 9H3Z" fill="currentColor"/>
+              <path d="M5 10V17M9 10V17M15 10V17M19 10V17M3 19H21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="saved-bank-copy">
+            <strong id="savedBankLine">—</strong>
+            <span id="savedBankName">Saved bank account</span>
+          </div>
+          <button class="change-bank" id="changeBank" type="button">Change</button>
+        </div>
+      </div>
+
+      <button class="withdraw-button" id="withdrawNow" type="button">
+        Withdraw Now
+      </button>
+    </section>
+
+    <!-- WITHDRAWAL HISTORY -->
+
+    <section class="history-section">
+      <div class="history-heading">
+        <h3>Recent withdrawals</h3>
+        <span>Latest requests</span>
+      </div>
+      <div class="history-list" id="historyList"></div>
+    </section>
+
+  </main>
+</div>
+
+<!-- DRAWER -->
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+<aside class="account-drawer" id="accountDrawer" aria-hidden="true">
+  <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" fill="none">
+      <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </svg>
+  </button>
+
+  <div class="drawer-profile">
+    <div class="drawer-avatar">
+      <svg viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/>
+        <path d="M4 21C4 16.8 7.3 14 12 14S20 16.8 20 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="drawer-profile-copy">
+      <strong id="drawerUsername">STATUSMINT MEMBER</strong>
+      <span id="drawerPlan">Member account</span>
+    </div>
+    <button class="drawer-theme" id="themeToggle" type="button" aria-label="Switch theme">
+      <svg id="themeIcon" viewBox="0 0 24 24" fill="none">
+        <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+
+  <nav class="drawer-menu">
+    <button class="drawer-link" data-drawer-action="home" type="button">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M3 10.5L12 3L21 10.5V20H14.5V14H9.5V20H3V10.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      Home
+    </button>
+    <button class="drawer-link" data-drawer-action="status" type="button">
+      <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><path d="M8 12H16M12 8V16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      Watch Status
+    </button>
+    <button class="drawer-link" data-drawer-action="profile" type="button">
+      <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M4 21C4 16.8 7.3 14 12 14S20 16.8 20 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      Profile
+    </button>
+    <button class="drawer-link" data-drawer-action="support" type="button">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M4 13V11A8 8 0 0 1 20 11V13M4 13H7V19H5A2 2 0 0 1 3 17V15A2 2 0 0 1 4 13ZM20 13H17V19H19A2 2 0 0 0 21 17V15A2 2 0 0 0 20 13ZM17 19C17 21 14.5 21 12 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Need Help
+    </button>
+  </nav>
+
+  <div class="drawer-logout">
+    <span class="logout-pill">Logout</span>
+    <button class="logout-icon" id="logoutButton" type="button" aria-label="Logout">
+      <svg viewBox="0 0 24 24" fill="none">
+        <path d="M10 4H5A2 2 0 0 0 3 6V18A2 2 0 0 0 5 20H10M15 16L20 12L15 8M20 12H9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+  </div>
+</aside>
+
+<!-- BANK ACCOUNT MODAL -->
+
+<div class="modal-backdrop" id="bankModal">
+  <section class="bank-modal">
+    <div class="modal-heading">
+      <h3 id="bankModalTitle">Add bank account</h3>
+      <button class="modal-close" id="closeBankModal" type="button" aria-label="Close">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="modal-field">
+      <label for="bankAccountName">Account name</label>
+      <input id="bankAccountName" type="text" placeholder="Enter account holder name" autocomplete="name">
+    </div>
+
+    <div class="modal-field">
+      <label for="bankName">Bank name</label>
+      <input id="bankName" type="text" placeholder="Enter bank name" autocomplete="off">
+    </div>
+
+    <div class="modal-field">
+      <label for="bankAccountNumber">Account number</label>
+      <input id="bankAccountNumber" type="text" inputmode="numeric" maxlength="10" placeholder="10-digit account number" autocomplete="off">
+      <div class="modal-error" id="bankError"></div>
+    </div>
+
+    <button class="save-bank" id="saveBank" type="button">Save Bank Account</button>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="./footer.js"></script>
+
+<script>
+(function(){
+"use strict";
+
+if(window.StatusMintWithdrawV1)return;
+window.StatusMintWithdrawV1=true;
+
+/* STORAGE */
+
+const PROFILE_KEY="statusmint_profile_v1";
+const ACTIVATION_KEY="statusmint_activation_v1";
+const THEME_KEY="statusmint_theme_v1";
+
+const STATUS_BALANCE_KEY="statusmint_total_balance_v1";
+const SALES_BALANCE_KEY="statusmint_referral_earnings_v1";
+
+const BANK_KEY="statusmint_bank_details_v1";
+const HISTORY_KEY="statusmint_withdrawal_history_v1";
+const WITHDRAW_ENABLED_KEY="statusmint_withdrawal_enabled_v1";
+
+const SESSION_KEY="statusmint_session_v1";
+
+const MINIMUM_WITHDRAWAL=1000;
+const SUPPORT_URL="https://example.com";
+
+const $=id=>document.getElementById(id);
+
+let activeWallet="status";
+let editingBank=false;
+
+/* HELPERS */
+
+function readJSON(key,fallback){
+  try{
+    return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback));
+  }catch(e){
+    return fallback;
+  }
+}
+
+function money(value){
+  return "₦"+Number(value||0).toLocaleString("en-NG",{
+    minimumFractionDigits:2,
+    maximumFractionDigits:2
+  });
+}
+
+function getBalance(wallet){
+  const key=wallet==="sales"?SALES_BALANCE_KEY:STATUS_BALANCE_KEY;
+  return Math.max(0,Number(localStorage.getItem(key)||0));
+}
+
+function setBalance(wallet,value){
+  const key=wallet==="sales"?SALES_BALANCE_KEY:STATUS_BALANCE_KEY;
+  localStorage.setItem(key,String(Math.max(0,Number(value)||0)));
+  window.dispatchEvent(new CustomEvent("statusmint:balance-updated"));
+}
+
+function getBank(){
+  return readJSON(BANK_KEY,null);
+}
+
+function getHistory(){
+  const history=readJSON(HISTORY_KEY,[]);
+  return Array.isArray(history)?history:[];
+}
+
+function saveHistory(history){
+  localStorage.setItem(HISTORY_KEY,JSON.stringify(history));
+}
+
+function getUsername(){
+  const p=readJSON(PROFILE_KEY,{});
+  return String(p.username||p.fullName||"STATUSMINT MEMBER").trim();
+}
+
+function showToast(message){
+  const toast=$("toast");
+  toast.textContent=message;
+  toast.classList.add("show");
+  clearTimeout(showToast.timer);
+  showToast.timer=setTimeout(()=>toast.classList.remove("show"),2300);
+}
+
+/* THEME */
+
+function applyTheme(theme){
+  document.documentElement.dataset.theme=theme;
+  localStorage.setItem(THEME_KEY,theme);
+
+  $("themeIcon").innerHTML=theme==="dark"
+    ?'<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'
+    :'<path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
+
+  $("themeToggle").setAttribute("aria-label",theme==="dark"?"Switch to light theme":"Switch to dark theme");
+
+  const themeColor=document.querySelector('meta[name="theme-color"]');
+  if(themeColor)themeColor.content=theme==="dark"?"#171717":"#F6F4F1";
+}
+
+/* PROFILE */
+
+function renderProfile(){
+  const p=readJSON(PROFILE_KEY,{});
+  const activation=readJSON(ACTIVATION_KEY,{});
+
+  $("drawerUsername").textContent=p.username
+    ?"@"+p.username
+    :(p.fullName||"STATUSMINT MEMBER").toUpperCase();
+
+  $("drawerPlan").textContent=activation.plan||"Member account";
+}
+
+/* WALLET */
+
+function renderWallet(){
+  const balance=getBalance(activeWallet);
+
+  $("balanceLabel").textContent=
+    activeWallet==="status"?"Status Wallet balance":"Sales Wallet balance";
+
+  $("walletBalance").textContent=money(balance);
+
+  document.querySelectorAll("[data-wallet]").forEach(button=>{
+    button.classList.toggle("active",button.dataset.wallet===activeWallet);
+  });
+
+  updateWithdrawButton();
+}
+
+function switchWallet(wallet){
+  if(!["status","sales"].includes(wallet))return;
+  activeWallet=wallet;
+  $("withdrawAmount").value="";
+  $("amountHint").textContent="Enter an amount from ₦1,000.00.";
+  renderWallet();
+}
+
+/* TOTAL SUCCESSFUL WITHDRAWALS */
+
+function renderTotalWithdrawn(){
+  const total=getHistory()
+    .filter(item=>String(item.status||"").toLowerCase()==="approved")
+    .reduce((sum,item)=>sum+Number(item.amount||0),0);
+
+  $("totalWithdrawn").textContent=money(total);
+}
+
+/* BANK ACCOUNT */
+
+function renderBank(){
+  const bank=getBank();
+  const hasBank=!!(bank&&bank.accountNumber&&bank.bankName&&bank.accountName);
+
+  $("bankEmpty").hidden=hasBank;
+  $("withdrawForm").hidden=!hasBank;
+
+  if(hasBank){
+    $("savedBankLine").textContent=
+      bank.accountNumber+" • "+bank.bankName+" • "+bank.accountName;
+    $("savedBankName").textContent="Saved payout account";
+  }
+
+  updateWithdrawButton();
+}
+
+function openBankModal(edit){
+  editingBank=!!edit;
+  const bank=getBank()||{};
+
+  $("bankModalTitle").textContent=editingBank?"Update bank account":"Add bank account";
+  $("bankAccountName").value=bank.accountName||"";
+  $("bankName").value=bank.bankName||"";
+  $("bankAccountNumber").value=bank.accountNumber||"";
+  $("bankError").textContent="";
+  $("bankModal").classList.add("show");
+}
+
+function closeBankModal(){
+  $("bankModal").classList.remove("show");
+}
+
+function saveBank(){
+  const accountName=$("bankAccountName").value.trim();
+  const bankName=$("bankName").value.trim();
+  const accountNumber=$("bankAccountNumber").value.replace(/\D/g,"");
+
+  if(accountName.split(/\s+/).length<2){
+    $("bankError").textContent="Enter the full account name.";
+    return;
+  }
+
+  if(!bankName){
+    $("bankError").textContent="Enter your bank name.";
+    return;
+  }
+
+  if(!/^\d{10}$/.test(accountNumber)){
+    $("bankError").textContent="Account number must contain 10 digits.";
+    return;
+  }
+
+  localStorage.setItem(BANK_KEY,JSON.stringify({
+    accountName,
+    bankName,
+    accountNumber,
+    updatedAt:new Date().toISOString()
+  }));
+
+  closeBankModal();
+  renderBank();
+  showToast("Bank account saved successfully");
+}
+
+/* AMOUNT INPUT */
+
+function formatAmount(value){
+  const cleaned=String(value).replace(/[^\d.]/g,"");
+  const parts=cleaned.split(".");
+  const integer=(parts[0]||"").replace(/^0+(?=\d)/,"");
+  const decimal=parts.length>1?parts.slice(1).join("").slice(0,2):null;
+
+  const formatted=Number(integer||0).toLocaleString("en-NG");
+
+  return decimal!==null?formatted+"."+decimal:formatted;
+}
+
+function amountValue(){
+  return Number($("withdrawAmount").value.replace(/,/g,""))||0;
+}
+
+function updateWithdrawButton(){
+  const amount=amountValue();
+  const balance=getBalance(activeWallet);
+  const enabled=localStorage.getItem(WITHDRAW_ENABLED_KEY)!=="false";
+  const bank=!!getBank();
+
+  $("withdrawNow").disabled=
+    !bank||!enabled||amount<MINIMUM_WITHDRAWAL||amount>balance;
+
+  if(amount>balance){
+    $("amountHint").textContent="Amount exceeds your available wallet balance.";
+  }else if(amount>0&&amount<MINIMUM_WITHDRAWAL){
+    $("amountHint").textContent="Minimum withdrawal is ₦1,000.00.";
+  }else{
+    $("amountHint").textContent="Available balance: "+money(balance);
+  }
+}
+
+/* WITHDRAWAL REQUEST */
+
+function requestWithdrawal(){
+  const enabled=localStorage.getItem(WITHDRAW_ENABLED_KEY)!=="false";
+
+  if(!enabled){
+    showToast("The withdrawal portal is currently not available.");
+    return;
+  }
+
+  const bank=getBank();
+
+  if(!bank){
+    showToast("Please add your bank account first.");
+    openBankModal(false);
+    return;
+  }
+
+  const amount=amountValue();
+  const balance=getBalance(activeWallet);
+
+  if(!Number.isFinite(amount)||amount<MINIMUM_WITHDRAWAL){
+    showToast("Minimum withdrawal is ₦1,000.00.");
+    return;
+  }
+
+  if(amount>balance){
+    showToast("Insufficient wallet balance.");
+    return;
+  }
+
+  /*
+    FRONTEND DEMO:
+    The requested amount is reserved immediately by deducting it
+    from the selected wallet. Admin approval/rejection integration
+    will be connected when the backend is built.
+  */
+
+  const history=getHistory();
+
+  const request={
+    id:"SMW-"+Date.now()+"-"+Math.random().toString(36).slice(2,8),
+    amount:amount,
+    wallet:activeWallet,
+    status:"pending",
+    bank:{
+      accountName:bank.accountName,
+      bankName:bank.bankName,
+      accountNumber:bank.accountNumber
+    },
+    createdAt:new Date().toISOString()
+  };
+
+  setBalance(activeWallet,balance-amount);
+  history.unshift(request);
+  saveHistory(history);
+
+  $("withdrawAmount").value="";
+
+  renderWallet();
+  renderHistory();
+  renderTotalWithdrawn();
+
+  showToast("Withdrawal request submitted successfully.");
+
+  window.dispatchEvent(new CustomEvent("statusmint:withdrawal-requested",{
+    detail:request
+  }));
+}
+
+/* HISTORY */
+
+function renderHistory(){
+  const history=getHistory();
+  const list=$("historyList");
+
+  if(!history.length){
+    list.innerHTML=`
+      <div class="history-empty">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M12 7V12L15 14" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        No withdrawal requests yet.
+      </div>`;
+    renderTotalWithdrawn();
+    return;
+  }
+
+  list.innerHTML=history.map(item=>{
+    const status=String(item.status||"pending").toLowerCase();
+    const statusLabel=status.charAt(0).toUpperCase()+status.slice(1);
+    const date=new Date(item.createdAt);
+
+    const dateLabel=Number.isNaN(date.getTime())
+      ?"Date unavailable"
+      :date.toLocaleDateString("en-NG",{
+        day:"2-digit",month:"short",year:"numeric"
+      })+" • "+date.toLocaleTimeString("en-NG",{
+        hour:"2-digit",minute:"2-digit"
+      });
+
+    const statusClass=["approved","rejected"].includes(status)?status:"";
+
+    return `
+      <article class="history-item">
+        <div class="history-left">
+          <div class="history-amount">${money(item.amount)}</div>
+          <div class="history-date">${dateLabel} · ${item.wallet==="sales"?"Sales Wallet":"Status Wallet"}</div>
+        </div>
+        <span class="history-status ${statusClass}">${statusLabel}</span>
+      </article>`;
+  }).join("");
+
+  renderTotalWithdrawn();
+}
+
+/* DRAWER */
+
+function openDrawer(){
+  $("accountDrawer").classList.add("open");
+  $("drawerBackdrop").classList.add("show");
+  $("accountDrawer").setAttribute("aria-hidden","false");
+  $("menuToggle").setAttribute("aria-expanded","true");
+  document.body.classList.add("drawer-open");
+}
+
+function closeDrawer(){
+  $("accountDrawer").classList.remove("open");
+  $("drawerBackdrop").classList.remove("show");
+  $("accountDrawer").setAttribute("aria-hidden","true");
+  $("menuToggle").setAttribute("aria-expanded","false");
+  document.body.classList.remove("drawer-open");
+}
+
+function drawerNavigate(target){
+  closeDrawer();
+
+  const destinations={
+    home:"./dashboard.html",
+    status:"./status.html",
+    profile:"./profile.html"
+  };
+
+  if(destinations[target]){
+    window.location.href=destinations[target];
+  }
+}
+
+function logout(){
+  sessionStorage.removeItem(SESSION_KEY);
+  closeDrawer();
+  window.location.assign("/?mode=login");
+}
+
+/* EVENTS */
+
+$("menuToggle").addEventListener("click",openDrawer);
+$("drawerClose").addEventListener("click",closeDrawer);
+$("drawerBackdrop").addEventListener("click",closeDrawer);
+
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"){
+    closeDrawer();
+    closeBankModal();
+  }
+});
+
+$("themeToggle").addEventListener("click",()=>{
+  applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+});
+
+document.querySelectorAll("[data-drawer-action]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const action=button.dataset.drawerAction;
+
+    if(action==="support"){
+      closeDrawer();
+      if(SUPPORT_URL&&SUPPORT_URL!=="https://example.com"){
+        window.open(SUPPORT_URL,"_blank","noopener,noreferrer");
+      }else{
+        showToast("Support link has not been configured yet.");
+      }
+      return;
+    }
+
+    drawerNavigate(action);
+  });
+});
+
+$("logoutButton").addEventListener("click",logout);
+
+$("headerAddBank").addEventListener("click",()=>openBankModal(!!getBank()));
+$("addBankButton").addEventListener("click",()=>openBankModal(false));
+$("changeBank").addEventListener("click",()=>openBankModal(true));
+$("closeBankModal").addEventListener("click",closeBankModal);
+$("saveBank").addEventListener("click",saveBank);
+
+$("bankModal").addEventListener("click",event=>{
+  if(event.target===$("bankModal"))closeBankModal();
+});
+
+$("bankAccountNumber").addEventListener("input",function(){
+  this.value=this.value.replace(/\D/g,"").slice(0,10);
+});
+
+document.querySelectorAll("[data-wallet]").forEach(button=>{
+  button.addEventListener("click",()=>switchWallet(button.dataset.wallet));
+});
+
+$("withdrawAmount").addEventListener("input",function(){
+  const start=this.selectionStart;
+  const before=this.value;
+  const formatted=formatAmount(before);
+  this.value=formatted;
+
+  try{
+    const position=Math.min(formatted.length,start+(formatted.length-before.length));
+    this.setSelectionRange(position,position);
+  }catch(e){}
+
+  updateWithdrawButton();
+});
+
+$("withdrawNow").addEventListener("click",requestWithdrawal);
+
+/* REFRESH WHEN OTHER PAGES UPDATE BALANCES */
+
+window.addEventListener("statusmint:balance-updated",()=>{
+  renderWallet();
+});
+
+window.addEventListener("storage",event=>{
+  if([STATUS_BALANCE_KEY,SALES_BALANCE_KEY].includes(event.key)){
+    renderWallet();
+  }
+
+  if(event.key===BANK_KEY){
+    renderBank();
+  }
+
+  if(event.key===HISTORY_KEY){
+    renderHistory();
+  }
+});
+
+/* INITIALISE */
+
+const savedTheme=localStorage.getItem(THEME_KEY);
+applyTheme(savedTheme==="dark"?"dark":"light");
+
+renderProfile();
+renderWallet();
+renderBank();
+renderHistory();
+renderTotalWithdrawn();
+
+window.StatusMintWithdrawRefresh=function(){
+  renderWallet();
+  renderBank();
+  renderHistory();
+  renderTotalWithdrawn();
+};
+
+})();
+</script>
+
+</body>
+</html>
