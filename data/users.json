@@ -205,5 +205,17 @@
     "passwordHash": "08ae2dee0d30cbeb218e2efcd9f5dd8e948d28979b7dfc09ad10039e30fd5e69a677e440cb4500db366df54a3d48419752fb6c7e6261482d6a01e3099262ebb6",
     "activated": true,
     "activatedAt": "2026-12-17T23:26:24.000Z"
+  },
+  {
+    "id": "2cb6dfd25cfef23430754ec0575e5f44b5be0fdf1b10feb107e75bee0e842c7b",
+    "email": "puoj@gmail.com",
+    "username": "Luig",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797551571905-86486cf6eda6",
+    "passwordSalt": "226012665a29a138ccbdcdad5bc5c8ec",
+    "passwordHash": "2aa64440d91aa734cdb35c7dfa31279b8dd09303d938595f95a51a4eb417f5f94dce6ee7d925423d3d61edc193ea761b05a4435529c64d04dc7bd49056a3dced",
+    "activated": true,
+    "activatedAt": "2026-12-17T23:53:29.000Z"
   }
 ]
