@@ -684,7 +684,6 @@ button {
   </footer>
 
 </div>
-
 <script>
 (function () {
   "use strict";
@@ -697,6 +696,7 @@ button {
 
   const PROFILE_KEY = "statusmint_profile_v1";
   const SESSION_KEY = "statusmint_session_v1";
+  const PENDING_REGISTRATION_KEY = "statusmint_pending_registration_v1";
 
   const signupPanel = document.getElementById("signupPanel");
   const loginPanel = document.getElementById("loginPanel");
@@ -734,10 +734,7 @@ button {
     headerSwitch.textContent =
       mode === "signup" ? "Login" : "Sign up";
 
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth"
-    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   headerSwitch.addEventListener("click", function () {
@@ -750,8 +747,6 @@ button {
     });
   });
 
-  // Password visibility
-
   document.querySelectorAll("[data-toggle]").forEach(function (button) {
     button.addEventListener("click", function () {
       const input = document.getElementById(
@@ -762,8 +757,6 @@ button {
     });
   });
 
-  // PHONE NUMBER: EXACTLY 11 DIGITS
-
   phoneInput.addEventListener("input", function () {
     this.value = this.value.replace(/\D/g, "").slice(0, 11);
     this.setCustomValidity("");
@@ -771,19 +764,20 @@ button {
 
   phoneInput.addEventListener("invalid", function () {
     if (this.value.length !== 11) {
-      this.setCustomValidity("Phone number must contain exactly 11 digits.");
+      this.setCustomValidity(
+        "Phone number must contain exactly 11 digits."
+      );
     }
   });
 
   // SIGNUP: FRONTEND ONLY
-
   signupForm.addEventListener("submit", function (event) {
     event.preventDefault();
     clearMessages();
 
     const fullName = document.getElementById("fullName").value.trim();
     const username = document.getElementById("username").value.trim();
-    const email = document.getElementById("email").value.trim();
+    const email = document.getElementById("email").value.trim().toLowerCase();
     const phone = phoneInput.value;
     const password = document.getElementById("signupPassword").value;
 
@@ -831,15 +825,32 @@ button {
     signupButton.textContent = "Creating Account...";
 
     const profile = {
-      fullName: fullName,
-      username: username,
-      email: email,
-      phone: phone,
+      fullName,
+      username,
+      email,
+      phone,
       createdAt: new Date().toISOString()
     };
 
+    const pendingRegistration = {
+      fullName,
+      username,
+      email,
+      phone,
+      password,
+      createdAt: profile.createdAt
+    };
+
     try {
-      localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
+      localStorage.setItem(
+        PROFILE_KEY,
+        JSON.stringify(profile)
+      );
+
+      sessionStorage.setItem(
+        PENDING_REGISTRATION_KEY,
+        JSON.stringify(pendingRegistration)
+      );
 
       showMessage(
         signupMessage,
@@ -864,7 +875,6 @@ button {
   });
 
   // LOGIN: BACKEND AUTHENTICATION
-
   loginForm.addEventListener("submit", async function (event) {
     event.preventDefault();
     clearMessages();
@@ -882,8 +892,8 @@ button {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          identity: identity,
-          password: password
+          identity,
+          password
         })
       });
 
@@ -911,23 +921,16 @@ button {
     }
   });
 
-  // INITIAL MODE: SUPPORT LOGOUT REDIRECT
-
   const requestedMode = new URLSearchParams(
     window.location.search
   ).get("mode");
 
-  if (requestedMode === "login") {
-    switchMode("login");
-  } else {
-    switchMode("signup");
-  }
+  switchMode(requestedMode === "login" ? "login" : "signup");
 
   document.getElementById("year").textContent =
     new Date().getFullYear();
 
 })();
 </script>
-
 </body>
 </html>
