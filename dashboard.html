@@ -478,6 +478,7 @@ body.drawer-open{overflow:hidden}
 
 
 
+
 <script>
 (function(){
 "use strict";
@@ -486,6 +487,66 @@ if(window.StatusMintDashboardV3)return;
 
 const PROFILE_KEY="statusmint_profile_v1";
 const ACTIVATION_KEY="statusmint_activation_v1";
+const REFERRER_KEY="statusmint_referrer_username_v1";
+
+/* REFERRAL ATTRIBUTION */
+function normalizeReferrer(value){
+  return String(value||"")
+    .trim()
+    .replace(/^@/,"")
+    .replace(/\s+/g,"");
+}
+
+function validReferrer(value){
+  return /^[a-zA-Z0-9_]{3,20}$/.test(value);
+}
+
+function captureReferralUsername(){
+  let ref="";
+
+  try{
+    const params=new URLSearchParams(window.location.search);
+    ref=normalizeReferrer(params.get("ref"));
+
+    if(!validReferrer(ref)){
+      ref="";
+    }
+
+    if(!ref&&document.referrer){
+      const referringURL=new URL(document.referrer);
+
+      if(referringURL.origin===window.location.origin){
+        ref=normalizeReferrer(
+          referringURL.searchParams.get("ref")
+        );
+
+        if(!validReferrer(ref)){
+          ref="";
+        }
+      }
+    }
+
+    if(ref){
+      localStorage.setItem(REFERRER_KEY,ref);
+    }
+
+    if(!ref){
+      const saved=normalizeReferrer(
+        localStorage.getItem(REFERRER_KEY)
+      );
+
+      if(validReferrer(saved)){
+        ref=saved;
+      }
+    }
+
+    return ref;
+  }catch(error){
+    return "";
+  }
+}
+
+captureReferralUsername();
 
 /* REGISTRATION GATE */
 function hasCreatedAccount(){
@@ -511,7 +572,7 @@ function hasCreatedAccount(){
 if(!hasCreatedAccount()){
   const signupURL=new URL("./index.html",window.location.href);
   const params=new URLSearchParams(window.location.search);
-  const ref=params.get("ref");
+  const ref=params.get("ref")||localStorage.getItem(REFERRER_KEY);
 
   if(ref)signupURL.searchParams.set("ref",ref);
 
@@ -627,10 +688,18 @@ function getRealUsername(){
 function getReferralUsername(){
   const params=new URLSearchParams(window.location.search);
 
-  return String(params.get("ref")||"")
-    .trim()
-    .replace(/^@/,"")
-    .replace(/\s+/g,"");
+  let ref=normalizeReferrer(params.get("ref"));
+
+  if(validReferrer(ref)){
+    localStorage.setItem(REFERRER_KEY,ref);
+    return ref;
+  }
+
+  ref=normalizeReferrer(
+    localStorage.getItem(REFERRER_KEY)
+  );
+
+  return validReferrer(ref)?ref:"";
 }
 
 function showToast(message){
@@ -819,6 +888,13 @@ async function syncReferralData(){
 
   if(!username||!isActivated())return;
 
+  const token=sessionStorage.getItem(SESSION_KEY);
+
+  if(!token){
+    console.warn("STATUSMINT referral sync: Login session token is missing.");
+    return;
+  }
+
   referralSyncing=true;
 
   try{
@@ -827,7 +903,10 @@ async function syncReferralData(){
       {
         method:"GET",
         credentials:"include",
-        headers:{"Accept":"application/json"}
+        headers:{
+          "Accept":"application/json",
+          "Authorization":"Bearer "+token
+        }
       }
     );
 
@@ -1149,6 +1228,9 @@ async function verifyPaystackReturn(){
 
     sessionStorage.removeItem(PENDING_PAYMENT_KEY);
     sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
+
+    /* REFERRAL HAS NOW BEEN SENT WITH THE PAYMENT */
+    localStorage.removeItem(REFERRER_KEY);
 
     window.history.replaceState(
       {},
@@ -1532,6 +1614,7 @@ window.StatusMintSetReferralStats=function(data){
 })();
 </script>
 
+  
 </body>
 </html>
  
