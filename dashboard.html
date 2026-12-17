@@ -475,7 +475,8 @@ body.drawer-open{overflow:hidden}
 <div class="toast" id="toast">Copied successfully</div>
 <script src="./footer.js" defer></script>
 
- <script>
+ 
+<script>
 (function(){
 "use strict";
 
@@ -487,10 +488,7 @@ const REFERRER_KEY="statusmint_referrer_username_v1";
 
 /* REFERRAL ATTRIBUTION */
 function normalizeReferrer(value){
-  return String(value||"")
-    .trim()
-    .replace(/^@/,"")
-    .replace(/\s+/g,"");
+  return String(value||"").trim().replace(/^@/,"").replace(/\s+/g,"");
 }
 
 function validReferrer(value){
@@ -504,19 +502,14 @@ function captureReferralUsername(){
     const params=new URLSearchParams(window.location.search);
     ref=normalizeReferrer(params.get("ref"));
 
-    if(!validReferrer(ref)){
-      ref="";
-    }
+    if(!validReferrer(ref))ref="";
 
     if(!ref&&document.referrer){
       const referringURL=new URL(document.referrer);
 
       if(referringURL.origin===window.location.origin){
         ref=normalizeReferrer(referringURL.searchParams.get("ref"));
-
-        if(!validReferrer(ref)){
-          ref="";
-        }
+        if(!validReferrer(ref))ref="";
       }
     }
 
@@ -526,10 +519,7 @@ function captureReferralUsername(){
 
     if(!ref){
       const saved=normalizeReferrer(localStorage.getItem(REFERRER_KEY));
-
-      if(validReferrer(saved)){
-        ref=saved;
-      }
+      if(validReferrer(saved))ref=saved;
     }
 
     return ref;
@@ -548,13 +538,7 @@ function hasCreatedAccount(){
     return !!(
       p &&
       typeof p==="object" &&
-      (
-        p.username ||
-        p.userName ||
-        p.email ||
-        p.emailAddress ||
-        p.fullName
-      )
+      (p.username||p.userName||p.email||p.emailAddress||p.fullName)
     );
   }catch(e){
     return false;
@@ -640,11 +624,7 @@ function activation(){
 function isActivated(){
   const a=activation();
 
-  return !!(
-    a &&
-    a.active===true &&
-    a.paymentVerified===true
-  );
+  return !!(a&&a.active===true&&a.paymentVerified===true);
 }
 
 function money(value){
@@ -657,29 +637,20 @@ function money(value){
 function getUsername(){
   const p=profile();
 
-  return String(
-    p.username||
-    p.userName||
-    p.fullName||
-    "member"
-  ).trim().replace(/^@/,"").replace(/\s+/g,"");
+  return String(p.username||p.userName||p.fullName||"member")
+    .trim().replace(/^@/,"").replace(/\s+/g,"");
 }
 
 function getRealUsername(){
   const p=profile();
   const r=pendingRegistration();
 
-  return String(
-    p.username||
-    p.userName||
-    r.username||
-    ""
-  ).trim().replace(/^@/,"").replace(/\s+/g,"");
+  return String(p.username||p.userName||r.username||"")
+    .trim().replace(/^@/,"").replace(/\s+/g,"");
 }
 
 function getReferralUsername(){
   const params=new URLSearchParams(window.location.search);
-
   let ref=normalizeReferrer(params.get("ref"));
 
   if(validReferrer(ref)){
@@ -688,7 +659,6 @@ function getReferralUsername(){
   }
 
   ref=normalizeReferrer(localStorage.getItem(REFERRER_KEY));
-
   return validReferrer(ref)?ref:"";
 }
 
@@ -758,18 +728,14 @@ function getTotalBalance(){
 function renderBalance(){
   const total=getTotalBalance();
   const sales=getSalesBalance();
-
   const value=balanceMode==="sales"?sales:total;
 
   $("homeBalance").textContent=money(value);
+  $("balanceTypeLabel").textContent=balanceMode==="sales"?"Sales Balance":"Total Balance";
 
-  $("balanceTypeLabel").textContent=
-    balanceMode==="sales"?"Sales Balance":"Total Balance";
-
-  $("balanceSubtitle").textContent=
-    balanceMode==="sales"
-      ?"Your referral and sales earnings"
-      :"Your available platform balance";
+  $("balanceSubtitle").textContent=balanceMode==="sales"
+    ?"Your referral and sales earnings"
+    :"Your available platform balance";
 
   document.querySelectorAll("[data-balance]").forEach(btn=>{
     btn.classList.toggle("active",btn.dataset.balance===balanceMode);
@@ -796,21 +762,16 @@ function renderMembership(){
   $("membershipBadge").textContent="ACTIVE";
 
   $("walletUsername").textContent=(
-    p.username
-      ?"@"+p.username
-      :(p.fullName||"STATUSMINT MEMBER")
+    p.username?p.username:"@"+(p.fullName||"STATUSMINT MEMBER")
   ).toUpperCase();
 
   const canUpgrade=planKey!=="creator";
-
   $("upgradeButton").disabled=!canUpgrade;
 
   $("upgradeButton").title=
-    planKey==="lite"
-      ?"Upgrade to Mint Pro"
-      :planKey==="pro"
-        ?"Upgrade to Mint Creator"
-        :"You are already on the highest plan";
+    planKey==="lite"?"Upgrade to Mint Pro":
+    planKey==="pro"?"Upgrade to Mint Creator":
+    "You are already on the highest plan";
 
   $("upgradeButton").innerHTML=canUpgrade
     ?'<svg viewBox="0 0 24 24" fill="none"><path d="m12 3 2.3 5 5.5.8-4 3.9.9 5.5-4.7-2.6-4.7 2.6.9-5.5-4-3.9 5.5-.8L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M7 21h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Upgrade'
@@ -830,7 +791,6 @@ function refreshDrawer(){
 function buildReferralLink(){
   const username=getUsername();
   const base=window.location.origin+"/index.html";
-
   const url=base+"?ref="+encodeURIComponent(username);
 
   $("referralUrl").textContent=url;
@@ -844,18 +804,10 @@ function renderReferralOverview(){
   const referrals=Array.isArray(stats.referrals)?stats.referrals:[];
 
   const activatedFromList=referrals.filter(r=>
-    r&&(
-      r.active===true||
-      r.activated===true||
-      r.status==="active"||
-      r.status==="activated"
-    )
+    r&&(r.active===true||r.activated===true||r.status==="active"||r.status==="activated")
   ).length;
 
-  const joined=Number(
-    stats.activatedFriends??stats.friendsJoined??activatedFromList
-  );
-
+  const joined=Number(stats.activatedFriends??stats.friendsJoined??activatedFromList);
   const pending=Number(stats.pending??0);
   const earnings=Number(stats.totalEarnings??getSalesBalance());
   const today=Number(stats.todayEarnings??0);
@@ -867,6 +819,7 @@ function renderReferralOverview(){
   $("pendingReferrals").textContent=String(pending);
 }
 
+/* UPDATED SHARED REFERRAL ROUTE */
 async function syncReferralData(){
   if(referralSyncing)return;
 
@@ -883,7 +836,7 @@ async function syncReferralData(){
   referralSyncing=true;
 
   try{
-    const response=await fetch("/api/referrals",{
+    const response=await fetch("/api/paystack?action=referrals",{
       method:"GET",
       credentials:"include",
       headers:{
@@ -963,7 +916,6 @@ function openPayment(amount){
 
 function choosePlan(plan){
   const chosen=PLANS[plan];
-
   if(!chosen)return;
 
   setView("fetchView");
@@ -975,7 +927,6 @@ function choosePlan(plan){
 
 function showPaymentError(message){
   const el=$("paymentError");
-
   el.textContent=message||"Unable to start payment. Please try again.";
   el.classList.add("show");
 }
@@ -986,18 +937,13 @@ function getAccountEmail(){
   const registration=readJSON("statusmint_registration_v1",{});
 
   return String(
-    p.email||
-    p.emailAddress||
-    p.userEmail||
-    r.email||
-    registration.email||
-    ""
+    p.email||p.emailAddress||p.userEmail||
+    r.email||registration.email||""
   ).trim().toLowerCase();
 }
 
 function setPaymentButtonLoading(loading){
   const button=$("confirmPayment");
-
   button.disabled=loading;
   button.textContent=loading?"Connecting to Paystack…":"Continue to Paystack";
 }
@@ -1068,7 +1014,6 @@ async function startPaystack(){
     };
 
     sessionStorage.setItem(PENDING_PAYMENT_KEY,JSON.stringify(pending));
-
     window.location.href=authorizationUrl;
 
   }catch(error){
@@ -1097,10 +1042,7 @@ async function verifyPaystackReturn(){
   setView("fetchView");
 
   const statusText=$("fetchView").querySelector("p");
-
-  if(statusText){
-    statusText.textContent="Verifying your Paystack payment…";
-  }
+  if(statusText)statusText.textContent="Verifying your Paystack payment…";
 
   try{
     const registration=pendingRegistration();
@@ -1134,13 +1076,8 @@ async function verifyPaystackReturn(){
     const user=result.user||result.data?.user||{};
 
     const verified=
-      response.ok&&
-      result.success===true&&
-      (
-        user.activated===true||
-        result.activated===true||
-        result.membership?.active===true
-      );
+      response.ok&&result.success===true&&
+      (user.activated===true||result.activated===true||result.membership?.active===true);
 
     if(!verified){
       throw new Error(result.message||"Payment could not be verified. Your membership has not been activated.");
@@ -1149,10 +1086,7 @@ async function verifyPaystackReturn(){
     const planName=user.plan||PLANS[pending.plan]?.name||"Membership";
 
     const amount=Number(
-      user.amount||
-      pending.amount||
-      PLANS[pending.plan]?.amount||
-      0
+      user.amount||pending.amount||PLANS[pending.plan]?.amount||0
     );
 
     localStorage.setItem(
@@ -1225,10 +1159,8 @@ function navigate(target){
 /* DRAWER OPEN/CLOSE */
 function openDrawer(){
   refreshDrawer();
-
   $("drawerBackdrop").classList.add("open");
   $("drawerBackdrop").setAttribute("aria-hidden","false");
-
   document.body.classList.add("drawer-open");
   $("menuToggle").setAttribute("aria-expanded","true");
 }
@@ -1236,7 +1168,6 @@ function openDrawer(){
 function closeDrawer(){
   $("drawerBackdrop").classList.remove("open");
   $("drawerBackdrop").setAttribute("aria-hidden","true");
-
   document.body.classList.remove("drawer-open");
   $("menuToggle").setAttribute("aria-expanded","false");
 }
@@ -1503,6 +1434,7 @@ window.StatusMintSetReferralStats=function(data){
 
 })();
 </script>
+
 </body>
 </html>
  
