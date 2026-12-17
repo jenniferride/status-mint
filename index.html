@@ -684,6 +684,7 @@ button {
   </footer>
 
 </div>
+
 <script>
 (function () {
   "use strict";
@@ -691,7 +692,7 @@ button {
   if (window.StatusMintAuthV1) return;
   window.StatusMintAuthV1 = true;
 
-  const LOGIN_API = "/api/login";
+  const LOGIN_API = "/api/paystack";
   const DASHBOARD_URL = "/dashboard";
 
   const PROFILE_KEY = "statusmint_profile_v1";
@@ -874,7 +875,7 @@ button {
     }
   });
 
-  // LOGIN: BACKEND AUTHENTICATION
+  // LOGIN: SHARED API ROUTE
   loginForm.addEventListener("submit", async function (event) {
     event.preventDefault();
     clearMessages();
@@ -888,10 +889,13 @@ button {
     try {
       const response = await fetch(LOGIN_API, {
         method: "POST",
+        credentials: "include",
         headers: {
-          "Content-Type": "application/json"
+          "Content-Type": "application/json",
+          "Accept": "application/json"
         },
         body: JSON.stringify({
+          action: "login",
           identity,
           password
         })
@@ -932,5 +936,6 @@ button {
 
 })();
 </script>
+
 </body>
 </html>
