@@ -91,6 +91,9 @@ h1{font-size:29px;font-weight:800;letter-spacing:-1.2px}
 .vbottom span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<!-- CSS_ADSBLOCK_START -->
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
+<!-- CSS_ADSBLOCK_END -->
 </head>
 
 <body>
@@ -213,14 +216,37 @@ catch(e){return d}
 const put=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
 const day=()=>new Date().toLocaleDateString("en-CA");
 
+/* Recognise all three membership packages */
 const plan=()=>{
 const a=get(K.activation,{});
-return String(a.plan||"").toLowerCase().includes("pro")?"pro":"lite";
+const raw=String(a.plan||"").toLowerCase().trim();
+
+if(raw.includes("creator"))return "creator";
+if(raw.includes("pro"))return "pro";
+if(raw.includes("lite"))return "lite";
+
+/* Fallback to the saved activation amount when available */
+const amount=Number(a.amount||a.activationAmount||a.price||0);
+if(amount===10500)return "creator";
+if(amount===5500)return "pro";
+if(amount===3500)return "lite";
+
+return "lite";
 };
 
-const limits=()=>plan()==="pro"
-?{views:5,uploads:3}
-:{views:2,uploads:1};
+const limits=()=>{
+const currentPlan=plan();
+
+if(currentPlan==="creator"){
+return{views:7,uploads:3};
+}
+
+if(currentPlan==="pro"){
+return{views:5,uploads:3};
+}
+
+return{views:2,uploads:1};
+};
 
 let feed=[],query="",file=null,mode="media",previewURL="";
 let viewerTimer=null;
