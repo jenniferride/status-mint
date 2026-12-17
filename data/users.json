@@ -31,5 +31,17 @@
     "passwordHash": "5ed52285a085266eafdef970747ee201601a709e24ec06049ed98a414a8bd4ad65648356237cde418fca40f718ecf89f93c0f989dac49e9d52e78fb5aef76199",
     "activated": true,
     "activatedAt": "2026-12-17T22:07:41.000Z"
+  },
+  {
+    "id": "c5c21273f27d49c9b56b1899cde85de6797bcf1de05e1169d944357e6d408fa0",
+    "email": "kaddy@gmail.com",
+    "username": "Khaddy",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797545596336-4e8ece43531a",
+    "passwordSalt": "79fb34ceac16bb02d48fe98faa70b5ac",
+    "passwordHash": "15c8fb5c6b164161258dba70745716ad300182e2aa0d3595673b0b03da69b11f29d6e1af20f0c33ad2733dbd03dc7d9f5a8876f854f23a23121bfb8595bdb415",
+    "activated": true,
+    "activatedAt": "2026-12-17T22:14:25.000Z"
   }
 ]
