@@ -216,6 +216,56 @@
     "passwordSalt": "226012665a29a138ccbdcdad5bc5c8ec",
     "passwordHash": "2aa64440d91aa734cdb35c7dfa31279b8dd09303d938595f95a51a4eb417f5f94dce6ee7d925423d3d61edc193ea761b05a4435529c64d04dc7bd49056a3dced",
     "activated": true,
-    "activatedAt": "2026-12-17T23:53:29.000Z"
+    "activatedAt": "2026-12-17T23:53:29.000Z",
+    "referrals": [
+      {
+        "username": "Refeonr",
+        "email": "palacakonga@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1797551688846-ada59dea8169",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-17T23:55:41.000Z"
+      }
+    ],
+    "salesBalance": 55,
+    "referralEarnings": 55,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 55,
+      "todayEarnings": 55,
+      "referrals": [
+        {
+          "username": "Refeonr",
+          "email": "palacakonga@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1797551688846-ada59dea8169",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-17T23:55:41.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "bd0e2cdb707f390f0314f3b6c9fe7c3f4c2a7ead1b1bef0b9e76f460b29cbff6",
+    "email": "palacakonga@gmail.com",
+    "username": "Refeonr",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797551688846-ada59dea8169",
+    "passwordSalt": "3d7b3c6027df44685eee7a30e5aeff9a",
+    "passwordHash": "7fef964c22eb7cd0f6399bc0f6cf42b2f07d600f4bc6bfb3833bbe082352beff620b3f06f6e76b4ca640f6c534f03d628111014f6d69b3315b1cdeccde435b17",
+    "activated": true,
+    "activatedAt": "2026-12-17T23:55:41.000Z"
   }
 ]
