@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -223,6 +222,7 @@ body.drawer-open{overflow:hidden}
  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
 </style>
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
 </head>
 
 <body>
@@ -657,18 +657,20 @@ function navigate(target){
     setView("membershipView");
     return;
   }
+
   const destinations={
     home:"./dashboard.html",
     status:"./status.html",
-    profile:"./profile.html"
+    profile:"./profile.html",
+    withdraw:"./withdraw.html"
   };
+
   if(destinations[target]){
-    window.location.href=destinations[target];
+    window.location.assign(destinations[target]);
     return;
   }
-  if(target==="withdraw"){
-    window.dispatchEvent(new CustomEvent("statusmint:open-withdraw"));
-  }else if(target==="promote"){
+
+  if(target==="promote"){
     $("referralOverview").scrollIntoView({behavior:"smooth",block:"start"});
   }
 }
