@@ -143,5 +143,17 @@
     "passwordHash": "21f9eaac0f247d170fa5e475e24a9f688cfed331e7530be095cefa087d75562f85362e36ba47d07c9a0072373014d231e5ff560032c4fc6ba61e2f268a4199b2",
     "activated": true,
     "activatedAt": "2026-12-17T22:30:12.000Z"
+  },
+  {
+    "id": "8336184e40a85a85d73d88e0a1f77ce9b1fe97f0348ec30f8475fc2dbd1b01d6",
+    "email": "ouhboi@gmail.com",
+    "username": "Oiigiu",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797549711562-c0b23ab06cb7",
+    "passwordSalt": "68fec05571d991d103ee9a2c97b2e2ee",
+    "passwordHash": "de72db8a3634671333a85f78ac7ee1d2573e709008489f8183bfefc970616f6849513ed2be17aa55127186cc7bfc01e97161523e95461f46bcda56b7450cdef5",
+    "activated": true,
+    "activatedAt": "2026-12-17T23:24:06.000Z"
   }
 ]
