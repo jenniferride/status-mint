@@ -517,6 +517,7 @@ let selectedAmount=null;
 let balanceMode="total";
 let currentView="membershipView";
 let verifyingPayment=false;
+let referralSyncing=false;
 
 function readJSON(key,fallback){
   try{
@@ -568,6 +569,24 @@ function getUsername(){
     p.fullName||
     "member"
   ).trim().replace(/^@/,"").replace(/\s+/g,"");
+}
+
+function getRealUsername(){
+  const p=profile();
+
+  return String(p.username||p.userName||"")
+    .trim()
+    .replace(/^@/,"")
+    .replace(/\s+/g,"");
+}
+
+function getReferralUsername(){
+  const params=new URLSearchParams(window.location.search);
+
+  return String(params.get("ref")||"")
+    .trim()
+    .replace(/^@/,"")
+    .replace(/\s+/g,"");
 }
 
 function showToast(message){
@@ -747,6 +766,68 @@ function renderReferralOverview(){
   $("pendingReferrals").textContent=String(pending);
 }
 
+async function syncReferralData(){
+  if(referralSyncing)return;
+
+  const username=getRealUsername();
+
+  if(!username||!isActivated())return;
+
+  referralSyncing=true;
+
+  try{
+    const response=await fetch(
+      "/api/referrals?username="+encodeURIComponent(username),
+      {
+        method:"GET",
+        credentials:"include",
+        headers:{"Accept":"application/json"}
+      }
+    );
+
+    const result=await response.json().catch(()=>({}));
+
+    if(!response.ok||result.success!==true){
+      throw new Error(result.message||"Referral sync failed");
+    }
+
+    const sales=Number(
+      result.salesBalance??result.sales??0
+    );
+
+    const stats=result.stats||result.referralStats||{};
+
+    localStorage.setItem(SALES_BALANCE_KEY,String(sales));
+
+    localStorage.setItem(
+      REFERRAL_STATS_KEY,
+      JSON.stringify({
+        ...stats,
+        totalEarnings:Number(stats.totalEarnings??sales),
+        activatedFriends:Number(
+          stats.activatedFriends??stats.friendsJoined??0
+        ),
+        friendsJoined:Number(
+          stats.friendsJoined??stats.activatedFriends??0
+        ),
+        referrals:Array.isArray(stats.referrals)?stats.referrals:[]
+      })
+    );
+
+    renderBalance();
+    renderReferralOverview();
+
+    window.dispatchEvent(
+      new CustomEvent("statusmint:referral-updated")
+    );
+
+  }catch(error){
+    console.warn("STATUSMINT referral sync:",error.message);
+  }finally{
+    referralSyncing=false;
+  }
+}
+
 function renderHome(){
   renderMembership();
   renderBalance();
@@ -759,6 +840,8 @@ function renderHome(){
     $("promoBanner").style.backgroundSize="cover";
     $("promoBanner").style.backgroundPosition="center";
   }
+
+  syncReferralData();
 }
 
 function openPayment(amount){
@@ -832,9 +915,21 @@ async function startPaystack(){
   }
 
   const email=getAccountEmail();
+  const username=getRealUsername();
+  const referrerUsername=getReferralUsername();
 
   if(!email){
     showPaymentError("Your registered email was not found. Please sign in again.");
+    return;
+  }
+
+  if(!username){
+    showPaymentError("Your username was not found. Please sign in again.");
+    return;
+  }
+
+  if(referrerUsername&&referrerUsername.toLowerCase()===username.toLowerCase()){
+    showPaymentError("You cannot use your own referral link.");
     return;
   }
 
@@ -849,7 +944,9 @@ async function startPaystack(){
       body:JSON.stringify({
         action:"initialize",
         plan:planKey,
-        email
+        email,
+        username,
+        referrer_username:referrerUsername||""
       })
     });
 
@@ -882,6 +979,8 @@ async function startPaystack(){
       plan:planKey,
       amount:selectedAmount,
       email,
+      username,
+      referrerUsername,
       createdAt:Date.now()
     };
 
@@ -904,28 +1003,22 @@ async function startPaystack(){
   if(verifyingPayment)return;
 
   const params=new URLSearchParams(window.location.search);
-
   const pending=readSessionJSON(PENDING_PAYMENT_KEY,null);
 
   const urlReference=
     params.get("reference")||
     params.get("trxref");
 
-  // Use the saved reference if Paystack returns without a query reference.
   const reference=urlReference||pending?.reference;
 
-  if(!reference||!pending?.plan){
-    return;
-  }
+  if(!reference||!pending?.plan)return;
 
-  // Never verify a reference different from the one initialized for this session.
   if(pending.reference&&reference!==pending.reference){
     showToast("Payment reference mismatch. Please contact support.");
     return;
   }
 
   verifyingPayment=true;
-
   setView("fetchView");
 
   const statusText=$("fetchView").querySelector("p");
@@ -946,7 +1039,6 @@ async function startPaystack(){
     });
 
     const result=await response.json().catch(()=>({}));
-
     const user=result.user||result.data?.user||{};
 
     const verified=
@@ -977,7 +1069,6 @@ async function startPaystack(){
       0
     );
 
-    // Only verified backend responses can write an active membership.
     localStorage.setItem(
       ACTIVATION_KEY,
       JSON.stringify({
@@ -1011,8 +1102,16 @@ async function startPaystack(){
       })
     );
 
+    // Fetch the commission and activated referral count from the backend.
+    await syncReferralData();
+
+    if(result.referral?.credited){
+      showToast("Membership activated. Referral commission credited.");
+    }else{
+      showToast("Membership activated successfully.");
+    }
+
   }catch(error){
-    // Keep the pending reference so the user can retry verification.
     setView("membershipView");
 
     showToast(
@@ -1280,7 +1379,11 @@ window.addEventListener("statusmint:navigate",event=>{
 });
 
 window.addEventListener("statusmint:balance-updated",renderBalance);
-window.addEventListener("statusmint:referral-updated",renderReferralOverview);
+
+window.addEventListener("statusmint:referral-updated",()=>{
+  renderReferralOverview();
+  renderBalance();
+});
 
 window.addEventListener("storage",event=>{
   if([
@@ -1313,11 +1416,12 @@ if(isActivated()){
   setView("membershipView");
 }
 
-// Check for Paystack's return immediately after the page loads.
 verifyPaystackReturn();
 
 window.StatusMintNavigate=navigate;
 window.StatusMintRefreshHome=renderHome;
+
+window.StatusMintSyncReferrals=syncReferralData;
 
 window.StatusMintSetBalances=function(data){
   if(!data)return;
@@ -1347,10 +1451,19 @@ window.StatusMintSetReferralStats=function(data){
     JSON.stringify(data)
   );
 
+  if(data.totalEarnings!==undefined){
+    localStorage.setItem(
+      SALES_BALANCE_KEY,
+      String(Number(data.totalEarnings)||0)
+    );
+  }
+
   renderReferralOverview();
+  renderBalance();
 };
 
 })();
 </script>
 </body>
-</html> 
+</html>
+ 
