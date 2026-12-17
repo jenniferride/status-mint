@@ -19,5 +19,17 @@
     "passwordHash": "8b78963a5e0ae596a8b6a25b17b8aeb8418d19df6165964928fcade50f95773089c0272efd0c02e783fe09d38b9cc5dce0fd0a5eacd3a482c401967414b24063",
     "activated": true,
     "activatedAt": "2026-12-17T21:46:26.000Z"
+  },
+  {
+    "id": "4dbe89e681a285925d1dc029ad6e162e1d86a871277aa51351891d9ca220b663",
+    "email": "pola11@gmail.com",
+    "username": "Pola11",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797545221653-61c165dfa89e",
+    "passwordSalt": "199d7688c5a94be6bd2a11a66cc29af5",
+    "passwordHash": "5ed52285a085266eafdef970747ee201601a709e24ec06049ed98a414a8bd4ad65648356237cde418fca40f718ecf89f93c0f989dac49e9d52e78fb5aef76199",
+    "activated": true,
+    "activatedAt": "2026-12-17T22:07:41.000Z"
   }
 ]
