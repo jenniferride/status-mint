@@ -9,7 +9,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
 <style>
 :root{
   color-scheme:light;
@@ -82,9 +81,11 @@ button{cursor:pointer}
   font-size:12px;font-weight:700;transition:.2s ease;
 }
 .wallet-tab.active{color:#fff;background:#000;box-shadow:0 5px 13px rgba(0,0,0,.14)}
+.wallet-tab:disabled{opacity:.5;cursor:not-allowed}
 .balance-area{text-align:center;padding:29px 10px 30px}
 .balance-label{font-size:13px;font-weight:600;color:var(--muted)}
 .balance-amount{font-size:36px;font-weight:800;letter-spacing:-1.7px;margin-top:8px}
+.balance-amount.locked{font-size:29px;color:var(--coral);letter-spacing:0}
 .minimum-label{font-size:12px;color:var(--muted);margin-top:9px}
 .bank-panel{
   border:1px solid var(--border);border-radius:25px;
@@ -156,31 +157,23 @@ button{cursor:pointer}
 }
 </style>
 </head>
-
 <body>
 <div class="page">
   <header class="header">
     <button class="icon-button" id="backButton" type="button" aria-label="Go back">
-      <svg viewBox="0 0 24 24" fill="none">
-        <path d="M19 12H5M12 19L5 12L12 5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5M12 19L5 12L12 5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </button>
-
     <div class="header-copy">
       <div class="header-title">Withdraw funds</div>
       <div class="header-subtitle">Get paid to your bank account</div>
     </div>
-
     <button class="icon-button" id="themeToggle" type="button" aria-label="Switch theme">
       <svg id="themeIcon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
         <path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
     </button>
-
     <button class="header-menu" id="menuToggle" type="button" aria-label="Open menu">
-      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
     </button>
   </header>
 
@@ -204,12 +197,12 @@ button{cursor:pointer}
     <section class="balance-area">
       <div class="balance-label" id="balanceLabel">Status Wallet balance</div>
       <div class="balance-amount" id="walletBalance">₦0.00</div>
-      <div class="minimum-label">Withdraw any available amount.</div>
+      <div class="minimum-label" id="availabilityNote">Withdraw any available amount.</div>
     </section>
 
     <section class="bank-panel page-hidden" id="noBankPanel">
       <div class="bank-icon">
-        <svg viewBox="0 0 40 40" fill="none>
+        <svg viewBox="0 0 40 40" fill="none">
           <path d="M4 15L20 5L36 15H4Z" fill="currentColor"/>
           <path d="M8 17H32M10 17V29M17 17V29M23 17V29M30 17V29M6 32H34" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/>
         </svg>
@@ -217,10 +210,7 @@ button{cursor:pointer}
       <div class="bank-title">Add your bank account</div>
       <p class="bank-description">You need a payout bank before you can withdraw.</p>
       <button class="primary-button" id="addBankButton" type="button">
-        <svg viewBox="0 0 24 24" fill="none">
-          <path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/>
-          <rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/>
-        </svg>
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 5V19M5 12H19" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"/><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5"/></svg>
         Add Bank Account
       </button>
     </section>
@@ -228,27 +218,22 @@ button{cursor:pointer}
     <section class="withdraw-form page-hidden" id="withdrawForm">
       <div class="section-label">Withdrawal amount</div>
       <input class="amount-input" id="withdrawAmount" type="text" inputmode="decimal" autocomplete="off" placeholder="₦ Enter amount" aria-label="Withdrawal amount">
-
       <div class="bank-summary">
         <div class="bank-summary-label">Payout bank account</div>
         <div class="bank-summary-value" id="bankSummary">Bank account details</div>
       </div>
-
       <p class="withdraw-note" id="withdrawNote">Your withdrawal request will be reviewed before payment is processed.</p>
       <button class="primary-button" id="withdrawButton" type="button">Withdraw Now</button>
     </section>
 
     <section class="history-section">
       <h2 class="history-heading">Withdrawal history</h2>
-      <div class="history-list" id="historyList">
-        <div class="empty-history">No withdrawal history yet.</div>
-      </div>
+      <div class="history-list" id="historyList"><div class="empty-history">No withdrawal history yet.</div></div>
     </section>
   </main>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
 <script src="./footer.js"></script>
 <script>
 (function(){
@@ -263,10 +248,21 @@ const PAYOUT_ACCOUNT_KEY="statusmint_payout_account_v1";
 const HISTORY_KEY="statusmint_withdrawal_history_v1";
 const SETTINGS_KEY="statusmint_withdrawal_settings_v1";
 const THEME_KEY="statusmint_theme_v1";
+const PROFILE_KEY="statusmint_profile_v1";
+const SESSION_KEY="statusmint_session_v1";
+
+const SETTINGS_API="/api/admin-settings";
+const WITHDRAWALS_API="/api/withdrawals";
 
 const $=id=>document.getElementById(id);
 let activeWallet="status";
 let toastTimer=null;
+let settings={
+  withdrawalsEnabled:true,
+  statusWalletEnabled:true,
+  salesWalletEnabled:false
+};
+let serverRequests=[];
 
 function readJSON(key,fallback){
   try{return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback));}
@@ -283,26 +279,52 @@ function getStatusBalance(){
 function getSalesBalance(){return Math.max(0,Number(localStorage.getItem(SALES_BALANCE_KEY)||0));}
 function getBalance(){return activeWallet==="status"?getStatusBalance():getSalesBalance();}
 function getBankAccount(){return readJSON(PAYOUT_ACCOUNT_KEY,null);}
-function getHistory(){
+function getLocalHistory(){
   const history=readJSON(HISTORY_KEY,[]);
   return Array.isArray(history)?history:[];
 }
+function getProfile(){return readJSON(PROFILE_KEY,{});}
+function getSession(){return localStorage.getItem(SESSION_KEY)||"";}
+
 function showToast(message){
   const toast=$("toast");
   toast.textContent=message;
   toast.classList.add("show");
   clearTimeout(toastTimer);
-  toastTimer=setTimeout(()=>toast.classList.remove("show"),2300);
+  toastTimer=setTimeout(()=>toast.classList.remove("show"),2500);
 }
-function withdrawalSettings(){
-  return readJSON(SETTINGS_KEY,{enabled:true,statusWalletEnabled:true,salesWalletEnabled:true});
+
+async function api(url,options={}){
+  const headers={"Content-Type":"application/json",...(options.headers||{})};
+  const token=getSession();
+  if(token)headers.Authorization="Bearer "+token;
+
+  const response=await fetch(url,{...options,headers});
+  let data={};
+  try{data=await response.json();}catch(e){}
+  if(!response.ok||data.success===false){
+    throw new Error(data.message||"Request failed");
+  }
+  return data;
 }
-function isWithdrawalEnabled(){
-  const settings=withdrawalSettings();
-  if(settings.enabled===false)return false;
-  if(activeWallet==="status"&&settings.statusWalletEnabled===false)return false;
-  if(activeWallet==="sales"&&settings.salesWalletEnabled===false)return false;
-  return true;
+
+function getAvailability(){
+  return {
+    all:settings.withdrawalsEnabled!==false,
+    status:settings.statusWalletEnabled!==false,
+    sales:settings.salesWalletEnabled!==false
+  };
+}
+function isWalletEnabled(){
+  const a=getAvailability();
+  return a.all&&(activeWallet==="status"?a.status:a.sales);
+}
+function getLockMessage(){
+  const a=getAvailability();
+  if(!a.all)return "Withdrawals are currently locked.";
+  return activeWallet==="status"&&!a.status
+    ?"Status Wallet withdrawals are currently locked."
+    :"Sales Wallet withdrawals are currently locked.";
 }
 function formatBankAccount(account){
   if(!account)return "";
@@ -313,35 +335,68 @@ function applyTheme(theme){
   document.documentElement.dataset.theme=theme;
   localStorage.setItem(THEME_KEY,theme);
   $("themeIcon").innerHTML=theme==="dark"
-    ? '<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'
-    : '<path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
+    ?'<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'
+    :'<path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
   document.querySelector('meta[name="theme-color"]').content=theme==="dark"?"#171717":"#F6F4F1";
 }
-$("themeToggle").addEventListener("click",function(){
-  applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
-});
+$("themeToggle").addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
 
-function renderBalance(){
-  $("walletBalance").textContent=money(getBalance());
-  $("balanceLabel").textContent=activeWallet==="status"?"Status Wallet balance":"Sales Wallet balance";
+function renderTabs(){
+  const enabled=getAvailability();
   document.querySelectorAll("[data-wallet]").forEach(button=>{
-    const active=button.dataset.wallet===activeWallet;
+    const wallet=button.dataset.wallet;
+    const active=wallet===activeWallet;
     button.classList.toggle("active",active);
     button.setAttribute("aria-selected",String(active));
+    button.disabled=!enabled.all||(wallet==="status"?!enabled.status:!enabled.sales);
   });
-  renderBankSection();
 }
+
 function renderBankSection(){
   const account=getBankAccount();
   const hasAccount=!!(account&&account.number&&account.bank&&account.name);
-  $("noBankPanel").classList.toggle("page-hidden",hasAccount);
-  $("withdrawForm").classList.toggle("page-hidden",!hasAccount);
+  const enabled=isWalletEnabled();
+
+  $("noBankPanel").classList.toggle("page-hidden",!enabled||hasAccount);
+  $("withdrawForm").classList.toggle("page-hidden",!enabled||!hasAccount);
+
   if(hasAccount)$("bankSummary").textContent=formatBankAccount(account);
 }
+
+function renderBalance(){
+  const enabled=isWalletEnabled();
+  const balance=$("walletBalance");
+
+  $("balanceLabel").textContent=activeWallet==="status"?"Status Wallet balance":"Sales Wallet balance";
+  balance.textContent=enabled?money(getBalance()):"Locked";
+  balance.classList.toggle("locked",!enabled);
+
+  $("availabilityNote").textContent=enabled
+    ?"Withdraw any available amount."
+    :getLockMessage();
+
+  renderTabs();
+  renderBankSection();
+}
+
+function mergeHistory(local,remote){
+  const map=new Map();
+  local.forEach(item=>{if(item&&item.id)map.set(item.id,item);});
+  remote.forEach(item=>{
+    if(!item||!item.id)return;
+    const previous=map.get(item.id)||{};
+    map.set(item.id,{...previous,...item});
+  });
+  return Array.from(map.values());
+}
+
 function renderHistory(){
-  const history=getHistory();
+  const history=getLocalHistory();
   const list=$("historyList");
-  const approved=history.filter(item=>["approved","successful","success"].includes(String(item.status||"").toLowerCase()));
+
+  const approved=history.filter(item=>
+    ["approved","successful","success"].includes(String(item.status||"").toLowerCase())
+  );
   const total=approved.reduce((sum,item)=>sum+Math.max(0,Number(item.amount)||0),0);
   $("totalWithdrawn").textContent=money(total);
 
@@ -350,21 +405,106 @@ function renderHistory(){
     return;
   }
 
-  list.innerHTML=history.slice().reverse().map(item=>{
+  list.innerHTML=history.slice().sort((a,b)=>
+    new Date(a.createdAt||0)-new Date(b.createdAt||0)
+  ).reverse().map(item=>{
     const status=String(item.status||"Pending").toLowerCase();
-    const statusClass=["approved","successful","success"].includes(status)?"approved":status==="rejected"?"rejected":"pending";
+    const statusClass=["approved","successful","success"].includes(status)
+      ?"approved":status==="rejected"?"rejected":"pending";
     const statusLabel=statusClass==="approved"?"Approved":statusClass==="rejected"?"Rejected":"Pending";
     const date=item.createdAt?new Date(item.createdAt):new Date();
-    const dateText=date.toLocaleString("en-NG",{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"});
-    return `<div class="history-item"><div class="history-left"><div class="history-amount">${money(item.amount)}</div><div class="history-date">${dateText}</div></div><span class="history-status ${statusClass}">${statusLabel}</span></div>`;
+    const dateText=date.toLocaleString("en-NG",{
+      day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"
+    });
+    return `<div class="history-item">
+      <div class="history-left">
+        <div class="history-amount">${money(item.amount)}</div>
+        <div class="history-date">${dateText}</div>
+      </div>
+      <span class="history-status ${statusClass}">${statusLabel}</span>
+    </div>`;
   }).join("");
 }
-function render(){renderBalance();renderHistory();}
+
+function render(){
+  renderBalance();
+  renderHistory();
+}
 function selectWallet(wallet){
   if(!["status","sales"].includes(wallet))return;
   activeWallet=wallet;
   $("withdrawAmount").value="";
-  renderBalance();
+  render();
+}
+
+function getIdentity(){
+  const profile=getProfile();
+  let userId="";
+  const token=getSession();
+
+  try{
+    if(token){
+      const payload=JSON.parse(atob(token.split(".")[1].replace(/-/g,"+").replace(/_/g,"/")));
+      userId=payload.sub||"";
+    }
+  }catch(e){}
+
+  return {
+    userId,
+    username:profile.username||"",
+    fullName:profile.fullName||profile.name||"",
+    email:profile.email||""
+  };
+}
+
+async function loadSettings(){
+  const data=await api(SETTINGS_API);
+  const remote=data.settings||{};
+
+  settings={
+    withdrawalsEnabled:remote.withdrawalsEnabled!==false,
+    statusWalletEnabled:remote.statusWalletEnabled!==false,
+    salesWalletEnabled:remote.salesWalletEnabled!==false
+  };
+
+  localStorage.setItem(SETTINGS_KEY,JSON.stringify({
+    enabled:settings.withdrawalsEnabled,
+    statusWalletEnabled:settings.statusWalletEnabled,
+    salesWalletEnabled:settings.salesWalletEnabled
+  }));
+}
+
+async function loadServerHistory(){
+  const identity=getIdentity();
+  if(!identity.userId&&!identity.email)return;
+
+  const data=await api(WITHDRAWALS_API);
+  const all=Array.isArray(data.requests)?data.requests:[];
+
+  serverRequests=all.filter(item=>
+    (identity.userId&&item.userId===identity.userId)||
+    (identity.email&&String(item.email||"").toLowerCase()===identity.email.toLowerCase())
+  );
+
+  const merged=mergeHistory(getLocalHistory(),serverRequests);
+  localStorage.setItem(HISTORY_KEY,JSON.stringify(merged));
+}
+
+async function refreshFromServer(){
+  try{
+    await Promise.all([loadSettings(),loadServerHistory()]);
+  }catch(error){
+    console.warn("STATUSMINT withdrawal sync:",error.message);
+    const cached=readJSON(SETTINGS_KEY,null);
+    if(cached){
+      settings={
+        withdrawalsEnabled:cached.enabled!==false,
+        statusWalletEnabled:cached.statusWalletEnabled!==false,
+        salesWalletEnabled:cached.salesWalletEnabled!==false
+      };
+    }
+  }
+  render();
 }
 
 $("withdrawAmount").addEventListener("input",function(){
@@ -376,9 +516,10 @@ $("withdrawAmount").addEventListener("input",function(){
   const formatted=whole.replace(/\B(?=(\d{3})+(?!\d))/g,",");
   this.value=parts.length>1?formatted+"."+parts[1].slice(0,2):formatted;
 });
-function parseAmount(){return Number($("withdrawAmount").value.replace(/,/g,"").trim());}
+function parseAmount(){
+  return Number($("withdrawAmount").value.replace(/,/g,"").trim());
+}
 
-/* OPEN THE EXISTING BANK ACCOUNT SECTION ON PROFILE */
 $("addBankButton").addEventListener("click",function(){
   sessionStorage.setItem("statusmint_open_bank_section_v1","1");
   window.location.href="./profile.html#smWalletView";
@@ -388,10 +529,11 @@ document.querySelectorAll("[data-wallet]").forEach(button=>{
   button.addEventListener("click",()=>selectWallet(button.dataset.wallet));
 });
 
-/* WITHDRAWAL REQUEST — NO MINIMUM AMOUNT */
+/* Submit to backend first. Only deduct the local balance after success. */
 $("withdrawButton").addEventListener("click",async function(){
-  if(!isWithdrawalEnabled()){
-    showToast("The withdrawal portal is currently not available.");
+  if(!isWalletEnabled()){
+    showToast(getLockMessage());
+    render();
     return;
   }
 
@@ -418,17 +560,32 @@ $("withdrawButton").addEventListener("click",async function(){
   button.textContent="Submitting...";
 
   try{
-    const request={
-      id:"SMW-"+Date.now(),
-      amount:amount,
-      wallet:activeWallet,
-      status:"Pending",
-      bankAccount:{number:account.number,bank:account.bank,name:account.name},
-      createdAt:new Date().toISOString()
+    const identity=getIdentity();
+
+    const payload={
+      action:"create",
+      ...identity,
+      amount,
+      wallet:activeWallet==="status"?"Status Wallet":"Sales Wallet",
+      bankAccount:{
+        number:account.number,
+        bank:account.bank,
+        name:account.name
+      }
     };
 
-    const history=getHistory();
-    history.push(request);
+    const data=await api(WITHDRAWALS_API,{
+      method:"POST",
+      body:JSON.stringify(payload)
+    });
+
+    const request=data.request;
+    if(!request||!request.id)throw new Error("Invalid server response.");
+
+    const history=getLocalHistory();
+    if(!history.some(item=>item.id===request.id)){
+      history.push(request);
+    }
     localStorage.setItem(HISTORY_KEY,JSON.stringify(history));
 
     if(activeWallet==="status"){
@@ -453,17 +610,10 @@ $("withdrawButton").addEventListener("click",async function(){
   }
 });
 
-/* HEADER NAVIGATION */
-$("backButton").addEventListener("click",function(){
-  window.location.href="./dashboard.html";
-});
+/* Header navigation */
+$("backButton").addEventListener("click",()=>window.location.href="./dashboard.html");
+$("menuToggle").addEventListener("click",()=>window.location.href="./dashboard.html?openMenu=1");
 
-/* Match the dashboard hamburger: open the dashboard menu */
-$("menuToggle").addEventListener("click",function(){
-  window.location.href="./dashboard.html?openMenu=1";
-});
-
-/* FOOTER NAVIGATION — footer.js emits this event */
 window.addEventListener("statusmint:navigate",function(event){
   const target=event.detail&&event.detail.target;
   const destinations={
@@ -474,23 +624,30 @@ window.addEventListener("statusmint:navigate",function(event){
   if(destinations[target])window.location.href=destinations[target];
 });
 
-/* REFRESH WHEN OTHER PAGES UPDATE DATA */
 window.addEventListener("storage",function(event){
-  if([TOTAL_BALANCE_KEY,DEPOSIT_BALANCE_KEY,SALES_BALANCE_KEY,PAYOUT_ACCOUNT_KEY,HISTORY_KEY,SETTINGS_KEY].includes(event.key))render();
+  if([
+    TOTAL_BALANCE_KEY,DEPOSIT_BALANCE_KEY,SALES_BALANCE_KEY,
+    PAYOUT_ACCOUNT_KEY,HISTORY_KEY,SETTINGS_KEY
+  ].includes(event.key))render();
 });
+
 window.addEventListener("statusmint:balance-updated",render);
 window.addEventListener("statusmint:payout-account-updated",render);
 window.addEventListener("statusmint:withdrawal-settings-updated",render);
 
-/* INITIALISE SHARED THEME */
 applyTheme(localStorage.getItem(THEME_KEY)==="dark"?"dark":"light");
 render();
+refreshFromServer();
 
 window.StatusMintWithdrawRefresh=render;
+window.StatusMintWithdrawRefreshFromServer=refreshFromServer;
 window.StatusMintWithdrawSetAvailability=function(enabled){
-  const settings=withdrawalSettings();
-  settings.enabled=!!enabled;
-  localStorage.setItem(SETTINGS_KEY,JSON.stringify(settings));
+  settings.withdrawalsEnabled=!!enabled;
+  localStorage.setItem(SETTINGS_KEY,JSON.stringify({
+    enabled:settings.withdrawalsEnabled,
+    statusWalletEnabled:settings.statusWalletEnabled,
+    salesWalletEnabled:settings.salesWalletEnabled
+  }));
   render();
 };
 })();
