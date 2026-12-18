@@ -427,6 +427,58 @@
     "passwordSalt": "480000494ed46696ae7e38d82a2b52fc",
     "passwordHash": "0f7f11149123cfa85c10fb205e9b7860e20c8e0fbdfe29b4da478801e40934c13534d580e6300cec2f8891f059aee95cb7e322d18d0b53ebf100908fd80c9b70",
     "activated": true,
-    "activatedAt": "2026-12-18T19:32:25.000Z"
+    "activatedAt": "2026-12-18T19:32:25.000Z",
+    "referrals": [
+      {
+        "username": "Ohmy",
+        "email": "ohmy@gmail.com",
+        "plan": "lite",
+        "amount": 120,
+        "commission": 66,
+        "paymentReference": "SM-1797622421854-06d3dcd884b0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-18T19:34:14.000Z"
+      }
+    ],
+    "salesBalance": 66,
+    "referralEarnings": 66,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 66,
+      "todayEarnings": 66,
+      "referrals": [
+        {
+          "username": "Ohmy",
+          "email": "ohmy@gmail.com",
+          "plan": "lite",
+          "amount": 120,
+          "commission": 66,
+          "paymentReference": "SM-1797622421854-06d3dcd884b0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-18T19:34:14.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "293f6564bb258c7839e7f71ef443755a4abf93f8c756fec8ea1e13adf483b619",
+    "fullName": "Oh my",
+    "email": "ohmy@gmail.com",
+    "username": "Ohmy",
+    "phone": "08166588446",
+    "plan": "lite",
+    "amount": 120,
+    "paymentReference": "SM-1797622421854-06d3dcd884b0",
+    "passwordSalt": "bebc6cff6768319886871e393174d2c6",
+    "passwordHash": "2d11059d28d73735c5afcf9986082d7935459b4bcc00026d88235f169b0083673571e9bbea82842650f55a836417d4fddad1cacac4d79d068790a621f843c1bb",
+    "activated": true,
+    "activatedAt": "2026-12-18T19:34:14.000Z"
   }
 ]
