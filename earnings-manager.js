@@ -119,23 +119,18 @@
     return result;
   }
 
-  // Fetch the latest account balance after a successful login.
   async function syncLoginBalance() {
     try {
       const result = await apiRequest("GET");
-
       const balance = Number(result.totalBalance);
 
-      if (
-        !Number.isFinite(balance) ||
-        balance < 0
-      ) {
+      if (!Number.isFinite(balance) || balance < 0) {
         throw new Error("Invalid balance returned by server");
       }
 
       saveBalance(balance);
-
       return balance;
+
     } catch (error) {
       console.error(
         "STATUSMINT login balance sync:",
@@ -226,22 +221,27 @@
     }
   }
 
-  // Login balance sync: only once for each successful login.
-  let loginBalanceSyncStarted = false;
+  // Only sync once per login session.
+  const currentToken = getToken();
+  const previouslySyncedToken =
+    localStorage.getItem(KEY.loginSyncDone) || "";
 
-  if (
-    !loginBalanceSyncStarted &&
-    localStorage.getItem(KEY.loginSync) === "1"
-  ) {
-    loginBalanceSyncStarted = true;
-
-    // Consume the flag before making the request.
+  if (localStorage.getItem(KEY.loginSync) === "1") {
+    // Always consume the request flag.
     localStorage.removeItem(KEY.loginSync);
 
-    // Record that this login sync has been started.
-    localStorage.setItem(KEY.loginSyncDone, "1");
+    if (
+      currentToken &&
+      currentToken !== previouslySyncedToken
+    ) {
+      // Save the token before requesting to prevent duplicate GETs.
+      localStorage.setItem(
+        KEY.loginSyncDone,
+        currentToken
+      );
 
-    syncLoginBalance();
+      syncLoginBalance();
+    }
   }
 
   window.addEventListener(
@@ -251,8 +251,7 @@
     }
   );
 
-  // Normal dashboard refresh: retry pending rewards only.
-  // No automatic GET balance request.
+  // Retry pending rewards only; no automatic balance GET.
   const pending = getPending();
 
   if (
