@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -182,6 +183,37 @@ main{padding:22px 20px 28px}
 .drawer-logout-label{font-size:12px;font-weight:700;background:var(--input);border:1px solid var(--border);padding:11px 20px;border-radius:30px}
 .drawer-logout-button{border:0;background:transparent;color:#E34B43;display:flex;align-items:center;gap:12px}
 .drawer-logout-button svg{width:22px;height:22px}
+
+/* FLOATING TOAST */
+.toast{
+  position:fixed;
+  left:50%;
+  bottom:calc(24px + env(safe-area-inset-bottom));
+  z-index:9999;
+  width:max-content;
+  max-width:calc(100vw - 40px);
+  padding:13px 18px;
+  border-radius:14px;
+  background:#171717;
+  color:#fff;
+  font-size:13px;
+  font-weight:600;
+  line-height:1.45;
+  letter-spacing:0;
+  text-align:center;
+  box-shadow:0 8px 28px rgba(0,0,0,.24);
+  opacity:0;
+  visibility:hidden;
+  transform:translate(-50%,12px);
+  transition:opacity .22s ease,transform .22s ease,visibility .22s ease;
+  pointer-events:none;
+}
+.toast.show{
+  opacity:1;
+  visibility:visible;
+  transform:translate(-50%,0);
+}
+
 body.drawer-open{overflow:hidden}
 @media(min-width:600px){body{padding:28px 15px}.app{min-height:calc(100vh - 56px);border-radius:25px;box-shadow:0 10px 50px rgba(0,0,0,.07)}}
 @media(max-width:360px){.header{padding:0 15px}.brand-name{font-size:17px}.header-actions{gap:7px}.icon-button{width:39px;height:39px}main{padding-left:15px;padding-right:15px}.wallet-card{padding:20px 16px 17px}.balance-number{font-size:30px}.wallet-action{font-size:12px}.promo-title{font-size:20px}}
@@ -254,6 +286,7 @@ body.drawer-open{overflow:hidden}
     <button class="plan-cta" type="button" data-plan="creator">Get started now</button>
   </article>
 </section>
+
 <section id="paymentView" class="page-hidden">
   <div class="payment-head">
     <button class="back-button" id="paymentBack" type="button" aria-label="Go back"><svg viewBox="0 0 24 24" fill="none"><path d="m15 18-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -472,11 +505,8 @@ body.drawer-open{overflow:hidden}
   </aside>
 </div>
 
-<div class="toast" id="toast">Copied successfully</div>
+<div class="toast" id="toast" role="status" aria-live="polite">Copied successfully</div>
 <script src="./footer.js" defer></script>
-
- 
-
 
 <script>
 (function(){
@@ -1134,11 +1164,7 @@ async function verifyPaystackReturn(){
 
     await syncReferralData();
 
-    if(result.referral?.credited){
-      showToast("Membership activated. Referral commission credited.");
-    }else{
-      showToast("Membership activated successfully.");
-    }
+    showToast("Your account is activated");
 
   }catch(error){
     setView("membershipView");
@@ -1458,7 +1484,5 @@ window.StatusMintSetReferralStats=function(data){
 })();
 </script>
 
-
 </body>
 </html>
- 
