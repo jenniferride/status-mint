@@ -1,3 +1,4 @@
+
 (() => {
   "use strict";
 
@@ -9,7 +10,8 @@
   const KEY = {
     total: "statusmint_total_balance_v1",
     session: "statusmint_session_v1",
-    pending: "statusmint_earnings_pending_v1"
+    pending: "statusmint_earnings_pending_v1",
+    loginSync: "statusmint_login_balance_sync_v1"
   };
 
   const REWARD = 1750;
@@ -116,18 +118,23 @@
     return result;
   }
 
-  // Fetch the latest account balance after a successful login only.
+  // Fetch the latest account balance after a successful login.
   async function syncLoginBalance() {
     try {
       const result = await apiRequest("GET");
 
-      if (typeof result.totalBalance !== "number") {
+      const balance = Number(result.totalBalance);
+
+      if (
+        !Number.isFinite(balance) ||
+        balance < 0
+      ) {
         throw new Error("Invalid balance returned by server");
       }
 
-      saveBalance(result.totalBalance);
+      saveBalance(balance);
 
-      return result.totalBalance;
+      return balance;
     } catch (error) {
       console.error(
         "STATUSMINT login balance sync:",
@@ -218,13 +225,12 @@
     }
   }
 
-  // Fresh login triggers one backend balance fetch.
-  window.addEventListener(
-    "statusmint:login-success",
-    () => {
-      syncLoginBalance();
-    }
-  );
+  // Consume the login flag once, then fetch the account balance.
+  // Normal dashboard refreshes will not trigger this request.
+  if (localStorage.getItem(KEY.loginSync) === "1") {
+    localStorage.removeItem(KEY.loginSync);
+    syncLoginBalance();
+  }
 
   window.addEventListener(
     "statusmint:status-earned",
