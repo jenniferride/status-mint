@@ -81,7 +81,6 @@ button{cursor:pointer}
   font-size:12px;font-weight:700;transition:.2s ease;
 }
 .wallet-tab.active{color:#fff;background:#000;box-shadow:0 5px 13px rgba(0,0,0,.14)}
-.wallet-tab:disabled{opacity:.5;cursor:not-allowed}
 .balance-area{text-align:center;padding:29px 10px 30px}
 .balance-label{font-size:13px;font-weight:600;color:var(--muted)}
 .balance-amount{font-size:36px;font-weight:800;letter-spacing:-1.7px;margin-top:8px}
@@ -156,6 +155,9 @@ button{cursor:pointer}
   .total-card{min-height:160px}
 }
 </style>
+<!-- CSS_ADSBLOCK_START -->
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
+<!-- CSS_ADSBLOCK_END -->
 </head>
 <body>
 <div class="page">
@@ -322,7 +324,7 @@ function isWalletEnabled(){
 function getLockMessage(){
   const a=getAvailability();
   if(!a.all)return "Withdrawals are currently locked.";
-  return activeWallet==="status"&&!a.status
+  return activeWallet==="status"
     ?"Status Wallet withdrawals are currently locked."
     :"Sales Wallet withdrawals are currently locked.";
 }
@@ -341,14 +343,13 @@ function applyTheme(theme){
 }
 $("themeToggle").addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
 
+/* Both wallet tabs stay clickable, regardless of withdrawal availability. */
 function renderTabs(){
-  const enabled=getAvailability();
   document.querySelectorAll("[data-wallet]").forEach(button=>{
-    const wallet=button.dataset.wallet;
-    const active=wallet===activeWallet;
+    const active=button.dataset.wallet===activeWallet;
     button.classList.toggle("active",active);
     button.setAttribute("aria-selected",String(active));
-    button.disabled=!enabled.all||(wallet==="status"?!enabled.status:!enabled.sales);
+    button.disabled=false;
   });
 }
 
