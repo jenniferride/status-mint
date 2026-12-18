@@ -376,5 +376,19 @@
     "passwordHash": "6bb88fd75060831e01c0f67e24bdaaf48a565626267485b0e854fc154f59372bf83e75f2a7675a5f1e461b364cdbf6fbf56e59d72685d7c823711eebbcd453fa",
     "activated": true,
     "activatedAt": "2026-12-18T10:41:46.000Z"
+  },
+  {
+    "id": "9424cb55835d15fb75706ca9d3e013ebddf676b9ce298606eb19d4b333aa9454",
+    "fullName": "Victor Success",
+    "email": "victorsuccess@gmail.com",
+    "username": "Successo",
+    "phone": "08106848633",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797598923228-bb8c297a4f01",
+    "passwordSalt": "4d02e8fa255c0b8af7f11507d24826c1",
+    "passwordHash": "2f559f27aa1567bee868a04f64bdaf171f83ece439a369ed1dac2ed58ac366de1b4ecde1e93004ba8de75378009f5d8f88d4e5d5c1118bcf97281d88a5bd4890",
+    "activated": true,
+    "activatedAt": "2026-12-18T13:02:40.000Z"
   }
 ]
