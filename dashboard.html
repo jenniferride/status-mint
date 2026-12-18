@@ -476,6 +476,7 @@ body.drawer-open{overflow:hidden}
 <script src="./footer.js" defer></script>
 
  
+
 <script>
 (function(){
 "use strict";
@@ -819,12 +820,20 @@ function renderReferralOverview(){
   $("pendingReferrals").textContent=String(pending);
 }
 
-/* UPDATED SHARED REFERRAL ROUTE */
+/* REFERRAL DATA */
 async function syncReferralData(){
   if(referralSyncing)return;
 
   const username=getRealUsername();
-  const token=sessionStorage.getItem(SESSION_KEY);
+  let token=localStorage.getItem(SESSION_KEY);
+
+  if(!token){
+    token=sessionStorage.getItem(SESSION_KEY);
+
+    if(token){
+      localStorage.setItem(SESSION_KEY,token);
+    }
+  }
 
   if(!username||!isActivated())return;
 
@@ -1212,7 +1221,11 @@ $("logoutButton").addEventListener("click",async()=>{
   const button=$("logoutButton");
   button.disabled=true;
 
-  const token=sessionStorage.getItem(SESSION_KEY);
+  let token=localStorage.getItem(SESSION_KEY);
+
+  if(!token){
+    token=sessionStorage.getItem(SESSION_KEY);
+  }
 
   try{
     await fetch("/api/logout",{
@@ -1226,7 +1239,9 @@ $("logoutButton").addEventListener("click",async()=>{
     });
   }catch(error){}
 
+  localStorage.removeItem(SESSION_KEY);
   sessionStorage.removeItem(SESSION_KEY);
+
   sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
   sessionStorage.removeItem(PENDING_PAYMENT_KEY);
 
