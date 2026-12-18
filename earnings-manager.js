@@ -119,6 +119,7 @@
     return result;
   }
 
+  // Fetch the account balance after a genuine successful login.
   async function syncLoginBalance() {
     try {
       const result = await apiRequest("GET");
@@ -152,7 +153,9 @@
     saveBalance(result.totalBalance);
 
     const pending = getPending();
+
     delete pending[transactionId];
+
     savePending(pending);
   }
 
@@ -216,25 +219,28 @@
           "STATUSMINT pending reward:",
           error
         );
+
         break;
       }
     }
   }
 
-  // Only sync once per login session.
-  const currentToken = getToken();
-  const previouslySyncedToken =
-    localStorage.getItem(KEY.loginSyncDone) || "";
+  // LOGIN BALANCE SYNC
+  // The flag is created by index.html only after successful login.
+  // Consume it immediately so dashboard refreshes cannot repeat the GET.
 
-  if (localStorage.getItem(KEY.loginSync) === "1") {
-    // Always consume the request flag.
+  const loginRequested =
+    localStorage.getItem(KEY.loginSync) === "1";
+
+  if (loginRequested) {
     localStorage.removeItem(KEY.loginSync);
 
-    if (
-      currentToken &&
-      currentToken !== previouslySyncedToken
-    ) {
-      // Save the token before requesting to prevent duplicate GETs.
+    const currentToken = getToken();
+    const previousToken =
+      localStorage.getItem(KEY.loginSyncDone) || "";
+
+    if (currentToken) {
+      // Record the login attempt before making the request.
       localStorage.setItem(
         KEY.loginSyncDone,
         currentToken
@@ -244,6 +250,7 @@
     }
   }
 
+  // Reward events
   window.addEventListener(
     "statusmint:status-earned",
     event => {
@@ -251,7 +258,7 @@
     }
   );
 
-  // Retry pending rewards only; no automatic balance GET.
+  // Retry pending rewards without performing a balance GET.
   const pending = getPending();
 
   if (
