@@ -1,4 +1,3 @@
-
 (() => {
   "use strict";
 
@@ -10,7 +9,6 @@
   const KEY = {
     total: "statusmint_total_balance_v1",
     session: "statusmint_session_v1",
-    syncDay: "statusmint_earnings_sync_day_v1",
     pending: "statusmint_earnings_pending_v1"
   };
 
@@ -25,15 +23,23 @@
 
   function getToken() {
     try {
-      const value = JSON.parse(localStorage.getItem(KEY.session) || "null");
-      return typeof value === "string" ? value : value?.token || "";
+      const value = JSON.parse(
+        localStorage.getItem(KEY.session) || "null"
+      );
+
+      return typeof value === "string"
+        ? value
+        : value?.token || "";
     } catch {
       return localStorage.getItem(KEY.session) || "";
     }
   }
 
   function getBalance() {
-    return Math.max(0, Number(localStorage.getItem(KEY.total)) || 0);
+    return Math.max(
+      0,
+      Number(localStorage.getItem(KEY.total)) || 0
+    );
   }
 
   function saveBalance(value) {
@@ -43,70 +49,80 @@
 
     window.dispatchEvent(new CustomEvent(
       "statusmint:balance-updated",
-      { detail: { balance, source: "earnings-manager" } }
+      {
+        detail: {
+          balance,
+          source: "earnings-manager"
+        }
+      }
     ));
 
     window.dispatchEvent(new CustomEvent(
       "statusmint:earnings-updated",
-      { detail: { balance, source: "earnings-manager" } }
+      {
+        detail: {
+          balance,
+          source: "earnings-manager"
+        }
+      }
     ));
   }
 
   function getPending() {
     try {
-      return JSON.parse(localStorage.getItem(KEY.pending) || "{}");
+      return JSON.parse(
+        localStorage.getItem(KEY.pending) || "{}"
+      );
     } catch {
       return {};
     }
   }
 
   function savePending(value) {
-    localStorage.setItem(KEY.pending, JSON.stringify(value));
+    localStorage.setItem(
+      KEY.pending,
+      JSON.stringify(value)
+    );
   }
 
   async function apiRequest(method, body) {
+    const token = getToken();
+
+    if (!token) {
+      throw new Error("Login session is missing");
+    }
+
     const response = await fetch(API, {
       method,
       headers: {
-        Authorization: `Bearer ${getToken()}`,
-        ...(body ? { "Content-Type": "application/json" } : {})
+        Authorization: `Bearer ${token}`,
+        ...(body ? {
+          "Content-Type": "application/json"
+        } : {})
       },
-      ...(body ? { body: JSON.stringify(body) } : {})
+      ...(body ? {
+        body: JSON.stringify(body)
+      } : {})
     });
 
     const result = await response.json();
 
     if (!response.ok || !result.success) {
-      throw new Error(result.message || "Earnings request failed");
+      throw new Error(
+        result.message || "Earnings request failed"
+      );
     }
 
     return result;
   }
 
-async function initialize() {
-  const currentDay = today();
+  async function initialize() {
+    if (!getToken()) return;
 
-  if (localStorage.getItem(KEY.syncDay) === currentDay) return;
-  if (!getToken()) return;
+    const result = await apiRequest("GET");
 
-  const response = await fetch(
-    `${API}?initialBalance=${encodeURIComponent(getBalance())}`,
-    {
-      headers: {
-        Authorization: `Bearer ${getToken()}`
-      }
-    }
-  );
-
-  const result = await response.json();
-
-  if (!response.ok || !result.success) {
-    throw new Error(result.message || "Unable to load earnings");
+    saveBalance(result.totalBalance);
   }
-
-  saveBalance(result.totalBalance);
-  localStorage.setItem(KEY.syncDay, currentDay);
-}
 
   let initialization = initialize();
 
@@ -121,7 +137,9 @@ async function initialize() {
     saveBalance(result.totalBalance);
 
     const pending = getPending();
+
     delete pending[transactionId];
+
     savePending(pending);
   }
 
@@ -131,7 +149,10 @@ async function initialize() {
     const amount = Number(detail?.amount || 0);
     const brandId = String(detail?.brandId || "");
 
-    if (amount !== REWARD || !/^[a-zA-Z0-9_-]{1,100}$/.test(brandId)) {
+    if (
+      amount !== REWARD ||
+      !/^[a-zA-Z0-9_-]{1,100}$/.test(brandId)
+    ) {
       return;
     }
 
@@ -150,9 +171,20 @@ async function initialize() {
     rewardQueue = rewardQueue.then(async () => {
       try {
         await initialization;
-        await sendReward(pending[transactionId], transactionId);
+
+        const currentPending = getPending();
+
+        if (currentPending[transactionId]) {
+          await sendReward(
+            currentPending[transactionId],
+            transactionId
+          );
+        }
       } catch (error) {
-        console.error("STATUSMINT reward sync:", error);
+        console.error(
+          "STATUSMINT reward sync:",
+          error
+        );
       }
     });
   }
@@ -163,29 +195,44 @@ async function initialize() {
     const pending = getPending();
 
     for (const [transactionId, item] of Object.entries(pending)) {
-      if (!transactionId.startsWith(`${today()}_`)) continue;
+      if (!transactionId.startsWith(`${today()}_`)) {
+        continue;
+      }
 
       try {
         await sendReward(item, transactionId);
       } catch (error) {
-        console.error("STATUSMINT pending reward:", error);
+        console.error(
+          "STATUSMINT pending reward:",
+          error
+        );
+
         break;
       }
     }
   }
 
-  window.addEventListener("statusmint:status-earned", event => {
-    queueReward(event.detail || {});
-  });
+  window.addEventListener(
+    "statusmint:status-earned",
+    event => {
+      queueReward(event.detail || {});
+    }
+  );
 
   initialization
     .then(retryPending)
     .catch(error => {
-      console.error("STATUSMINT earnings initialization:", error);
+      console.error(
+        "STATUSMINT earnings initialization:",
+        error
+      );
     });
 
   window.StatusMintEarningsManagerAPI = {
-    sync: initialize,
+    sync: () => {
+      initialization = initialize();
+      return initialization;
+    },
     getBalance
   };
 })();
