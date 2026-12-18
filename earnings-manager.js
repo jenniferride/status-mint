@@ -1,3 +1,4 @@
+
 (() => {
   "use strict";
 
@@ -116,16 +117,6 @@
     return result;
   }
 
-  async function initialize() {
-    if (!getToken()) return;
-
-    const result = await apiRequest("GET");
-
-    saveBalance(result.totalBalance);
-  }
-
-  let initialization = initialize();
-
   async function sendReward(item, transactionId) {
     const result = await apiRequest("POST", {
       action: "earn",
@@ -137,9 +128,7 @@
     saveBalance(result.totalBalance);
 
     const pending = getPending();
-
     delete pending[transactionId];
-
     savePending(pending);
   }
 
@@ -169,17 +158,15 @@
     savePending(pending);
 
     rewardQueue = rewardQueue.then(async () => {
+      const currentPending = getPending();
+
+      if (!currentPending[transactionId]) return;
+
       try {
-        await initialization;
-
-        const currentPending = getPending();
-
-        if (currentPending[transactionId]) {
-          await sendReward(
-            currentPending[transactionId],
-            transactionId
-          );
-        }
+        await sendReward(
+          currentPending[transactionId],
+          transactionId
+        );
       } catch (error) {
         console.error(
           "STATUSMINT reward sync:",
@@ -190,12 +177,11 @@
   }
 
   async function retryPending() {
-    await initialization;
-
     const pending = getPending();
+    const currentDay = today();
 
     for (const [transactionId, item] of Object.entries(pending)) {
-      if (!transactionId.startsWith(`${today()}_`)) {
+      if (!transactionId.startsWith(`${currentDay}_`)) {
         continue;
       }
 
@@ -206,7 +192,6 @@
           "STATUSMINT pending reward:",
           error
         );
-
         break;
       }
     }
@@ -219,20 +204,20 @@
     }
   );
 
-  initialization
-    .then(retryPending)
-    .catch(error => {
-      console.error(
-        "STATUSMINT earnings initialization:",
-        error
-      );
-    });
+  // Only retry saved pending rewards.
+  // No GET request or backend balance fetch on dashboard refresh.
+  const pending = getPending();
+
+  if (
+    Object.keys(pending).some(id =>
+      id.startsWith(`${today()}_`)
+    )
+  ) {
+    rewardQueue = rewardQueue.then(retryPending);
+  }
 
   window.StatusMintEarningsManagerAPI = {
-    sync: () => {
-      initialization = initialize();
-      return initialization;
-    },
+    sync: () => retryPending(),
     getBalance
   };
 })();
