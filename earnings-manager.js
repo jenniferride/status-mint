@@ -11,7 +11,8 @@
     total: "statusmint_total_balance_v1",
     session: "statusmint_session_v1",
     pending: "statusmint_earnings_pending_v1",
-    loginSync: "statusmint_login_balance_sync_v1"
+    loginSync: "statusmint_login_balance_sync_v1",
+    loginSyncDone: "statusmint_login_balance_sync_done_v1"
   };
 
   const REWARD = 1750;
@@ -225,10 +226,21 @@
     }
   }
 
-  // Consume the login flag once, then fetch the account balance.
-  // Normal dashboard refreshes will not trigger this request.
-  if (localStorage.getItem(KEY.loginSync) === "1") {
+  // Login balance sync: only once for each successful login.
+  let loginBalanceSyncStarted = false;
+
+  if (
+    !loginBalanceSyncStarted &&
+    localStorage.getItem(KEY.loginSync) === "1"
+  ) {
+    loginBalanceSyncStarted = true;
+
+    // Consume the flag before making the request.
     localStorage.removeItem(KEY.loginSync);
+
+    // Record that this login sync has been started.
+    localStorage.setItem(KEY.loginSyncDone, "1");
+
     syncLoginBalance();
   }
 
