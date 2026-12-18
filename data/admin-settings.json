@@ -1,0 +1,10 @@
+{
+  "litePrice": 3500,
+  "proPrice": 5500,
+  "creatorPrice": 10500,
+  "supportUrl": "",
+  "statusReward": 1750,
+  "withdrawalsEnabled": true,
+  "statusWalletEnabled": true,
+  "salesWalletEnabled": false
+}
