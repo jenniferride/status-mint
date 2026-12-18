@@ -1,0 +1,191 @@
+
+(() => {
+  "use strict";
+
+  if (window.StatusMintEarningsManager) return;
+  window.StatusMintEarningsManager = true;
+
+  const API = "/api/earnings";
+
+  const KEY = {
+    total: "statusmint_total_balance_v1",
+    session: "statusmint_session_v1",
+    syncDay: "statusmint_earnings_sync_day_v1",
+    pending: "statusmint_earnings_pending_v1"
+  };
+
+  const REWARD = 1750;
+
+  const today = () => new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Africa/Lagos",
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit"
+  }).format(new Date());
+
+  function getToken() {
+    try {
+      const value = JSON.parse(localStorage.getItem(KEY.session) || "null");
+      return typeof value === "string" ? value : value?.token || "";
+    } catch {
+      return localStorage.getItem(KEY.session) || "";
+    }
+  }
+
+  function getBalance() {
+    return Math.max(0, Number(localStorage.getItem(KEY.total)) || 0);
+  }
+
+  function saveBalance(value) {
+    const balance = Math.max(0, Number(value) || 0);
+
+    localStorage.setItem(KEY.total, String(balance));
+
+    window.dispatchEvent(new CustomEvent(
+      "statusmint:balance-updated",
+      { detail: { balance, source: "earnings-manager" } }
+    ));
+
+    window.dispatchEvent(new CustomEvent(
+      "statusmint:earnings-updated",
+      { detail: { balance, source: "earnings-manager" } }
+    ));
+  }
+
+  function getPending() {
+    try {
+      return JSON.parse(localStorage.getItem(KEY.pending) || "{}");
+    } catch {
+      return {};
+    }
+  }
+
+  function savePending(value) {
+    localStorage.setItem(KEY.pending, JSON.stringify(value));
+  }
+
+  async function apiRequest(method, body) {
+    const response = await fetch(API, {
+      method,
+      headers: {
+        Authorization: `Bearer ${getToken()}`,
+        ...(body ? { "Content-Type": "application/json" } : {})
+      },
+      ...(body ? { body: JSON.stringify(body) } : {})
+    });
+
+    const result = await response.json();
+
+    if (!response.ok || !result.success) {
+      throw new Error(result.message || "Earnings request failed");
+    }
+
+    return result;
+  }
+
+async function initialize() {
+  const currentDay = today();
+
+  if (localStorage.getItem(KEY.syncDay) === currentDay) return;
+  if (!getToken()) return;
+
+  const response = await fetch(
+    `${API}?initialBalance=${encodeURIComponent(getBalance())}`,
+    {
+      headers: {
+        Authorization: `Bearer ${getToken()}`
+      }
+    }
+  );
+
+  const result = await response.json();
+
+  if (!response.ok || !result.success) {
+    throw new Error(result.message || "Unable to load earnings");
+  }
+
+  saveBalance(result.totalBalance);
+  localStorage.setItem(KEY.syncDay, currentDay);
+}
+
+  let initialization = initialize();
+
+  async function sendReward(item, transactionId) {
+    const result = await apiRequest("POST", {
+      action: "earn",
+      amount: item.amount,
+      brandId: item.brandId,
+      transactionId
+    });
+
+    saveBalance(result.totalBalance);
+
+    const pending = getPending();
+    delete pending[transactionId];
+    savePending(pending);
+  }
+
+  let rewardQueue = Promise.resolve();
+
+  function queueReward(detail) {
+    const amount = Number(detail?.amount || 0);
+    const brandId = String(detail?.brandId || "");
+
+    if (amount !== REWARD || !/^[a-zA-Z0-9_-]{1,100}$/.test(brandId)) {
+      return;
+    }
+
+    const transactionId = `${today()}_${brandId}`;
+    const pending = getPending();
+
+    if (pending[transactionId]) return;
+
+    pending[transactionId] = {
+      amount: REWARD,
+      brandId
+    };
+
+    savePending(pending);
+
+    rewardQueue = rewardQueue.then(async () => {
+      try {
+        await initialization;
+        await sendReward(pending[transactionId], transactionId);
+      } catch (error) {
+        console.error("STATUSMINT reward sync:", error);
+      }
+    });
+  }
+
+  async function retryPending() {
+    await initialization;
+
+    const pending = getPending();
+
+    for (const [transactionId, item] of Object.entries(pending)) {
+      if (!transactionId.startsWith(`${today()}_`)) continue;
+
+      try {
+        await sendReward(item, transactionId);
+      } catch (error) {
+        console.error("STATUSMINT pending reward:", error);
+        break;
+      }
+    }
+  }
+
+  window.addEventListener("statusmint:status-earned", event => {
+    queueReward(event.detail || {});
+  });
+
+  initialization
+    .then(retryPending)
+    .catch(error => {
+      console.error("STATUSMINT earnings initialization:", error);
+    });
+
+  window.StatusMintEarningsManagerAPI = {
+    sync: initialize,
+    getBalance
+  };
+})();
