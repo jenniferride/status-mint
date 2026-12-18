@@ -509,6 +509,7 @@ body.drawer-open{overflow:hidden}
 <script src="./footer.js" defer></script>
 
 
+
 <script>
 (function(){
 "use strict";
@@ -591,15 +592,69 @@ if(!hasCreatedAccount()){
 
 window.StatusMintDashboardV3=true;
 
-/* SUPPORT URL */
+/* ADMIN SETTINGS */
 const SUPPORT_URL_KEY="statusmint_support_url_v1";
 const SETTINGS_API="/api/admin-settings";
 
 let SUPPORT_URL=localStorage.getItem(SUPPORT_URL_KEY)||"";
 
-async function loadSupportUrl(){
-  if(SUPPORT_URL)return SUPPORT_URL;
+const DEFAULT_PLANS={
+  lite:{name:"Mint Lite",amount:3500},
+  pro:{name:"Mint Pro",amount:5500},
+  creator:{name:"Mint Creator",amount:10500}
+};
 
+let PLANS={
+  lite:{...DEFAULT_PLANS.lite},
+  pro:{...DEFAULT_PLANS.pro},
+  creator:{...DEFAULT_PLANS.creator}
+};
+
+let settingsLoaded=false;
+
+function formatPlanPrice(value){
+  return "₦"+Number(value||0).toLocaleString("en-NG",{
+    maximumFractionDigits:2
+  });
+}
+
+function renderPackagePrices(){
+  document.querySelectorAll(".plan-card").forEach(card=>{
+    const button=card.querySelector("[data-plan]");
+    if(!button)return;
+
+    const plan=button.dataset.plan;
+    const chosen=PLANS[plan];
+    const price=card.querySelector(".plan-price strong");
+
+    if(chosen&&price){
+      price.textContent=formatPlanPrice(chosen.amount);
+    }
+  });
+
+  document.querySelectorAll(".amount-option").forEach(button=>{
+    const plan=button.dataset.plan;
+    const chosen=PLANS[plan];
+
+    if(!chosen)return;
+
+    button.dataset.amount=String(chosen.amount);
+    button.innerHTML=
+      chosen.name+"<br>"+formatPlanPrice(chosen.amount);
+  });
+
+  if(selectedPlanKey&&PLANS[selectedPlanKey]){
+    selectedAmount=PLANS[selectedPlanKey].amount;
+
+    if(currentView==="paymentView"){
+      $("paymentAmount").textContent=money(selectedAmount);
+      $("paymentPlanLabel").textContent=
+        PLANS[selectedPlanKey].name.toUpperCase()+" MEMBERSHIP";
+    }
+  }
+}
+
+async function loadAdminSettings(){
   try{
     const response=await fetch(SETTINGS_API,{
       method:"GET",
@@ -609,19 +664,48 @@ async function loadSupportUrl(){
 
     const result=await response.json().catch(()=>({}));
 
-    if(!response.ok||result.success!==true)return "";
-
-    const savedUrl=String(result.settings?.supportUrl||"").trim();
-
-    if(/^https?:\/\/.+/i.test(savedUrl)){
-      SUPPORT_URL=savedUrl;
-      localStorage.setItem(SUPPORT_URL_KEY,savedUrl);
+    if(!response.ok||result.success!==true){
+      throw new Error(result.message||"Unable to load admin settings");
     }
 
-    return SUPPORT_URL;
+    const settings=result.settings||{};
+
+    const updatedPlans={
+      lite:Number(settings.litePrice),
+      pro:Number(settings.proPrice),
+      creator:Number(settings.creatorPrice)
+    };
+
+    Object.keys(updatedPlans).forEach(key=>{
+      const value=updatedPlans[key];
+
+      if(Number.isFinite(value)&&value>0){
+        PLANS[key].amount=value;
+      }
+    });
+
+    const savedUrl=String(settings.supportUrl||"").trim();
+
+    SUPPORT_URL=/^https?:\/\/.+/i.test(savedUrl)?savedUrl:"";
+
+    if(SUPPORT_URL){
+      localStorage.setItem(SUPPORT_URL_KEY,SUPPORT_URL);
+    }else{
+      localStorage.removeItem(SUPPORT_URL_KEY);
+    }
+
+    settingsLoaded=true;
+    renderPackagePrices();
+
+    return true;
+
   }catch(error){
-    console.warn("STATUSMINT support URL:",error.message);
-    return "";
+    console.warn("STATUSMINT admin settings:",error.message);
+
+    settingsLoaded=false;
+    renderPackagePrices();
+
+    return false;
   }
 }
 
@@ -630,7 +714,7 @@ function openSupport(){
     window.open(SUPPORT_URL,"_blank","noopener,noreferrer");
   }else{
     showToast("Support link has not been configured yet");
-    loadSupportUrl();
+    loadAdminSettings();
   }
 }
 
@@ -645,24 +729,13 @@ const SESSION_KEY="statusmint_session_v1";
 const PENDING_PAYMENT_KEY="statusmint_pending_paystack_payment_v1";
 const PENDING_REGISTRATION_KEY="statusmint_pending_registration_v1";
 
-const PLANS={
-  lite:{name:"Mint Lite",amount:3500},
-  pro:{name:"Mint Pro",amount:5500},
-  creator:{name:"Mint Creator",amount:10500}
-};
-
-const PLAN_BY_AMOUNT={
-  3500:"lite",
-  5500:"pro",
-  10500:"creator"
-};
-
 const PLAN_ORDER=["lite","pro","creator"];
 
 const $=id=>document.getElementById(id);
 const views=["membershipView","paymentView","fetchView","homeView"];
 
 let selectedAmount=null;
+let selectedPlanKey=null;
 let balanceMode="total";
 let currentView="membershipView";
 let verifyingPayment=false;
@@ -979,7 +1052,9 @@ function renderHome(){
   syncReferralData();
 }
 
-function openPayment(amount){
+/* MEMBERSHIP CHECKOUT */
+function openPayment(amount,planKey){
+  selectedPlanKey=planKey||null;
   selectedAmount=amount||null;
 
   $("amountSelection").classList.toggle("page-hidden",!!amount);
@@ -991,9 +1066,16 @@ function openPayment(amount){
 
   $("paymentAmount").textContent=amount?money(amount):"Select amount";
 
-  $("paymentPlanLabel").textContent=amount
-    ?PLANS[PLAN_BY_AMOUNT[amount]]?.name.toUpperCase()+" MEMBERSHIP"
+  $("paymentPlanLabel").textContent=planKey&&PLANS[planKey]
+    ?PLANS[planKey].name.toUpperCase()+" MEMBERSHIP"
     :"MEMBERSHIP";
+
+  document.querySelectorAll(".amount-option").forEach(button=>{
+    button.classList.toggle(
+      "selected",
+      !!planKey&&button.dataset.plan===planKey
+    );
+  });
 
   setView("paymentView");
 }
@@ -1005,7 +1087,7 @@ function choosePlan(plan){
   setView("fetchView");
 
   window.setTimeout(()=>{
-    openPayment(chosen.amount);
+    openPayment(chosen.amount,plan);
   },350);
 }
 
@@ -1033,12 +1115,17 @@ function setPaymentButtonLoading(loading){
 }
 
 async function startPaystack(){
-  const planKey=PLAN_BY_AMOUNT[selectedAmount];
+  const planKey=selectedPlanKey;
   const chosen=PLANS[planKey];
 
-  if(!chosen){
+  if(!chosen||!selectedAmount){
     $("amountError").classList.add("show");
     return;
+  }
+
+  if(Number(selectedAmount)!==Number(chosen.amount)){
+    selectedAmount=chosen.amount;
+    $("paymentAmount").textContent=money(selectedAmount);
   }
 
   const email=getAccountEmail();
@@ -1334,26 +1421,28 @@ $("paymentBack").addEventListener("click",()=>{
 
 document.querySelectorAll(".amount-option").forEach(btn=>{
   btn.addEventListener("click",()=>{
-    selectedAmount=Number(btn.dataset.amount);
+    const plan=btn.dataset.plan;
+    const chosen=PLANS[plan];
+
+    if(!chosen)return;
+
+    selectedPlanKey=plan;
+    selectedAmount=chosen.amount;
 
     document.querySelectorAll(".amount-option").forEach(option=>{
       option.classList.toggle("selected",option===btn);
     });
 
     $("paymentAmount").textContent=money(selectedAmount);
-
-    const key=PLAN_BY_AMOUNT[selectedAmount];
-
-    $("paymentPlanLabel").textContent=key
-      ?PLANS[key].name.toUpperCase()+" MEMBERSHIP"
-      :"ADD MONEY";
+    $("paymentPlanLabel").textContent=
+      chosen.name.toUpperCase()+" MEMBERSHIP";
 
     $("amountError").classList.remove("show");
   });
 });
 
 $("generateDetails").addEventListener("click",()=>{
-  if(!selectedAmount){
+  if(!selectedPlanKey||!selectedAmount){
     $("amountError").classList.add("show");
     return;
   }
@@ -1477,7 +1566,8 @@ const savedTheme=localStorage.getItem(THEME_KEY);
 
 applyTheme(savedTheme==="dark"?"dark":"light");
 
-loadSupportUrl();
+renderPackagePrices();
+loadAdminSettings();
 
 if(isActivated()){
   renderHome();
