@@ -477,6 +477,7 @@ body.drawer-open{overflow:hidden}
 
  
 
+
 <script>
 (function(){
 "use strict";
@@ -893,6 +894,7 @@ function renderHome(){
   renderBalance();
   buildReferralLink();
   renderReferralOverview();
+
   refreshDrawer();
 
   if(PROMO_IMAGE_URL){
@@ -1090,6 +1092,12 @@ async function verifyPaystackReturn(){
 
     if(!verified){
       throw new Error(result.message||"Payment could not be verified. Your membership has not been activated.");
+    }
+
+    /* SAVE NEW SESSION TOKEN */
+    if(result.token){
+      localStorage.setItem(SESSION_KEY,result.token);
+      sessionStorage.removeItem(SESSION_KEY);
     }
 
     const planName=user.plan||PLANS[pending.plan]?.name||"Membership";
@@ -1449,6 +1457,7 @@ window.StatusMintSetReferralStats=function(data){
 
 })();
 </script>
+
 
 </body>
 </html>
