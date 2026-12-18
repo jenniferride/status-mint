@@ -414,5 +414,19 @@
         "createdAt": "2026-12-18T18:11:51.602Z"
       }
     ]
+  },
+  {
+    "id": "52645607038e5b1fb2e56127e3705c431792ae16b73532a55534b468887a1cb2",
+    "fullName": "Omolomo kagemori",
+    "email": "kagemori@gmail.com",
+    "username": "Kagemori",
+    "phone": "08103586335",
+    "plan": "lite",
+    "amount": 120,
+    "paymentReference": "SM-1797622301671-75536630c461",
+    "passwordSalt": "480000494ed46696ae7e38d82a2b52fc",
+    "passwordHash": "0f7f11149123cfa85c10fb205e9b7860e20c8e0fbdfe29b4da478801e40934c13534d580e6300cec2f8891f059aee95cb7e322d18d0b53ebf100908fd80c9b70",
+    "activated": true,
+    "activatedAt": "2026-12-18T19:32:25.000Z"
   }
 ]
