@@ -278,6 +278,56 @@
     "passwordSalt": "74e02d22f0a73db6b3602ecb023fbd12",
     "passwordHash": "a6602a42c9947f2c3facfbac4a03310155a64744e17a15d19293a4de9a207ce520555116857847dc59bbd5a41a3502c3f77ef0909a8fee15bb86e9d64ca451f1",
     "activated": true,
-    "activatedAt": "2026-12-18T00:39:50.000Z"
+    "activatedAt": "2026-12-18T00:39:50.000Z",
+    "referrals": [
+      {
+        "username": "Isososo",
+        "email": "amala01829@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1797554440525-ada71207d982",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-18T00:41:13.000Z"
+      }
+    ],
+    "salesBalance": 55,
+    "referralEarnings": 55,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 55,
+      "todayEarnings": 55,
+      "referrals": [
+        {
+          "username": "Isososo",
+          "email": "amala01829@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1797554440525-ada71207d982",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-18T00:41:13.000Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "71283f3eafb226401b72ea7f4af4dbff97ace640de494980e2a28b2bcf7976d4",
+    "email": "amala01829@gmail.com",
+    "username": "Isososo",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797554440525-ada71207d982",
+    "passwordSalt": "5063fa857b7c33aa8976fa68b70b0d26",
+    "passwordHash": "3157882ce436bdfa16605b1e427ae65816e4de34581ef027516403693d9214bb4ce23883d52fc3f948f47dae3c13c4f9ff86eb546d4a60ce583a5cb6930aece5",
+    "activated": true,
+    "activatedAt": "2026-12-18T00:41:13.000Z"
   }
 ]
