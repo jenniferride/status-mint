@@ -340,7 +340,16 @@
           "activatedAt": "2026-12-18T10:41:46.000Z"
         }
       ]
-    }
+    },
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-18_b-google",
+        "brandId": "b-google",
+        "amount": 1750,
+        "creditedAt": "2026-12-18T12:55:53.008Z"
+      }
+    ],
+    "totalBalance": 1750
   },
   {
     "id": "71283f3eafb226401b72ea7f4af4dbff97ace640de494980e2a28b2bcf7976d4",
