@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STATUSMINT Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F4F1;
+  --stone:#E4DED2;
+  --coral:#F95C4B;
+  --black:#000;
+  --white:#fff;
+  --muted:#85817b;
+  --line:#eeeae4;
+  --green:#168653;
+  --red:#d94141;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--black);font-family:Poppins,sans-serif;font-size:13px}
+button,input{font:inherit}
+button{cursor:pointer}
+.app{max-width:520px;min-height:100vh;margin:auto;background:var(--white);padding-bottom:90px}
+header{height:65px;padding:0 20px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:10}
+.brand{font-size:17px;font-weight:800;letter-spacing:-.7px}
+.brand span{color:var(--coral)}
+.header-right{display:flex;align-items:center;gap:12px}
+.header-label{font-size:11px;color:var(--muted)}
+.icon-btn{width:36px;height:36px;border:1px solid var(--line);border-radius:11px;background:#fff;display:grid;place-items:center}
+.icon-btn svg{width:18px;height:18px}
+main{padding:20px}
+.page-title{font-size:19px;font-weight:700;margin:0}
+.page-subtitle{font-size:11px;color:var(--muted);margin:3px 0 18px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:22px}
+.stat{padding:15px;border:1px solid var(--line);border-radius:14px;background:#fff}
+.stat-label{font-size:10px;color:var(--muted)}
+.stat-number{font-size:25px;font-weight:700;margin-top:5px}
+.section{margin-top:23px}
+.section-heading{font-size:13px;font-weight:700;margin:0 0 12px}
+.panel{border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.field label{display:block;font-size:10px;color:var(--muted);margin-bottom:6px}
+.field input{width:100%;height:40px;border:1px solid var(--line);border-radius:9px;padding:0 9px;outline:none;font-size:12px;background:#fff}
+.field input:focus{border-color:var(--coral)}
+.save-btn{height:36px;padding:0 16px;border:0;border-radius:9px;background:var(--black);color:#fff;font-size:11px;font-weight:600;margin-top:12px}
+.save-btn:disabled{opacity:.5}
+.inline-field{display:flex;align-items:center;gap:8px}
+.inline-field input{flex:1;min-width:0}
+.save-icon{width:38px;height:38px;border:0;border-radius:9px;background:var(--black);color:#fff;display:grid;place-items:center;flex-shrink:0}
+.save-icon svg{width:17px;height:17px}
+.note{font-size:10px;color:var(--muted);margin:7px 0 0}
+.toggle-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.toggle-row:last-child{border-bottom:0}
+.toggle-title{font-size:11px;font-weight:600}
+.toggle-desc{font-size:10px;color:var(--muted);margin-top:2px}
+.switch{width:40px;height:23px;border:0;border-radius:20px;background:#d6d2cc;padding:3px;flex-shrink:0;transition:.2s}
+.switch:after{content:"";display:block;width:17px;height:17px;border-radius:50%;background:#fff;transition:.2s}
+.switch.active{background:var(--coral)}
+.switch.active:after{transform:translateX(17px)}
+.tabs{display:flex;gap:7px;margin-bottom:12px}
+.tab{border:1px solid var(--line);background:#fff;border-radius:20px;padding:7px 12px;font-size:10px;color:#777}
+.tab.active{background:var(--black);color:#fff;border-color:var(--black)}
+.request{border:1px solid var(--line);border-radius:13px;padding:12px;margin-bottom:10px}
+.request-top{display:flex;align-items:center;gap:10px}
+.avatar{width:37px;height:37px;border-radius:50%;background:var(--stone);display:grid;place-items:center;flex-shrink:0}
+.avatar svg{width:19px;height:19px}
+.request-user{min-width:0;flex:1}
+.request-name{font-size:11px;font-weight:700;overflow-wrap:anywhere}
+.request-email,.request-time{font-size:9px;color:var(--muted);overflow-wrap:anywhere}
+.request-amount{font-size:12px;font-weight:700;text-align:right}
+.request-wallet{font-size:9px;color:var(--muted);text-align:right}
+.request-actions{display:flex;align-items:center;gap:6px;margin-top:11px}
+.pill{border:0;border-radius:20px;padding:7px 11px;font-size:9px;font-weight:600}
+.open-btn{background:var(--paper);color:var(--black);margin-right:auto}
+.approve-btn{background:#e5f5ed;color:var(--green)}
+.reject-btn{background:#fff0ef;color:var(--red)}
+.details{display:none;background:var(--paper);border-radius:10px;padding:11px;margin-top:10px}
+.details.show{display:block}
+.detail-line{font-size:10px;margin:5px 0;overflow-wrap:anywhere}
+.detail-line strong{font-weight:600}
+.account-line{display:flex;align-items:center;gap:7px}
+.copy-btn{border:0;background:#fff;border-radius:7px;padding:5px 8px;font-size:9px}
+.empty{text-align:center;padding:24px 10px;color:var(--muted);font-size:11px}
+.status{font-size:9px;font-weight:600;border-radius:20px;padding:5px 8px;background:#fff5e5;color:#a66a00}
+.status.approved{background:#e5f5ed;color:var(--green)}
+.status.rejected{background:#fff0ef;color:var(--red)}
+.toast{position:fixed;left:50%;bottom:85px;transform:translate(-50%,15px);background:#111;color:#fff;padding:10px 15px;border-radius:10px;font-size:11px;opacity:0;pointer-events:none;transition:.2s;z-index:50;max-width:90%;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:70px;background:#fff;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;z-index:9}
+.footer-btn{height:44px;padding:0 25px;border:0;border-radius:13px;background:var(--black);color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;gap:9px}
+.footer-btn svg{width:17px;height:17px}
+.hidden{display:none!important}
+@media(max-width:380px){
+ main{padding:17px}
+ header{padding:0 17px}
+ .price-grid{gap:6px}
+ .field input{padding:0 6px;font-size:11px}
+ .request-actions{gap:4px}
+ .pill{padding:7px 9px}
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+  <div class="brand">STATUS<span>MINT</span></div>
+  <div class="header-right">
+    <span class="header-label">ADMIN PANEL</span>
+    <button class="icon-btn" id="refreshBtn" aria-label="Refresh">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 18 6l2 6M4 12l2 6a7 7 0 0 0 12.4-3"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section id="dashboardView">
+    <h1 class="page-title">Dashboard</h1>
+    <p class="page-subtitle">Manage your STATUSMINT platform.</p>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">Activated users</div>
+        <div class="stat-number" id="activatedCount">—</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">Users referred</div>
+        <div class="stat-number" id="referredCount">—</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-heading">Activation package prices</h2>
+      <div class="panel">
+        <div class="price-grid">
+          <div class="field">
+            <label for="litePrice">Mint Lite (₦)</label>
+            <input id="litePrice" type="number" min="0" placeholder="3500">
+          </div>
+          <div class="field">
+            <label for="proPrice">Mint Pro (₦)</label>
+            <input id="proPrice" type="number" min="0" placeholder="5500">
+          </div>
+          <div class="field">
+            <label for="creatorPrice">Creator (₦)</label>
+            <input id="creatorPrice" type="number" min="0" placeholder="10500">
+          </div>
+        </div>
+        <button class="save-btn" id="savePrices">Save prices</button>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-heading">Support URL</h2>
+      <div class="panel">
+        <div class="inline-field">
+          <input id="supportUrl" type="url" placeholder="https://...">
+          <button class="save-icon" id="saveSupport" aria-label="Save support URL">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-heading">Status-view reward</h2>
+      <div class="panel">
+        <div class="inline-field">
+          <input id="statusReward" type="number" min="0" placeholder="Reward amount in Naira">
+          <button class="save-icon" id="saveReward" aria-label="Save reward">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg>
+          </button>
+        </div>
+        <p class="note">Amount credited for a qualifying status view.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="payoutsView" class="hidden">
+    <h1 class="page-title">Payouts</h1>
+    <p class="page-subtitle">Control withdrawals and review requests.</p>
+
+    <div class="section">
+      <h2 class="section-heading">Withdrawal availability</h2>
+      <div class="panel">
+        <div class="toggle-row">
+          <div><div class="toggle-title">All withdrawals</div><div class="toggle-desc">Enable or disable withdrawal requests.</div></div>
+          <button class="switch" id="allWithdrawals" aria-label="Toggle all withdrawals"></button>
+        </div>
+        <div class="toggle-row">
+          <div><div class="toggle-title">Status Wallet</div><div class="toggle-desc">Allow Status Wallet withdrawals.</div></div>
+          <button class="switch" id="statusWallet" aria-label="Toggle Status Wallet"></button>
+        </div>
+        <div class="toggle-row">
+          <div><div class="toggle-title">Sales Wallet</div><div class="toggle-desc">Allow Sales Wallet withdrawals.</div></div>
+          <button class="switch" id="salesWallet" aria-label="Toggle Sales Wallet"></button>
+        </div>
+        <p class="note">Only one wallet can be enabled at a time.</p>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2 class="section-heading">Withdrawal requests</h2>
+      <div class="tabs">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="Pending">Pending</button>
+        <button class="tab" data-filter="Approved">Approved</button>
+        <button class="tab" data-filter="Rejected">Rejected</button>
+      </div>
+      <div id="requestsList"><div class="empty">Loading requests...</div></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <button class="footer-btn" id="payoutsButton">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg>
+    Payouts
+  </button>
+</footer>
+<div class="toast" id="toast"></div>
+</div>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const SETTINGS_API = "/api/admin-settings";
+  const WITHDRAWALS_API = "/api/withdrawals";
+
+  let settings = {
+    litePrice:3500, proPrice:5500, creatorPrice:10500,
+    supportUrl:"", statusReward:1750,
+    withdrawalsEnabled:true, statusWalletEnabled:true, salesWalletEnabled:false
+  };
+  let requests = [];
+  let activeFilter = "all";
+
+  function toast(message){
+    const el=$("toast");
+    el.textContent=message;
+    el.classList.add("show");
+    clearTimeout(window.__smAdminToast);
+    window.__smAdminToast=setTimeout(()=>el.classList.remove("show"),2400);
+  }
+
+  async function api(url,options={}){
+    const response=await fetch(url,{
+      ...options,
+      headers:{"Content-Type":"application/json",...(options.headers||{})}
+    });
+    let data={};
+    try{data=await response.json()}catch{}
+    if(!response.ok||data.success===false) throw new Error(data.message||"Request failed");
+    return data;
+  }
+
+  function setSwitch(id,enabled){
+    $(id).classList.toggle("active",!!enabled);
+    $(id).setAttribute("aria-pressed",String(!!enabled));
+  }
+
+  function renderSettings(){
+    $("litePrice").value=settings.litePrice??"";
+    $("proPrice").value=settings.proPrice??"";
+    $("creatorPrice").value=settings.creatorPrice??"";
+    $("supportUrl").value=settings.supportUrl||"";
+    $("statusReward").value=settings.statusReward??"";
+    setSwitch("allWithdrawals",settings.withdrawalsEnabled);
+    setSwitch("statusWallet",settings.statusWalletEnabled);
+    setSwitch("salesWallet",settings.salesWalletEnabled);
+  }
+
+  async function loadSettings(){
+    const data=await api(SETTINGS_API);
+    settings={...settings,...(data.settings||{})};
+    if(data.stats){
+      $("activatedCount").textContent=Number(data.stats.activatedUsers||0).toLocaleString();
+      $("referredCount").textContent=Number(data.stats.referredUsers||0).toLocaleString();
+    }
+    renderSettings();
+  }
+
+  async function saveSettings(patch,message){
+    const next={...settings,...patch};
+    await api(SETTINGS_API,{method:"POST",body:JSON.stringify({action:"save",settings:next})});
+    settings=next;
+    renderSettings();
+    toast(message||"Settings saved");
+  }
+
+  function escapeHtml(value){
+    return String(value??"").replace(/[&<>"']/g,c=>({
+      "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+    }[c]));
+  }
+
+  function formatMoney(value){
+    return "₦"+Number(value||0).toLocaleString("en-NG");
+  }
+
+  function renderRequests(){
+    const list=$("requestsList");
+    const filtered=requests.filter(r=>activeFilter==="all"||
+      String(r.status||"Pending").toLowerCase()===activeFilter.toLowerCase());
+
+    if(!filtered.length){
+      list.innerHTML='<div class="empty">No withdrawal requests found.</div>';
+      return;
+    }
+
+    list.innerHTML=filtered.map(r=>{
+      const id=escapeHtml(r.id);
+      const bank=r.bankAccount||{};
+      const status=String(r.status||"Pending");
+      const statusClass=status.toLowerCase();
+      return `
+      <article class="request" data-request="${id}">
+        <div class="request-top">
+          <div class="avatar">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.5 3-5.5 7-5.5s6.5 2 7 5.5"/></svg>
+          </div>
+          <div class="request-user">
+            <div class="request-name">${escapeHtml(r.username||r.fullName||"User")}</div>
+            <div class="request-email">${escapeHtml(r.email||"")}</div>
+            <div class="request-time">${escapeHtml(r.createdAt?new Date(r.createdAt).toLocaleString():"")}</div>
+          </div>
+          <div>
+            <div class="request-amount">${formatMoney(r.amount)}</div>
+            <div class="request-wallet">${escapeHtml(r.wallet||"Status Wallet")}</div>
+          </div>
+        </div>
+        <div class="request-actions">
+          <span class="status ${statusClass}">${escapeHtml(status)}</span>
+          <button class="pill open-btn" data-open="${id}">Open</button>
+          ${status.toLowerCase()==="pending"?`
+            <button class="pill approve-btn" data-approve="${id}">Approve</button>
+            <button class="pill reject-btn" data-reject="${id}">Reject</button>
+          `:""}
+        </div>
+        <div class="details" id="details-${id}">
+          <div class="detail-line"><strong>Bank:</strong> ${escapeHtml(bank.bank||"—")}</div>
+          <div class="detail-line"><strong>Account name:</strong> ${escapeHtml(bank.name||"—")}</div>
+          <div class="detail-line account-line">
+            <span><strong>Account number:</strong> ${escapeHtml(bank.number||"—")}</span>
+            <button class="copy-btn" data-copy="${escapeHtml(bank.number||"")}">Copy</button>
+          </div>
+          <div class="detail-line"><strong>Request ID:</strong> ${id}</div>
+        </div>
+      </article>`;
+    }).join("");
+  }
+
+  async function loadRequests(){
+    const data=await api(WITHDRAWALS_API);
+    requests=Array.isArray(data.requests)?data.requests:[];
+    renderRequests();
+  }
+
+  async function updateRequest(id,action){
+    if(!confirm(action==="approve"?"Approve this withdrawal request?":"Reject this withdrawal request?"))return;
+    try{
+      await api(WITHDRAWALS_API,{method:"POST",body:JSON.stringify({action,id})});
+      toast(action==="approve"?"Request approved":"Request rejected");
+      await loadRequests();
+    }catch(error){toast(error.message)}
+  }
+
+  async function refresh(){
+    try{
+      await Promise.all([loadSettings(),loadRequests()]);
+    }catch(error){
+      toast(error.message||"Unable to load admin data");
+      $("requestsList").innerHTML='<div class="empty">Unable to load requests. Try refreshing.</div>';
+    }
+  }
+
+  $("savePrices").addEventListener("click",async()=>{
+    const values={
+      litePrice:Number($("litePrice").value),
+      proPrice:Number($("proPrice").value),
+      creatorPrice:Number($("creatorPrice").value)
+    };
+    if(Object.values(values).some(v=>!Number.isFinite(v)||v<0)){
+      toast("Enter valid package prices");return;
+    }
+    try{await saveSettings(values,"Package prices saved")}
+    catch(e){toast(e.message)}
+  });
+
+  $("saveSupport").addEventListener("click",async()=>{
+    const url=$("supportUrl").value.trim();
+    if(url&&!/^https?:\/\/.+/i.test(url)){toast("Enter a valid support URL");return}
+    try{await saveSettings({supportUrl:url},"Support URL saved")}
+    catch(e){toast(e.message)}
+  });
+
+  $("saveReward").addEventListener("click",async()=>{
+    const amount=Number($("statusReward").value);
+    if(!Number.isFinite(amount)||amount<0){toast("Enter a valid reward amount");return}
+    try{await saveSettings({statusReward:amount},"Status reward saved")}
+    catch(e){toast(e.message)}
+  });
+
+  $("allWithdrawals").addEventListener("click",async()=>{
+    try{await saveSettings({withdrawalsEnabled:!settings.withdrawalsEnabled})}
+    catch(e){toast(e.message)}
+  });
+
+  $("statusWallet").addEventListener("click",async()=>{
+    const enabled=!settings.statusWalletEnabled;
+    try{
+      await saveSettings({
+        statusWalletEnabled:enabled,
+        salesWalletEnabled:enabled?false:settings.salesWalletEnabled
+      });
+    }catch(e){toast(e.message)}
+  });
+
+  $("salesWallet").addEventListener("click",async()=>{
+    const enabled=!settings.salesWalletEnabled;
+    try{
+      await saveSettings({
+        salesWalletEnabled:enabled,
+        statusWalletEnabled:enabled?false:settings.statusWalletEnabled
+      });
+    }catch(e){toast(e.message)}
+  });
+
+  $("requestsList").addEventListener("click",async event=>{
+    const open=event.target.closest("[data-open]");
+    const approve=event.target.closest("[data-approve]");
+    const reject=event.target.closest("[data-reject]");
+    const copy=event.target.closest("[data-copy]");
+
+    if(open){
+      const id=open.dataset.open;
+      $("details-"+id)?.classList.toggle("show");
+    }
+    if(approve) await updateRequest(approve.dataset.approve,"approve");
+    if(reject) await updateRequest(reject.dataset.reject,"reject");
+    if(copy){
+      try{await navigator.clipboard.writeText(copy.dataset.copy);toast("Account number copied")}
+      catch{toast("Unable to copy account number")}
+    }
+  });
+
+  document.querySelectorAll("[data-filter]").forEach(button=>{
+    button.addEventListener("click",()=>{
+      activeFilter=button.dataset.filter;
+      document.querySelectorAll("[data-filter]").forEach(b=>b.classList.toggle("active",b===button));
+      renderRequests();
+    });
+  });
+
+  $("payoutsButton").addEventListener("click",()=>{
+    $("dashboardView").classList.toggle("hidden");
+    $("payoutsView").classList.toggle("hidden");
+    $("payoutsButton").classList.toggle("hidden",!$("payoutsView").classList.contains("hidden"));
+  });
+
+  $("refreshBtn").addEventListener("click",refresh);
+  refresh();
+})();
+</script>
+</body>
+</html>
