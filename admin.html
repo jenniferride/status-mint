@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -89,10 +90,47 @@ main{padding:20px}
 .status.rejected{background:#fff0ef;color:var(--red)}
 .toast{position:fixed;left:50%;bottom:85px;transform:translate(-50%,15px);background:#111;color:#fff;padding:10px 15px;border-radius:10px;font-size:11px;opacity:0;pointer-events:none;transition:.2s;z-index:50;max-width:90%;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,100%);height:70px;background:#fff;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:center;z-index:9}
-.footer-btn{height:44px;padding:0 25px;border:0;border-radius:13px;background:var(--black);color:#fff;font-size:12px;font-weight:600;display:flex;align-items:center;gap:9px}
+
+footer{
+  position:fixed;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(520px,100%);
+  height:70px;
+  background:#fff;
+  border-top:1px solid var(--line);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  padding:0 20px;
+  z-index:9;
+}
+.footer-btn{
+  height:44px;
+  min-width:125px;
+  padding:0 22px;
+  border:1px solid var(--line);
+  border-radius:13px;
+  background:#fff;
+  color:var(--black);
+  font-size:12px;
+  font-weight:600;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  transition:background .2s,color .2s,border-color .2s;
+}
 .footer-btn svg{width:17px;height:17px}
+.footer-btn.active{
+  background:var(--black);
+  color:#fff;
+  border-color:var(--black);
+}
 .hidden{display:none!important}
+
 @media(max-width:380px){
  main{padding:17px}
  header{padding:0 17px}
@@ -100,8 +138,13 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
  .field input{padding:0 6px;font-size:11px}
  .request-actions{gap:4px}
  .pill{padding:7px 9px}
+ footer{gap:8px;padding:0 17px}
+ .footer-btn{flex:1;min-width:0;padding:0 12px}
 }
 </style>
+<!-- CSS_ADSBLOCK_START -->
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
+<!-- CSS_ADSBLOCK_END -->
 </head>
 <body>
 <div class="app">
@@ -215,11 +258,22 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
 </main>
 
 <footer>
-  <button class="footer-btn" id="payoutsButton">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg>
+  <button class="footer-btn active" id="homeButton" type="button" aria-current="page">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/>
+    </svg>
+    Home
+  </button>
+
+  <button class="footer-btn" id="payoutsButton" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <rect x="3" y="5" width="18" height="14" rx="2"/>
+      <path d="M3 10h18M7 15h3"/>
+    </svg>
     Payouts
   </button>
 </footer>
+
 <div class="toast" id="toast"></div>
 </div>
 
@@ -234,6 +288,7 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
     supportUrl:"", statusReward:1750,
     withdrawalsEnabled:true, statusWalletEnabled:true, salesWalletEnabled:false
   };
+
   let requests = [];
   let activeFilter = "all";
 
@@ -275,16 +330,22 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
   async function loadSettings(){
     const data=await api(SETTINGS_API);
     settings={...settings,...(data.settings||{})};
+
     if(data.stats){
       $("activatedCount").textContent=Number(data.stats.activatedUsers||0).toLocaleString();
       $("referredCount").textContent=Number(data.stats.referredUsers||0).toLocaleString();
     }
+
     renderSettings();
   }
 
   async function saveSettings(patch,message){
     const next={...settings,...patch};
-    await api(SETTINGS_API,{method:"POST",body:JSON.stringify({action:"save",settings:next})});
+    await api(SETTINGS_API,{
+      method:"POST",
+      body:JSON.stringify({action:"save",settings:next})
+    });
+
     settings=next;
     renderSettings();
     toast(message||"Settings saved");
@@ -302,8 +363,11 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
 
   function renderRequests(){
     const list=$("requestsList");
-    const filtered=requests.filter(r=>activeFilter==="all"||
-      String(r.status||"Pending").toLowerCase()===activeFilter.toLowerCase());
+
+    const filtered=requests.filter(r=>
+      activeFilter==="all"||
+      String(r.status||"Pending").toLowerCase()===activeFilter.toLowerCase()
+    );
 
     if(!filtered.length){
       list.innerHTML='<div class="empty">No withdrawal requests found.</div>';
@@ -315,30 +379,39 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
       const bank=r.bankAccount||{};
       const status=String(r.status||"Pending");
       const statusClass=status.toLowerCase();
+
       return `
       <article class="request" data-request="${id}">
         <div class="request-top">
           <div class="avatar">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.5-3.5 3-5.5 7-5.5s6.5 2 7 5.5"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <circle cx="12" cy="8" r="3.5"/>
+              <path d="M5 20c.5-3.5 3-5.5 7-5.5s6.5 2 7 5.5"/>
+            </svg>
           </div>
+
           <div class="request-user">
             <div class="request-name">${escapeHtml(r.username||r.fullName||"User")}</div>
             <div class="request-email">${escapeHtml(r.email||"")}</div>
             <div class="request-time">${escapeHtml(r.createdAt?new Date(r.createdAt).toLocaleString():"")}</div>
           </div>
+
           <div>
             <div class="request-amount">${formatMoney(r.amount)}</div>
             <div class="request-wallet">${escapeHtml(r.wallet||"Status Wallet")}</div>
           </div>
         </div>
+
         <div class="request-actions">
           <span class="status ${statusClass}">${escapeHtml(status)}</span>
           <button class="pill open-btn" data-open="${id}">Open</button>
+
           ${status.toLowerCase()==="pending"?`
             <button class="pill approve-btn" data-approve="${id}">Approve</button>
             <button class="pill reject-btn" data-reject="${id}">Reject</button>
           `:""}
         </div>
+
         <div class="details" id="details-${id}">
           <div class="detail-line"><strong>Bank:</strong> ${escapeHtml(bank.bank||"—")}</div>
           <div class="detail-line"><strong>Account name:</strong> ${escapeHtml(bank.name||"—")}</div>
@@ -360,11 +433,18 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
 
   async function updateRequest(id,action){
     if(!confirm(action==="approve"?"Approve this withdrawal request?":"Reject this withdrawal request?"))return;
+
     try{
-      await api(WITHDRAWALS_API,{method:"POST",body:JSON.stringify({action,id})});
+      await api(WITHDRAWALS_API,{
+        method:"POST",
+        body:JSON.stringify({action,id})
+      });
+
       toast(action==="approve"?"Request approved":"Request rejected");
       await loadRequests();
-    }catch(error){toast(error.message)}
+    }catch(error){
+      toast(error.message);
+    }
   }
 
   async function refresh(){
@@ -376,56 +456,110 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
     }
   }
 
+  function showPage(page){
+    const isHome=page==="home";
+
+    $("dashboardView").classList.toggle("hidden",!isHome);
+    $("payoutsView").classList.toggle("hidden",isHome);
+
+    $("homeButton").classList.toggle("active",isHome);
+    $("payoutsButton").classList.toggle("active",!isHome);
+
+    if(isHome){
+      $("homeButton").setAttribute("aria-current","page");
+      $("payoutsButton").removeAttribute("aria-current");
+    }else{
+      $("payoutsButton").setAttribute("aria-current","page");
+      $("homeButton").removeAttribute("aria-current");
+    }
+  }
+
+  $("homeButton").addEventListener("click",()=>showPage("home"));
+  $("payoutsButton").addEventListener("click",()=>showPage("payouts"));
+
   $("savePrices").addEventListener("click",async()=>{
     const values={
       litePrice:Number($("litePrice").value),
       proPrice:Number($("proPrice").value),
       creatorPrice:Number($("creatorPrice").value)
     };
+
     if(Object.values(values).some(v=>!Number.isFinite(v)||v<0)){
-      toast("Enter valid package prices");return;
+      toast("Enter valid package prices");
+      return;
     }
-    try{await saveSettings(values,"Package prices saved")}
-    catch(e){toast(e.message)}
+
+    try{
+      await saveSettings(values,"Package prices saved");
+    }catch(e){
+      toast(e.message);
+    }
   });
 
   $("saveSupport").addEventListener("click",async()=>{
     const url=$("supportUrl").value.trim();
-    if(url&&!/^https?:\/\/.+/i.test(url)){toast("Enter a valid support URL");return}
-    try{await saveSettings({supportUrl:url},"Support URL saved")}
-    catch(e){toast(e.message)}
+
+    if(url&&!/^https?:\/\/.+/i.test(url)){
+      toast("Enter a valid support URL");
+      return;
+    }
+
+    try{
+      await saveSettings({supportUrl:url},"Support URL saved");
+    }catch(e){
+      toast(e.message);
+    }
   });
 
   $("saveReward").addEventListener("click",async()=>{
     const amount=Number($("statusReward").value);
-    if(!Number.isFinite(amount)||amount<0){toast("Enter a valid reward amount");return}
-    try{await saveSettings({statusReward:amount},"Status reward saved")}
-    catch(e){toast(e.message)}
+
+    if(!Number.isFinite(amount)||amount<0){
+      toast("Enter a valid reward amount");
+      return;
+    }
+
+    try{
+      await saveSettings({statusReward:amount},"Status reward saved");
+    }catch(e){
+      toast(e.message);
+    }
   });
 
   $("allWithdrawals").addEventListener("click",async()=>{
-    try{await saveSettings({withdrawalsEnabled:!settings.withdrawalsEnabled})}
-    catch(e){toast(e.message)}
+    try{
+      await saveSettings({
+        withdrawalsEnabled:!settings.withdrawalsEnabled
+      });
+    }catch(e){
+      toast(e.message);
+    }
   });
 
   $("statusWallet").addEventListener("click",async()=>{
     const enabled=!settings.statusWalletEnabled;
+
     try{
       await saveSettings({
         statusWalletEnabled:enabled,
         salesWalletEnabled:enabled?false:settings.salesWalletEnabled
       });
-    }catch(e){toast(e.message)}
+    }catch(e){
+      toast(e.message);
+    }
   });
 
   $("salesWallet").addEventListener("click",async()=>{
     const enabled=!settings.salesWalletEnabled;
+
     try{
       await saveSettings({
         salesWalletEnabled:enabled,
         statusWalletEnabled:enabled?false:settings.statusWalletEnabled
       });
-    }catch(e){toast(e.message)}
+    }catch(e){
+      toast(e.message);
+    }
   });
 
   $("requestsList").addEventListener("click",async event=>{
@@ -438,29 +572,35 @@ footer{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(520
       const id=open.dataset.open;
       $("details-"+id)?.classList.toggle("show");
     }
+
     if(approve) await updateRequest(approve.dataset.approve,"approve");
     if(reject) await updateRequest(reject.dataset.reject,"reject");
+
     if(copy){
-      try{await navigator.clipboard.writeText(copy.dataset.copy);toast("Account number copied")}
-      catch{toast("Unable to copy account number")}
+      try{
+        await navigator.clipboard.writeText(copy.dataset.copy);
+        toast("Account number copied");
+      }catch{
+        toast("Unable to copy account number");
+      }
     }
   });
 
   document.querySelectorAll("[data-filter]").forEach(button=>{
     button.addEventListener("click",()=>{
       activeFilter=button.dataset.filter;
-      document.querySelectorAll("[data-filter]").forEach(b=>b.classList.toggle("active",b===button));
+
+      document.querySelectorAll("[data-filter]").forEach(b=>
+        b.classList.toggle("active",b===button)
+      );
+
       renderRequests();
     });
   });
 
-  $("payoutsButton").addEventListener("click",()=>{
-    $("dashboardView").classList.toggle("hidden");
-    $("payoutsView").classList.toggle("hidden");
-    $("payoutsButton").classList.toggle("hidden",!$("payoutsView").classList.contains("hidden"));
-  });
-
   $("refreshBtn").addEventListener("click",refresh);
+
+  showPage("home");
   refresh();
 })();
 </script>
