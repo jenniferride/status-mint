@@ -5,6 +5,6 @@
   "supportUrl": "https://tinubu.com",
   "statusReward": 1750,
   "withdrawalsEnabled": true,
-  "statusWalletEnabled": false,
-  "salesWalletEnabled": true
+  "statusWalletEnabled": true,
+  "salesWalletEnabled": false
 }
