@@ -1,4 +1,3 @@
-
 (() => {
   "use strict";
 
@@ -117,6 +116,28 @@
     return result;
   }
 
+  // Fetch the latest account balance after a successful login only.
+  async function syncLoginBalance() {
+    try {
+      const result = await apiRequest("GET");
+
+      if (typeof result.totalBalance !== "number") {
+        throw new Error("Invalid balance returned by server");
+      }
+
+      saveBalance(result.totalBalance);
+
+      return result.totalBalance;
+    } catch (error) {
+      console.error(
+        "STATUSMINT login balance sync:",
+        error
+      );
+
+      return null;
+    }
+  }
+
   async function sendReward(item, transactionId) {
     const result = await apiRequest("POST", {
       action: "earn",
@@ -197,6 +218,14 @@
     }
   }
 
+  // Fresh login triggers one backend balance fetch.
+  window.addEventListener(
+    "statusmint:login-success",
+    () => {
+      syncLoginBalance();
+    }
+  );
+
   window.addEventListener(
     "statusmint:status-earned",
     event => {
@@ -204,8 +233,8 @@
     }
   );
 
-  // Only retry saved pending rewards.
-  // No GET request or backend balance fetch on dashboard refresh.
+  // Normal dashboard refresh: retry pending rewards only.
+  // No automatic GET balance request.
   const pending = getPending();
 
   if (
@@ -218,6 +247,7 @@
 
   window.StatusMintEarningsManagerAPI = {
     sync: () => retryPending(),
+    syncLoginBalance,
     getBalance
   };
 })();
