@@ -4,7 +4,7 @@
   "creatorPrice": 10500,
   "supportUrl": "https://tinubu.com",
   "statusReward": 1750,
-  "withdrawalsEnabled": false,
+  "withdrawalsEnabled": true,
   "statusWalletEnabled": false,
   "salesWalletEnabled": true
 }
