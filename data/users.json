@@ -291,17 +291,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-18T00:41:13.000Z"
+      },
+      {
+        "username": "Saheed",
+        "email": "saheed@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1797590467623-f3b0fc23cc3b",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-18T10:41:46.000Z"
       }
     ],
-    "salesBalance": 55,
-    "referralEarnings": 55,
+    "salesBalance": 110,
+    "referralEarnings": 110,
     "referralStats": {
-      "activatedFriends": 1,
-      "friendsJoined": 1,
-      "qualified": 1,
+      "activatedFriends": 2,
+      "friendsJoined": 2,
+      "qualified": 2,
       "pending": 0,
-      "totalEarnings": 55,
-      "todayEarnings": 55,
+      "totalEarnings": 110,
+      "todayEarnings": 110,
       "referrals": [
         {
           "username": "Isososo",
@@ -314,6 +326,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-18T00:41:13.000Z"
+        },
+        {
+          "username": "Saheed",
+          "email": "saheed@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1797590467623-f3b0fc23cc3b",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-18T10:41:46.000Z"
         }
       ]
     }
@@ -329,5 +353,19 @@
     "passwordHash": "3157882ce436bdfa16605b1e427ae65816e4de34581ef027516403693d9214bb4ce23883d52fc3f948f47dae3c13c4f9ff86eb546d4a60ce583a5cb6930aece5",
     "activated": true,
     "activatedAt": "2026-12-18T00:41:13.000Z"
+  },
+  {
+    "id": "bdb2c084e160605ac9064e43a117773d69b4d9361a93a9502d7b2842cd876c59",
+    "fullName": "Isiaka Saheed",
+    "email": "saheed@gmail.com",
+    "username": "Saheed",
+    "phone": "08066652460",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797590467623-f3b0fc23cc3b",
+    "passwordSalt": "20ee165ae5878cf228f867370633a42a",
+    "passwordHash": "6bb88fd75060831e01c0f67e24bdaaf48a565626267485b0e854fc154f59372bf83e75f2a7675a5f1e461b364cdbf6fbf56e59d72685d7c823711eebbcd453fa",
+    "activated": true,
+    "activatedAt": "2026-12-18T10:41:46.000Z"
   }
 ]
