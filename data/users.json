@@ -267,5 +267,17 @@
     "passwordHash": "7fef964c22eb7cd0f6399bc0f6cf42b2f07d600f4bc6bfb3833bbe082352beff620b3f06f6e76b4ca640f6c534f03d628111014f6d69b3315b1cdeccde435b17",
     "activated": true,
     "activatedAt": "2026-12-17T23:55:41.000Z"
+  },
+  {
+    "id": "36f5172fc3179543b8c82c60c3c625fe35078c456c7305ced302b1756658606f",
+    "email": "polafiag@gmail.com",
+    "username": "Laksksk",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1797554266565-f40932c8fce0",
+    "passwordSalt": "74e02d22f0a73db6b3602ecb023fbd12",
+    "passwordHash": "a6602a42c9947f2c3facfbac4a03310155a64744e17a15d19293a4de9a207ce520555116857847dc59bbd5a41a3502c3f77ef0909a8fee15bb86e9d64ca451f1",
+    "activated": true,
+    "activatedAt": "2026-12-18T00:39:50.000Z"
   }
 ]
