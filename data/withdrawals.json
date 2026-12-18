@@ -1,0 +1,19 @@
+[
+  {
+    "id": "SMW-1797617511451-97e7e05ad8",
+    "userId": "9424cb55835d15fb75706ca9d3e013ebddf676b9ce298606eb19d4b333aa9454",
+    "username": "Successo",
+    "fullName": "Victor Success",
+    "email": "victorsuccess@gmail.com",
+    "amount": 500,
+    "wallet": "Status Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "08135563658",
+      "name": "Khufu ug",
+      "bank": "Access Bank"
+    },
+    "createdAt": "2026-12-18T18:11:51.602Z",
+    "updatedAt": "2026-12-18T18:11:51.602Z"
+  }
+]
