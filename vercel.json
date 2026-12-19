@@ -1,13 +1,13 @@
 
 {
-  "rewrites": [
+  "routes": [
     {
-      "source": "/",
-      "destination": "/home.html"
+      "src": "^/$",
+      "dest": "/home.html"
     },
     {
-      "source": "/dashboard",
-      "destination": "/dashboard.html"
+      "src": "^/dashboard/?$",
+      "dest": "/dashboard.html"
     }
   ]
 }
