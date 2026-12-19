@@ -416,6 +416,23 @@ button {
     transition-duration: .01ms !important;
   }
 }
+  .brand-logo {
+  background: transparent;
+  box-shadow: none;
+}
+
+.brand-logo svg {
+  width: 49px;
+  height: 49px;
+  display: block;
+}
+
+@media (max-width: 360px) {
+  .brand-logo svg {
+    width: 44px;
+    height: 44px;
+  }
+}
 </style>
 
 <!-- CSS_ADSBLOCK_START -->
@@ -433,22 +450,19 @@ button {
 
     <div class="brand">
 
-      <div class="brand-logo">
-        <svg viewBox="0 0 40 40" fill="none">
-          <path d="M9 12.5L20 6L31 12.5V27.5L20 34L9 27.5V12.5Z"
-                stroke="white" stroke-width="2.3"
-                stroke-linejoin="round"/>
-          <path d="M14 16H26M14 21H23M14 26H20"
-                stroke="white" stroke-width="2.5"
-                stroke-linecap="round"/>
-          <circle cx="29" cy="27" r="3.5" fill="#000"/>
-          <circle cx="29" cy="27" r="1.5" fill="#F6F4F1"/>
-        </svg>
-      </div>
+   <div class="brand-logo">
+  <svg viewBox="0 0 48 48" fill="none" aria-hidden="true">
+    <rect x="1" y="1" width="46" height="46" rx="15" fill="#000"/>
+    <path d="M11 25.5C15.5 15 20.5 15 25 24C29.5 33 34 33 38 22.5"
+          stroke="#F95C4B" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M10 22.5C14.5 33 19.5 33 24 24C28.5 15 33 15 38 25.5"
+          stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+  </svg>
+</div>
 
       <div>
         <div class="brand-name">STATUSMINT</div>
-        <div class="brand-tagline">YOUR MONEY. YOUR MOMENTUM.</div>
+        <div class="brand-tagline">YOUR VIEW. YOUR MOMENTUM.</div>
       </div>
 
     </div>
