@@ -1,1 +1,1958 @@
-uii
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#f6f4f1" />
+<meta name="description" content="STATUSMINT — a simple space to create, share and discover content." />
+<title>STATUSMINT — Create. Share. Discover.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  color-scheme: light;
+  --paper:#F6F4F1;
+  --surface:#fff;
+  --surface-2:#eeebe5;
+  --stone:#E4DED2;
+  --coral:#F95C4B;
+  --ink:#171715;
+  --muted:#77736D;
+  --line:rgba(23,23,21,.12);
+  --green:#254b39;
+  --lime:#d9f29b;
+  --shadow:0 22px 65px rgba(39,43,31,.09);
+  --header:rgba(246,244,241,.84);
+}
+
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --paper:#10110f;
+  --surface:#191b18;
+  --surface-2:#22251f;
+  --stone:#34372f;
+  --coral:#ff7668;
+  --ink:#f5f3ed;
+  --muted:#aaa99f;
+  --line:rgba(245,243,237,.13);
+  --green:#c3e7a0;
+  --lime:#33472a;
+  --shadow:0 22px 65px rgba(0,0,0,.28);
+  --header:rgba(16,17,15,.84);
+}
+
+* { box-sizing:border-box; }
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:Poppins,sans-serif;
+  letter-spacing:-.45px;
+  transition:background .25s,color .25s;
+}
+
+a { color:inherit; text-decoration:none; }
+button,input,textarea { font:inherit; }
+button { cursor:pointer; }
+img { display:block; max-width:100%; }
+
+.wrap {
+  width:min(100% - 44px,1120px);
+  margin-inline:auto;
+}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:2.2px;
+  text-transform:uppercase;
+  color:var(--green);
+}
+
+.eyebrow:before {
+  content:"";
+  width:8px;
+  height:8px;
+  border-radius:50%;
+  background:var(--coral);
+}
+
+/* Header */
+.site-header {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:var(--header);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+}
+
+.header-inner {
+  height:82px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-size:20px;
+  font-weight:800;
+  letter-spacing:-1px;
+}
+
+.brand-logo {
+  width:42px;
+  height:42px;
+  border-radius:15px;
+  background:var(--coral);
+  display:grid;
+  place-items:center;
+  box-shadow:0 7px 18px rgba(249,92,75,.22);
+  flex-shrink:0;
+}
+
+.brand-logo svg {
+  display:block;
+  width:40px;
+  height:40px;
+}
+
+.header-actions {
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.icon-btn,.menu-btn {
+  height:46px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--ink);
+  border-radius:999px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.icon-btn {
+  width:46px;
+  font-size:19px;
+}
+
+.menu-btn {
+  padding:0 18px;
+  gap:12px;
+  font-weight:600;
+}
+
+.menu-btn span:last-child { font-size:19px; }
+
+.nav-panel {
+  display:none;
+  padding:6px 0 20px;
+}
+
+.nav-panel.open {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:9px;
+}
+
+.nav-panel a {
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:14px 16px;
+  font-size:13px;
+  font-weight:600;
+}
+
+/* Hero */
+.hero {
+  padding:100px 0 72px;
+  text-align:center;
+  overflow:hidden;
+}
+
+.hero h1 {
+  max-width:900px;
+  margin:27px auto 22px;
+  font-size:clamp(42px,8vw,82px);
+  line-height:1.12;
+  letter-spacing:-5px;
+  font-weight:700;
+}
+
+.hero h1 .accent { color:var(--coral); }
+
+.hero-copy {
+  max-width:690px;
+  margin:0 auto;
+  color:var(--muted);
+  font-size:clamp(15px,2.2vw,19px);
+  line-height:1.9;
+}
+
+.hero-actions {
+  display:flex;
+  justify-content:center;
+  gap:13px;
+  flex-wrap:wrap;
+  margin-top:34px;
+}
+
+.btn {
+  min-height:58px;
+  padding:0 27px;
+  border-radius:999px;
+  border:1px solid transparent;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  font-size:14px;
+  font-weight:700;
+  transition:transform .2s,box-shadow .2s;
+}
+
+.btn:hover { transform:translateY(-2px); }
+
+.btn-primary {
+  background:var(--ink);
+  color:var(--paper);
+  box-shadow:0 12px 28px rgba(0,0,0,.12);
+}
+
+.btn-secondary {
+  background:var(--surface);
+  color:var(--ink);
+  border-color:var(--line);
+}
+
+.btn .arrow { font-size:18px; }
+
+.hero-note {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  margin:25px auto 0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.hero-note b {
+  color:var(--green);
+  font-size:17px;
+}
+
+/* Hero visual */
+.hero-visual {
+  max-width:960px;
+  margin:90px auto 0;
+  position:relative;
+  padding:0 10px 30px;
+}
+
+.visual-shell {
+  position:relative;
+  min-height:410px;
+  border-radius:42px;
+  background:linear-gradient(135deg,#dce9c8,#f5e6d8 55%,#f8c5b9);
+  overflow:hidden;
+  box-shadow:var(--shadow);
+  padding:34px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.visual-shell:before,.visual-shell:after {
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  filter:blur(2px);
+}
+
+.visual-shell:before {
+  width:320px;
+  height:320px;
+  background:rgba(255,255,255,.55);
+  top:-150px;
+  left:-60px;
+}
+
+.visual-shell:after {
+  width:280px;
+  height:280px;
+  background:rgba(249,92,75,.18);
+  bottom:-150px;
+  right:-50px;
+}
+
+.phone-mock {
+  position:relative;
+  z-index:1;
+  width:min(100%,570px);
+  border:9px solid #222923;
+  border-radius:42px;
+  background:#fdfcf8;
+  padding:17px;
+  box-shadow:0 25px 55px rgba(25,34,25,.28);
+  transform:rotate(-2deg);
+}
+
+.phone-top {
+  height:20px;
+  width:90px;
+  background:#222923;
+  border-radius:20px;
+  margin:0 auto 18px;
+}
+
+.phone-bar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  font-size:11px;
+  color:#596358;
+  margin-bottom:15px;
+}
+
+.phone-title {
+  font-size:22px;
+  font-weight:700;
+  color:#1d392b;
+}
+
+.content-preview {
+  height:220px;
+  border-radius:25px;
+  overflow:hidden;
+  position:relative;
+  background:
+    linear-gradient(135deg,rgba(18,43,31,.1),rgba(18,43,31,.25)),
+    url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85') center/cover;
+}
+
+.preview-label {
+  position:absolute;
+  left:18px;
+  bottom:17px;
+  background:rgba(255,255,255,.92);
+  color:#203b2d;
+  padding:11px 15px;
+  border-radius:15px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.preview-row {
+  display:flex;
+  gap:10px;
+  margin-top:13px;
+}
+
+.preview-tile {
+  flex:1;
+  border-radius:17px;
+  padding:13px;
+  background:#eef3e7;
+  color:#294333;
+  font-size:11px;
+  font-weight:600;
+}
+
+.preview-tile:nth-child(2) { background:#f9e2d8; }
+
+.float-pill {
+  position:absolute;
+  z-index:2;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:14px 19px;
+  box-shadow:var(--shadow);
+  font-size:12px;
+  font-weight:700;
+}
+
+.float-pill.one { top:35px; right:2%; }
+.float-pill.two { bottom:12px; left:1%; }
+
+/* Sections */
+.section { padding:112px 0; }
+
+.section-head {
+  text-align:center;
+  max-width:720px;
+  margin:0 auto 54px;
+}
+
+.section-head h2 {
+  font-size:clamp(34px,6vw,58px);
+  line-height:1.17;
+  letter-spacing:-2.8px;
+  margin:20px 0 18px;
+}
+
+.section-head p {
+  color:var(--muted);
+  font-size:16px;
+  line-height:1.9;
+  margin:0;
+}
+
+/* Animated status experience */
+.status-demo {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  align-items:center;
+  max-width:1000px;
+  margin:auto;
+}
+
+.demo-copy {
+  padding:20px 10px;
+}
+
+.demo-copy h3 {
+  font-size:clamp(28px,4vw,42px);
+  line-height:1.2;
+  letter-spacing:-1.8px;
+  margin:18px 0 14px;
+}
+
+.demo-copy p {
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.9;
+  max-width:420px;
+}
+
+.demo-points {
+  display:grid;
+  gap:12px;
+  margin-top:25px;
+}
+
+.demo-point {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:13px;
+  font-weight:600;
+}
+
+.demo-point span:first-child {
+  width:30px;
+  height:30px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--green);
+  background:var(--surface);
+  border:1px solid var(--line);
+}
+
+.demo-stage {
+  min-height:570px;
+  position:relative;
+  border-radius:36px;
+  background:linear-gradient(145deg,#e7eddf,#f5e7df 58%,#f4c8bc);
+  padding:28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+.demo-stage:before,.demo-stage:after {
+  content:"";
+  position:absolute;
+  border-radius:50%;
+  background:rgba(255,255,255,.45);
+  filter:blur(3px);
+}
+
+.demo-stage:before {
+  width:220px;
+  height:220px;
+  top:-100px;
+  right:-70px;
+}
+
+.demo-stage:after {
+  width:250px;
+  height:250px;
+  bottom:-140px;
+  left:-100px;
+}
+
+.demo-phone {
+  position:relative;
+  z-index:1;
+  width:min(100%,330px);
+  min-height:490px;
+  padding:15px;
+  border:8px solid #202b24;
+  border-radius:36px;
+  background:#fff;
+  color:#19251d;
+  box-shadow:0 25px 55px rgba(28,43,32,.22);
+  animation:phoneFloat 5s ease-in-out infinite;
+}
+
+@keyframes phoneFloat {
+  0%,100% { transform:translateY(0) rotate(0); }
+  50% { transform:translateY(-9px) rotate(.5deg); }
+}
+
+.demo-notch {
+  width:86px;
+  height:17px;
+  border-radius:0 0 13px 13px;
+  background:#202b24;
+  margin:-15px auto 16px;
+}
+
+.demo-topbar {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:10px;
+  font-weight:700;
+  margin-bottom:17px;
+}
+
+.demo-topbar small {
+  color:#8b9389;
+  font-size:9px;
+  font-weight:500;
+}
+
+.demo-heading {
+  font-size:19px;
+  font-weight:800;
+  letter-spacing:-.7px;
+  margin-bottom:5px;
+}
+
+.demo-subtitle {
+  font-size:10px;
+  color:#8a9188;
+  margin-bottom:16px;
+}
+
+.demo-stories {
+  display:flex;
+  gap:11px;
+  overflow:hidden;
+  margin-bottom:19px;
+}
+
+.demo-story {
+  flex:1;
+  min-width:0;
+  text-align:center;
+  font-size:9px;
+  color:#59645b;
+}
+
+.demo-story-ring {
+  width:49px;
+  height:49px;
+  border-radius:50%;
+  padding:3px;
+  margin:0 auto 6px;
+  background:linear-gradient(135deg,#f95c4b,#e5b64b,#80a66a);
+}
+
+.demo-story-ring div {
+  height:100%;
+  border:2px solid white;
+  border-radius:50%;
+  background:linear-gradient(145deg,#d9e6cf,#f4c9b8);
+}
+
+.demo-story:nth-child(2) .demo-story-ring div {
+  background:linear-gradient(145deg,#c7d8ec,#d9b3a0);
+}
+
+.demo-story:nth-child(3) .demo-story-ring div {
+  background:linear-gradient(145deg,#e9d6a6,#a7bd9a);
+}
+
+.demo-story.add .demo-story-ring {
+  background:#e9eee6;
+}
+
+.demo-story.add .demo-story-ring div {
+  display:grid;
+  place-items:center;
+  color:#254b39;
+  font-size:23px;
+  font-weight:400;
+  background:#f2f5ef;
+}
+
+.demo-upload {
+  border:1px solid #e7eae4;
+  border-radius:17px;
+  padding:12px;
+  margin-bottom:13px;
+  animation:uploadPulse 5s ease-in-out infinite;
+}
+
+@keyframes uploadPulse {
+  0%,12%,100% { border-color:#e7eae4; box-shadow:none; }
+  25%,62% { border-color:#9ebc8a; box-shadow:0 0 0 3px rgba(158,188,138,.12); }
+}
+
+.demo-upload-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  font-size:10px;
+  font-weight:700;
+  margin-bottom:10px;
+}
+
+.demo-upload-head span:last-child {
+  color:#6c9b63;
+  font-size:9px;
+}
+
+.demo-upload-image {
+  height:150px;
+  border-radius:12px;
+  background:
+    linear-gradient(180deg,transparent,rgba(0,0,0,.25)),
+    url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=85') center/cover;
+  position:relative;
+  overflow:hidden;
+}
+
+.demo-upload-image:after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.28) 48%,transparent 70%);
+  transform:translateX(-100%);
+  animation:scan 5s ease-in-out infinite;
+}
+
+@keyframes scan {
+  0%,15% { transform:translateX(-100%); }
+  48%,100% { transform:translateX(100%); }
+}
+
+.demo-upload-actions {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-top:10px;
+  font-size:9px;
+  color:#7d877c;
+}
+
+.demo-upload-actions strong {
+  background:#254b39;
+  color:white;
+  border-radius:20px;
+  padding:7px 12px;
+  font-size:9px;
+}
+
+.demo-feed-card {
+  border:1px solid #e9ece6;
+  border-radius:15px;
+  padding:10px;
+  animation:feedAppear 5s ease-in-out infinite;
+}
+
+@keyframes feedAppear {
+  0%,35% { opacity:.45; transform:translateY(7px); }
+  55%,100% { opacity:1; transform:translateY(0); }
+}
+
+.demo-feed-user {
+  display:flex;
+  align-items:center;
+  gap:8px;
+  font-size:9px;
+  font-weight:700;
+}
+
+.demo-avatar {
+  width:25px;
+  height:25px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#d8e7c9,#efb9a9);
+}
+
+.demo-feed-user small {
+  display:block;
+  font-size:8px;
+  font-weight:400;
+  color:#899187;
+}
+
+.demo-feed-image {
+  height:75px;
+  margin-top:9px;
+  border-radius:10px;
+  background:url('https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=500&q=80') center/cover;
+}
+
+.demo-feed-caption {
+  margin-top:8px;
+  font-size:9px;
+  color:#687368;
+}
+
+.demo-status-label {
+  position:absolute;
+  z-index:2;
+  right:15px;
+  top:65px;
+  padding:11px 15px;
+  border-radius:16px;
+  background:white;
+  color:#254b39;
+  box-shadow:var(--shadow);
+  font-size:10px;
+  font-weight:700;
+  animation:labelFloat 4s ease-in-out infinite;
+}
+
+.demo-view-label {
+  position:absolute;
+  z-index:2;
+  bottom:60px;
+  left:12px;
+  padding:11px 15px;
+  border-radius:16px;
+  background:#254b39;
+  color:white;
+  box-shadow:var(--shadow);
+  font-size:10px;
+  font-weight:700;
+  animation:labelFloat 4s ease-in-out infinite reverse;
+}
+
+@keyframes labelFloat {
+  0%,100% { transform:translateY(0); }
+  50% { transform:translateY(-7px); }
+}
+
+/* Steps */
+.steps {
+  max-width:790px;
+  margin:auto;
+  display:grid;
+  gap:14px;
+}
+
+.step {
+  display:grid;
+  grid-template-columns:54px 1fr auto;
+  align-items:center;
+  gap:18px;
+  padding:22px 24px;
+  border:1px solid var(--line);
+  border-radius:25px;
+  background:var(--surface);
+}
+
+.step-num {
+  width:48px;
+  height:48px;
+  border-radius:17px;
+  background:var(--surface-2);
+  display:grid;
+  place-items:center;
+  color:var(--green);
+  font-weight:700;
+}
+
+.step h3 { margin:0 0 5px; font-size:16px; }
+
+.step p {
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.7;
+}
+
+.step-icon {
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  background:var(--surface-2);
+  display:grid;
+  place-items:center;
+  color:var(--green);
+  font-size:18px;
+}
+
+/* Showcase */
+.showcase {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  align-items:stretch;
+}
+
+.showcase-panel {
+  min-height:410px;
+  border-radius:36px;
+  padding:34px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  overflow:hidden;
+}
+
+.showcase-panel.dark-panel {
+  background:#1c382a;
+  color:#f7f5ee;
+  border-color:transparent;
+}
+
+.showcase-panel h3 {
+  font-size:clamp(27px,4vw,39px);
+  line-height:1.2;
+  letter-spacing:-1.7px;
+  margin:18px 0;
+}
+
+.showcase-panel p {
+  font-size:14px;
+  line-height:1.8;
+  color:var(--muted);
+  max-width:390px;
+}
+
+.dark-panel p { color:#d0d9ce; }
+
+.mini-art {
+  display:flex;
+  align-items:end;
+  gap:10px;
+  margin-top:35px;
+}
+
+.mini-art div {
+  flex:1;
+  border-radius:20px 20px 8px 8px;
+  background:linear-gradient(150deg,#f9a28e,#f8d6bd);
+  height:100px;
+}
+
+.mini-art div:nth-child(2) {
+  height:145px;
+  background:linear-gradient(150deg,#d9ef9f,#8aaa64);
+}
+
+.mini-art div:nth-child(3) {
+  height:120px;
+  background:linear-gradient(150deg,#f4d6a2,#d98b57);
+}
+
+.dark-panel .mini-art div {
+  background:linear-gradient(150deg,#d9ef9f,#648b52);
+}
+
+.dark-panel .mini-art div:nth-child(2) {
+  background:linear-gradient(150deg,#f7c7b4,#c66d5d);
+}
+
+/* FAQ and contact */
+.faq-list {
+  max-width:820px;
+  margin:auto;
+  border:1px solid var(--line);
+  border-radius:30px;
+  overflow:hidden;
+  background:var(--surface);
+}
+
+.faq-item+.faq-item { border-top:1px solid var(--line); }
+
+.faq-q {
+  width:100%;
+  border:0;
+  background:transparent;
+  color:var(--ink);
+  padding:23px 25px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  text-align:left;
+  font-weight:600;
+  font-size:15px;
+}
+
+.faq-q span:last-child {
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:var(--surface-2);
+  display:grid;
+  place-items:center;
+  font-size:20px;
+}
+
+.faq-a {
+  display:none;
+  padding:0 25px 23px;
+  color:var(--muted);
+  font-size:14px;
+  line-height:1.85;
+  max-width:700px;
+}
+
+.faq-item.active .faq-a { display:block; }
+
+.contact-card {
+  max-width:820px;
+  margin:32px auto 0;
+  padding:25px;
+  border-radius:27px;
+  border:1px solid var(--line);
+  background:var(--surface);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.contact-card h3 { margin:0 0 4px; font-size:17px; }
+.contact-card p { margin:0; color:var(--muted); font-size:13px; }
+
+/* Privacy page: hidden until opened from the menu */
+#privacy {
+  display:none;
+  scroll-margin-top:100px;
+}
+
+#privacy.privacy-visible { display:block; }
+
+/* Footer */
+footer {
+  padding:65px 0 28px;
+  border-top:1px solid var(--line);
+  background:var(--surface);
+}
+
+.footer-top {
+  display:grid;
+  grid-template-columns:1.1fr 1.5fr;
+  gap:45px;
+  padding-bottom:40px;
+}
+
+.footer-brand { max-width:340px; }
+
+.footer-brand p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
+}
+
+.footer-groups {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px 25px;
+}
+
+.footer-group h4 {
+  margin:0 0 22px;
+  color:var(--green);
+  font-size:12px;
+  letter-spacing:1.5px;
+  font-weight:800;
+}
+
+.footer-group a {
+  display:block;
+  width:fit-content;
+  margin:0 0 15px;
+  color:var(--muted);
+  font-size:13px;
+  transition:color .2s;
+}
+
+.footer-group a:hover { color:var(--coral); }
+
+.footer-bottom {
+  border-top:1px solid var(--line);
+  padding-top:22px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+.socials { display:flex; gap:9px; }
+
+.socials a {
+  width:35px;
+  height:35px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  background:var(--surface-2);
+  color:var(--ink);
+  font-weight:700;
+}
+
+/* Help modal */
+.modal {
+  position:fixed;
+  inset:0;
+  z-index:50;
+  background:rgba(0,0,0,.52);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  backdrop-filter:blur(8px);
+}
+
+.modal.open { display:flex; }
+
+.modal-box {
+  width:min(100%,520px);
+  max-height:90vh;
+  overflow:auto;
+  padding:28px;
+  border-radius:32px;
+  background:var(--surface);
+  color:var(--ink);
+  box-shadow:0 30px 90px rgba(0,0,0,.25);
+}
+
+.modal-head {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.modal-head h2 { margin:0; font-size:25px; }
+
+.close-btn {
+  width:40px;
+  height:40px;
+  border:0;
+  border-radius:50%;
+  background:var(--surface-2);
+  color:var(--ink);
+  font-size:23px;
+}
+
+.modal-box>p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
+}
+
+.field { margin-top:17px; }
+
+.field label {
+  display:block;
+  font-size:12px;
+  font-weight:600;
+  margin-bottom:8px;
+}
+
+.field input,.field textarea {
+  width:100%;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:var(--paper);
+  color:var(--ink);
+  padding:14px 16px;
+  outline:none;
+}
+
+.field textarea { min-height:120px; resize:vertical; }
+
+.modal-box .btn {
+  width:100%;
+  margin-top:20px;
+}
+
+/* Responsive */
+@media(max-width:700px) {
+  .wrap { width:min(100% - 36px,560px); }
+
+  .header-inner { height:72px; }
+
+  .brand { font-size:18px; }
+
+  .brand-logo {
+    width:39px;
+    height:39px;
+    border-radius:14px;
+  }
+
+  .brand-logo svg {
+    width:37px;
+    height:37px;
+  }
+
+  .hero { padding:76px 0 48px; }
+
+  .hero h1 {
+    font-size:clamp(40px,10vw,62px);
+    letter-spacing:-3px;
+    line-height:1.13;
+  }
+
+  .hero-copy { font-size:15px; line-height:1.9; }
+
+  .hero-actions { flex-direction:column; }
+
+  .hero-actions .btn { width:100%; }
+
+  .hero-visual { margin-top:65px; }
+
+  .visual-shell {
+    min-height:330px;
+    border-radius:32px;
+    padding:20px;
+  }
+
+  .phone-mock { border-radius:32px; padding:13px; }
+
+  .content-preview { height:170px; }
+
+  .float-pill { font-size:10px; padding:11px 14px; }
+
+  .section { padding:82px 0; }
+
+  .section-head { margin-bottom:35px; }
+
+  .section-head h2 {
+    font-size:clamp(33px,8vw,46px);
+    letter-spacing:-2px;
+  }
+
+  .section-head p { font-size:14px; }
+
+  .status-demo { grid-template-columns:1fr; gap:18px; }
+
+  .demo-copy { padding:0 2px; }
+
+  .demo-copy h3 { font-size:34px; }
+
+  .demo-stage {
+    min-height:550px;
+    padding:20px;
+    border-radius:30px;
+  }
+
+  .demo-phone { min-height:490px; }
+
+  .demo-status-label { right:7px; top:35px; }
+  .demo-view-label { left:5px; bottom:35px; }
+
+  .story-grid,.showcase { grid-template-columns:1fr; gap:18px; }
+
+  .story-card { border-radius:29px; padding:15px; }
+
+  .story-image { height:235px; border-radius:22px; }
+
+  .step {
+    grid-template-columns:46px 1fr;
+    gap:13px;
+    padding:18px;
+    border-radius:22px;
+  }
+
+  .step-num { width:43px; height:43px; }
+
+  .step-icon { display:none; }
+
+  .showcase-panel {
+    min-height:340px;
+    border-radius:30px;
+    padding:27px;
+  }
+
+  .contact-card {
+    align-items:flex-start;
+    flex-direction:column;
+    border-radius:24px;
+    padding:22px;
+  }
+
+  .contact-card .btn { width:100%; }
+
+  .footer-top {
+    grid-template-columns:1fr;
+    gap:32px;
+  }
+
+  .footer-groups { gap:28px 18px; }
+
+  .footer-links { gap:15px 20px; }
+
+  .footer-bottom {
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+
+@media(max-width:380px) {
+  .wrap { width:calc(100% - 30px); }
+
+  .hero h1 { font-size:39px; }
+
+  .menu-btn { padding:0 13px; }
+
+  .visual-shell { padding:14px; }
+
+  .phone-title { font-size:19px; }
+
+  .demo-stage { padding:13px; }
+  .demo-phone { padding:12px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior:auto!important;
+    transition:none!important;
+    animation:none!important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="header-inner">
+      <a class="brand" href="#home">
+        <div class="brand-logo">
+          <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+            <path d="M9 12.5L20 6L31 12.5V27.5L20 34L9 27.5V12.5Z"
+                  stroke="white" stroke-width="2.3"
+                  stroke-linejoin="round"/>
+            <path d="M14 16H26M14 21H23M14 26H20"
+                  stroke="white" stroke-width="2.5"
+                  stroke-linecap="round"/>
+            <circle cx="29" cy="27" r="3.5" fill="#000"/>
+            <circle cx="29" cy="27" r="1.5" fill="#F6F4F1"/>
+          </svg>
+        </div>
+        <span>STATUSMINT</span>
+      </a>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Switch theme">☼</button>
+        <button class="menu-btn" id="menuToggle" aria-expanded="false">
+          <span>Menu</span>
+          <span>☰</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="nav-panel" id="navPanel">
+      <a href="#home">Home</a>
+      <a href="/index.html">Check it Out ↗</a>
+      <a href="#faq">Help</a>
+      <a href="#privacy" data-open-privacy>Privacy</a>
+      <a href="#integrations">Integrations</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="wrap">
+    <span class="eyebrow">A space for what you create</span>
+
+    <h1>
+      Create something.
+      <span class="accent">Share it everywhere.</span>
+    </h1>
+
+    <p class="hero-copy">
+      A fresh digital space to bring your ideas to life, share your content
+      and discover what others are creating. Everything starts with a simple
+      idea.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="/index.html">
+        Check it Out <span class="arrow">↗</span>
+      </a>
+
+      <a class="btn btn-secondary" href="#discover">
+        Explore the experience <span class="arrow">↓</span>
+      </a>
+    </div>
+
+    <div class="hero-note">
+      <b>✳</b>
+      <span>A simple place to create, share and discover.</span>
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-shell">
+        <div class="float-pill one">✦ Your creative space</div>
+
+        <div class="phone-mock">
+          <div class="phone-top"></div>
+
+          <div class="phone-bar">
+            <span>STATUSMINT</span>
+            <span>● ● ●</span>
+          </div>
+
+          <div class="phone-title">Good things start here.</div>
+
+          <div class="content-preview">
+            <div class="preview-label">A little inspiration goes a long way.</div>
+          </div>
+
+          <div class="preview-row">
+            <div class="preview-tile">✦ Create something new</div>
+            <div class="preview-tile">◎ Discover fresh ideas</div>
+          </div>
+        </div>
+
+        <div class="float-pill two">◉ Made for creators</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="discover">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">A world of possibilities</span>
+      <h2>Ideas look better when they're shared.</h2>
+      <p>
+        Whether you're creating something from scratch or exploring
+        something new, there's room for every kind of idea.
+      </p>
+    </div>
+
+    <div class="status-demo">
+      <div class="demo-copy">
+        <span class="eyebrow">Create · Upload · View</span>
+        <h3>Your moments deserve to be seen.</h3>
+        <p>
+          Share a photo or video as a status, let people discover your
+          updates, and explore what others are sharing. A simple,
+          familiar experience from upload to view.
+        </p>
+
+        <div class="demo-points">
+          <div class="demo-point">
+            <span>＋</span>
+            <span>Upload a photo or video</span>
+          </div>
+          <div class="demo-point">
+            <span>◉</span>
+            <span>Share a status with your audience</span>
+          </div>
+          <div class="demo-point">
+            <span>♡</span>
+            <span>View updates from other creators</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-stage" aria-label="Animated demonstration of uploading and viewing a status">
+        <div class="demo-status-label">✓ Status uploaded</div>
+        <div class="demo-view-label">◉ Someone is viewing</div>
+
+        <div class="demo-phone">
+          <div class="demo-notch"></div>
+
+          <div class="demo-topbar">
+            <span>STATUSMINT</span>
+            <small>9:41 ●●●</small>
+          </div>
+
+          <div class="demo-heading">Status updates</div>
+          <div class="demo-subtitle">See what's happening today.</div>
+
+          <div class="demo-stories">
+            <div class="demo-story add">
+              <div class="demo-story-ring"><div>＋</div></div>
+              Your status
+            </div>
+            <div class="demo-story">
+              <div class="demo-story-ring"><div></div></div>
+              Amara
+            </div>
+            <div class="demo-story">
+              <div class="demo-story-ring"><div></div></div>
+              David
+            </div>
+            <div class="demo-story">
+              <div class="demo-story-ring"><div></div></div>
+              Tolu
+            </div>
+          </div>
+
+          <div class="demo-upload">
+            <div class="demo-upload-head">
+              <span>Create a status</span>
+              <span>● Ready</span>
+            </div>
+            <div class="demo-upload-image"></div>
+            <div class="demo-upload-actions">
+              <span>Photo selected · Add a caption</span>
+              <strong>Share status ↗</strong>
+            </div>
+          </div>
+
+          <div class="demo-feed-card">
+            <div class="demo-feed-user">
+              <div class="demo-avatar"></div>
+              <div>
+                Amara's status
+                <small>Just now · 20s</small>
+              </div>
+            </div>
+            <div class="demo-feed-image"></div>
+            <div class="demo-feed-caption">A beautiful moment worth sharing. ✨</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">A simple experience</span>
+      <h2>From your idea to the world.</h2>
+      <p>
+        Getting started should feel easy. Find your way around and
+        enjoy the experience at your own pace.
+      </p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div>
+          <h3>Make yourself at home</h3>
+          <p>Get started and explore your personal creative space.</p>
+        </div>
+        <div class="step-icon">⌂</div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">02</div>
+        <div>
+          <h3>Create and upload</h3>
+          <p>Bring your ideas together and share content you love.</p>
+        </div>
+        <div class="step-icon">＋</div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">03</div>
+        <div>
+          <h3>Discover something new</h3>
+          <p>Explore content and see what other creators are sharing.</p>
+        </div>
+        <div class="step-icon">◎</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="integrations">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Designed around your day</span>
+      <h2>Your space. Your pace.</h2>
+      <p>
+        A clean, comfortable experience that brings the important
+        things together without getting in your way.
+      </p>
+    </div>
+
+    <div class="showcase">
+      <article class="showcase-panel">
+        <div>
+          <span class="eyebrow">Your creative space</span>
+          <h3>Everything feels right at home.</h3>
+          <p>
+            A calm, clear interface that gives your content room to
+            breathe and keeps the important things easy to reach.
+          </p>
+        </div>
+
+        <div class="mini-art">
+          <div></div><div></div><div></div>
+        </div>
+      </article>
+
+      <article class="showcase-panel dark-panel">
+        <div>
+          <span class="eyebrow">Made for everyday use</span>
+          <h3>Pick up where inspiration finds you.</h3>
+          <p>
+            Move between creating and discovering with a consistent
+            experience designed to feel natural on mobile.
+          </p>
+        </div>
+
+        <div class="mini-art">
+          <div></div><div></div><div></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">A few quick answers</span>
+      <h2>Good to know.</h2>
+      <p>Some helpful details to make your first visit feel easy.</p>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item active">
+        <button class="faq-q" aria-expanded="true">
+          <span>What is STATUSMINT?</span>
+          <span>−</span>
+        </button>
+        <div class="faq-a">
+          STATUSMINT is a digital space for sharing content,
+          exploring updates and connecting with creative ideas.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I upload my own content?</span>
+          <span>＋</span>
+        </button>
+        <div class="faq-a">
+          Yes. The experience is designed to let you create and
+          upload content through the available tools in your account.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Can I browse content from other people?</span>
+          <span>＋</span>
+        </button>
+        <div class="faq-a">
+          You can explore content shared within the platform and
+          discover different creators and perspectives.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>How do I get help?</span>
+          <span>＋</span>
+        </button>
+        <div class="faq-a">
+          Use the Help option below to send a message to the
+          STATUSMINT support team.
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <div>
+        <h3>Still have a question?</h3>
+        <p>Send us a note. We'll be happy to hear from you.</p>
+      </div>
+      <button class="btn btn-primary" id="openHelp">
+        Contact support <span class="arrow">↗</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="privacy" aria-hidden="true" inert>
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Your privacy matters</span>
+      <h2>Privacy, made clear.</h2>
+      <p>
+        This notice explains the general way STATUSMINT may handle
+        information when you use the website and its features.
+      </p>
+    </div>
+
+    <article class="privacy-panel">
+      <p><strong>Last updated: December 2026</strong></p>
+
+      <h3>Information you provide</h3>
+      <p>
+        When you create an account, contact support or use platform
+        features, you may provide details such as your name, contact
+        information, profile information and content you choose to upload.
+      </p>
+
+      <h3>Information collected through use</h3>
+      <p>
+        Basic technical information may be processed to operate,
+        secure and improve the website. This may include device and
+        browser details, log information and interactions with platform features.
+      </p>
+
+      <h3>How information is used</h3>
+      <ul>
+        <li>To provide and maintain STATUSMINT features.</li>
+        <li>To manage accounts and respond to support requests.</li>
+        <li>To protect the platform, prevent misuse and troubleshoot issues.</li>
+        <li>To understand how the website is used and improve its experience.</li>
+      </ul>
+
+      <h3>Sharing and service providers</h3>
+      <p>
+        Information may be processed by service providers that help
+        operate the website, host content, maintain security or provide
+        technical services. Information is not shared with them beyond
+        what is reasonably needed for those services. We do not sell
+        personal information.
+      </p>
+
+      <h3>Storage and security</h3>
+      <p>
+        We use reasonable technical and organisational measures intended
+        to protect information. No online service can guarantee absolute
+        security, and information may be retained for as long as reasonably
+        necessary for the purposes described in this notice or as required by law.
+      </p>
+
+      <h3>Your choices</h3>
+      <p>
+        You may choose what information you provide and what content
+        you upload. You can contact us to ask about access, correction
+        or deletion requests, subject to applicable legal and operational requirements.
+      </p>
+
+      <h3>Children's privacy</h3>
+      <p>
+        STATUSMINT is not intended for children who are not permitted
+        to use online services under applicable law. If you believe a
+        child has provided personal information inappropriately, contact us.
+      </p>
+
+      <h3>Changes to this notice</h3>
+      <p>
+        We may update this notice as the platform changes. The latest
+        version will be published on this page with its updated date.
+      </p>
+
+      <h3>Contact</h3>
+      <p>
+        For privacy questions or requests, contact
+        <a href="mailto:statusmint@gmail.com"><strong>statusmint@gmail.com</strong></a>.
+      </p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="#home">
+          <div class="brand-logo">
+            <svg viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <path d="M9 12.5L20 6L31 12.5V27.5L20 34L9 27.5V12.5Z"
+                    stroke="white" stroke-width="2.3"
+                    stroke-linejoin="round"/>
+              <path d="M14 16H26M14 21H23M14 26H20"
+                    stroke="white" stroke-width="2.5"
+                    stroke-linecap="round"/>
+              <circle cx="29" cy="27" r="3.5" fill="#000"/>
+              <circle cx="29" cy="27" r="1.5" fill="#F6F4F1"/>
+            </svg>
+          </div>
+          <span>STATUSMINT</span>
+        </a>
+        <p>
+          A fresh space to create, share and discover.
+          Make room for the things you want to put into the world.
+        </p>
+      </div>
+
+      <div class="footer-groups">
+        <div class="footer-group">
+          <h4>FOR CREATORS</h4>
+          <a href="/index.html">Create a status</a>
+          <a href="#discover">Explore updates</a>
+          <a href="#integrations">Your creative space</a>
+          <a href="#faq">Help & FAQs</a>
+        </div>
+
+        <div class="footer-group">
+          <h4>ABOUT & SUPPORT</h4>
+          <a href="#home">About STATUSMINT</a>
+          <a href="#faq">Help centre</a>
+          <a href="#" id="footerContact">Contact support</a>
+          <a href="#privacy" data-open-privacy>Privacy notice</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> STATUSMINT. All rights reserved.</span>
+
+      <div class="socials">
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="TikTok">tk</a>
+        <a href="#" aria-label="X">𝕏</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="helpModal" role="dialog" aria-modal="true" aria-labelledby="helpTitle">
+  <form class="modal-box" id="helpForm">
+    <div class="modal-head">
+      <h2 id="helpTitle">Talk to our team.</h2>
+      <button type="button" class="close-btn" id="closeHelp" aria-label="Close">×</button>
+    </div>
+
+    <p>
+      Tell us what you need help with. Your email app will open
+      with your message ready to send.
+    </p>
+
+    <div class="field">
+      <label for="helpName">Your name</label>
+      <input id="helpName" name="name" autocomplete="name" required placeholder="Enter your name">
+    </div>
+
+    <div class="field">
+      <label for="helpEmail">Email address</label>
+      <input id="helpEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+    </div>
+
+    <div class="field">
+      <label for="helpMessage">How can we help?</label>
+      <textarea id="helpMessage" name="message" required placeholder="Write your message..."></textarea>
+    </div>
+
+    <button class="btn btn-primary" type="submit">
+      Prepare message <span class="arrow">↗</span>
+    </button>
+  </form>
+</div>
+
+<script>
+(() => {
+  const root = document.documentElement;
+  const THEME_KEY = 'statusmint_theme_v1';
+  const themeButton = document.getElementById('themeToggle');
+
+  function applyTheme(theme, persist = false) {
+    const chosen = theme === 'dark' ? 'dark' : 'light';
+
+    root.dataset.theme = chosen;
+
+    themeButton.textContent = chosen === 'dark' ? '☾' : '☼';
+
+    themeButton.setAttribute(
+      'aria-label',
+      chosen === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'
+    );
+
+    document.querySelector('meta[name="theme-color"]').content =
+      chosen === 'dark' ? '#10110f' : '#f6f4f1';
+
+    if (persist) {
+      try {
+        localStorage.setItem(THEME_KEY, chosen);
+      } catch (_) {}
+    }
+  }
+
+  let savedTheme = null;
+
+  try {
+    savedTheme = localStorage.getItem(THEME_KEY);
+  } catch (_) {}
+
+  // Light mode is the default on first visit.
+  applyTheme(savedTheme || 'light');
+
+  themeButton.addEventListener('click', () => {
+    applyTheme(
+      root.dataset.theme === 'dark' ? 'light' : 'dark',
+      true
+    );
+  });
+
+  window.addEventListener('storage', event => {
+    if (event.key === THEME_KEY) {
+      applyTheme(event.newValue || 'light');
+    }
+  });
+
+  const menuButton = document.getElementById('menuToggle');
+  const navPanel = document.getElementById('navPanel');
+  const privacySection = document.getElementById('privacy');
+
+  function closeMenu() {
+    navPanel.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.querySelector('span:last-child').textContent = '☰';
+  }
+
+  function hidePrivacy() {
+    privacySection.classList.remove('privacy-visible');
+    privacySection.setAttribute('aria-hidden', 'true');
+    privacySection.setAttribute('inert', '');
+  }
+
+  function showPrivacy() {
+    privacySection.classList.add('privacy-visible');
+    privacySection.setAttribute('aria-hidden', 'false');
+    privacySection.removeAttribute('inert');
+
+    closeMenu();
+
+    history.replaceState(null, '', '#privacy');
+
+    requestAnimationFrame(() => {
+      privacySection.scrollIntoView({
+        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches
+          ? 'auto'
+          : 'smooth',
+        block: 'start'
+      });
+    });
+  }
+
+  hidePrivacy();
+
+  menuButton.addEventListener('click', () => {
+    const open = navPanel.classList.toggle('open');
+
+    menuButton.setAttribute('aria-expanded', String(open));
+
+    menuButton.querySelector('span:last-child').textContent =
+      open ? '×' : '☰';
+  });
+
+  navPanel.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', event => {
+      if (link.hasAttribute('data-open-privacy')) {
+        event.preventDefault();
+        showPrivacy();
+        return;
+      }
+
+      closeMenu();
+    });
+  });
+
+  document.querySelectorAll('[data-open-privacy]').forEach(link => {
+    link.addEventListener('click', event => {
+      event.preventDefault();
+      showPrivacy();
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(button => {
+    button.addEventListener('click', () => {
+      const item = button.closest('.faq-item');
+      const active = item.classList.toggle('active');
+
+      button.setAttribute('aria-expanded', String(active));
+
+      button.querySelector('span:last-child').textContent =
+        active ? '−' : '＋';
+    });
+  });
+
+  const modal = document.getElementById('helpModal');
+
+  const openModal = () => {
+    closeMenu();
+    modal.classList.add('open');
+  };
+
+  const closeModal = () => modal.classList.remove('open');
+
+  document.getElementById('openHelp').addEventListener('click', openModal);
+  document.getElementById('closeHelp').addEventListener('click', closeModal);
+
+  document.getElementById('footerContact').addEventListener('click', event => {
+    event.preventDefault();
+    openModal();
+  });
+
+  modal.addEventListener('click', event => {
+    if (event.target === modal) closeModal();
+  });
+
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') {
+      closeModal();
+      closeMenu();
+    }
+  });
+
+  document.getElementById('helpForm').addEventListener('submit', event => {
+    event.preventDefault();
+
+    const data = new FormData(event.currentTarget);
+
+    const subject = encodeURIComponent('STATUSMINT support request');
+
+    const body = encodeURIComponent(
+      `Name: ${data.get('name')}\nEmail: ${data.get('email')}\n\n${data.get('message')}`
+    );
+
+    window.location.href =
+      `mailto:statusmint@gmail.com?subject=${subject}&body=${body}`;
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+
+</body>
+</html>
