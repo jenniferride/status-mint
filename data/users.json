@@ -480,5 +480,19 @@
     "passwordHash": "2d11059d28d73735c5afcf9986082d7935459b4bcc00026d88235f169b0083673571e9bbea82842650f55a836417d4fddad1cacac4d79d068790a621f843c1bb",
     "activated": true,
     "activatedAt": "2026-12-18T19:34:14.000Z"
+  },
+  {
+    "id": "8e1c552569eeec91e4ab5fd15534485b14c4351f3c14f3e3fcdec28ff469897d",
+    "fullName": "Mimi Mimi",
+    "email": "mimi@gmail.com",
+    "username": "Mimi",
+    "phone": "07037124432",
+    "plan": "lite",
+    "amount": 120,
+    "paymentReference": "SM-1797670250090-b7a418948abe",
+    "passwordSalt": "32fe91bd1ed51b9d76968c48b317b573",
+    "passwordHash": "6d5079593001da62706f885281661ff442270d79ebba81d73799d5bcaf353a4f9d86fe6442c635bbef3df604b78b09d384f315b601b501062cd01133d1eb6840",
+    "activated": true,
+    "activatedAt": "2026-12-19T08:51:29.000Z"
   }
 ]
