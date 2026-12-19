@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1797670729559-a2ea8e66ac",
+    "userId": "8e1c552569eeec91e4ab5fd15534485b14c4351f3c14f3e3fcdec28ff469897d",
+    "username": "Mimi",
+    "fullName": "Mimi Mimi",
+    "email": "mimi@gmail.com",
+    "amount": 3500,
+    "wallet": "Status Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "08102466975",
+      "name": "Osuoha Chidinma",
+      "bank": "OPay"
+    },
+    "createdAt": "2026-12-19T08:58:49.676Z",
+    "updatedAt": "2026-12-19T08:58:49.676Z"
+  },
+  {
     "id": "SMW-1797617511451-97e7e05ad8",
     "userId": "9424cb55835d15fb75706ca9d3e013ebddf676b9ce298606eb19d4b333aa9454",
     "username": "Successo",
