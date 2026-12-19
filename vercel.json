@@ -4,6 +4,10 @@
     {
       "source": "/dashboard",
       "destination": "/dashboard.html"
+    },
+    {
+      "source": "/",
+      "destination": "/home.html"
     }
   ]
 }
