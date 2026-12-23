@@ -123,26 +123,28 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    // Retrieve the checkout directly from Bachs.
     const result = await bachs.checkoutSessions.get(checkoutId);
     const session = getSessionData(result);
-console.log("BACHS CHECKOUT VERIFICATION DATA:", JSON.stringify(session, null, 2));
-    
+
     if (!session || typeof session !== "object") {
       throw new Error("Unable to retrieve checkout session");
     }
 
-    const metadata = session.metadata || {};
-    const customer = session.customer || {};
-    const pricing = session.pricing || {};
+    const metadata = session.metadata || session.charge?.meta || {};
+    const customer = session.customer || session.charge?.customer || {};
 
-    const sessionReference = clean(session.reference);
+    const sessionReference = clean(
+      session.reference || session.charge?.reference
+    );
+
     const sessionCurrency = clean(
-      pricing.currency || session.currency
+      session.currency || session.charge?.currency
     ).toUpperCase();
 
     const paymentStatus = clean(
-      session.payment_status || session.status
+      session.payment_status ||
+      session.charge?.status ||
+      session.status
     ).toLowerCase();
 
     const paid =
@@ -187,7 +189,13 @@ console.log("BACHS CHECKOUT VERIFICATION DATA:", JSON.stringify(session, null, 2
       });
     }
 
-    const amount = Number(pricing.amount);
+    // Bachs returns amount at the top level, not pricing.amount.
+    const amount = Number(
+      session.amount ??
+      session.subtotal ??
+      session.charge?.amount_paid ??
+      session.charge?.amount
+    );
 
     if (!Number.isFinite(amount) || amount <= 0) {
       return res.status(400).json({
@@ -229,7 +237,6 @@ console.log("BACHS CHECKOUT VERIFICATION DATA:", JSON.stringify(session, null, 2
       });
     }
 
-    // Keep the existing admin settings integration.
     const settings = await readSettings();
 
     const currentPrice = Number(
@@ -264,7 +271,6 @@ console.log("BACHS CHECKOUT VERIFICATION DATA:", JSON.stringify(session, null, 2
       activatedAt: new Date().toISOString()
     };
 
-    // Existing GitHub storage and referral-credit system.
     const saved = await saveActivatedUser(
       user,
       referrerUsername
