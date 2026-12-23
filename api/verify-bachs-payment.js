@@ -126,7 +126,8 @@ module.exports = async function handler(req, res) {
     // Retrieve the checkout directly from Bachs.
     const result = await bachs.checkoutSessions.get(checkoutId);
     const session = getSessionData(result);
-
+console.log("BACHS CHECKOUT VERIFICATION DATA:", JSON.stringify(session, null, 2));
+    
     if (!session || typeof session !== "object") {
       throw new Error("Unable to retrieve checkout session");
     }
