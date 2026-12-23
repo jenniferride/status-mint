@@ -1,30 +1,29 @@
 
 const { Bachs } = require("@bachs/sdk");
+const crypto = require("crypto");
 
 const bachs = new Bachs({
   apiKey: process.env.BACHS_API_KEY
 });
 
-const ALLOWED_ORIGIN = "*";
+const PLAN_NAMES = {
+  lite: "Mint Lite",
+  pro: "Mint Pro",
+  creator: "Mint Creator"
+};
+
+const CALLBACK_URL = process.env.PAYSTACK_CALLBACK_URL;
 
 function setCors(res) {
-  res.setHeader("Access-Control-Allow-Origin", ALLOWED_ORIGIN);
+  res.setHeader("Access-Control-Allow-Origin", "*");
   res.setHeader("Access-Control-Allow-Methods", "POST, OPTIONS");
-  res.setHeader(
-    "Access-Control-Allow-Headers",
-    "Content-Type, Authorization"
-  );
-  res.setHeader("Access-Control-Max-Age", "86400");
-  res.setHeader("Vary", "Origin");
+  res.setHeader("Access-Control-Allow-Headers", "Content-Type, Authorization");
 }
 
 module.exports = async (req, res) => {
   setCors(res);
 
-  // Handle browser preflight requests
-  if (req.method === "OPTIONS") {
-    return res.status(204).end();
-  }
+  if (req.method === "OPTIONS") return res.status(204).end();
 
   if (req.method !== "POST") {
     return res.status(405).json({
@@ -34,14 +33,40 @@ module.exports = async (req, res) => {
   }
 
   try {
+    if (!process.env.BACHS_API_KEY) {
+      throw new Error("Bachs API key is not configured");
+    }
+
+    if (
+      !CALLBACK_URL ||
+      !/^https:\/\//i.test(CALLBACK_URL) ||
+      CALLBACK_URL.includes("YOUR-DOMAIN")
+    ) {
+      throw new Error("A valid PAYSTACK_CALLBACK_URL is required");
+    }
+
     const {
       amount,
       email,
       name,
-      reference
+      reference,
+      plan,
+      username,
+      referrerUsername
     } = req.body || {};
 
     const numericAmount = Number(amount);
+    const cleanEmail = String(email || "").trim().toLowerCase();
+    const cleanName = String(name || "").trim();
+    const cleanUsername = String(username || "").trim().replace(/^@/, "");
+    const cleanReferrer = String(referrerUsername || "").trim().replace(/^@/, "");
+
+    if (!PLAN_NAMES[plan]) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid membership plan"
+      });
+    }
 
     if (
       !Number.isFinite(numericAmount) ||
@@ -54,85 +79,103 @@ module.exports = async (req, res) => {
       });
     }
 
-    if (
-      !name ||
-      typeof name !== "string" ||
-      name.trim().split(/\s+/).length < 2
-    ) {
+    if (cleanName.split(/\s+/).filter(Boolean).length < 2) {
       return res.status(400).json({
         success: false,
         message: "A valid full name is required"
       });
     }
 
-    if (
-      !email ||
-      typeof email !== "string" ||
-      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
-    ) {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanEmail)) {
       return res.status(400).json({
         success: false,
         message: "A valid email address is required"
       });
     }
 
-    if (
-      !reference ||
-      typeof reference !== "string" ||
-      reference.length > 128 ||
-      !/^[a-zA-Z0-9_-]+$/.test(reference)
-    ) {
+    if (!/^[a-zA-Z0-9_]{3,20}$/.test(cleanUsername)) {
       return res.status(400).json({
         success: false,
-        message: "A valid unique payment reference is required"
+        message: "A valid username is required"
       });
     }
 
-    const amountString = numericAmount.toFixed(2);
+    if (
+      cleanReferrer &&
+      !/^[a-zA-Z0-9_]{3,20}$/.test(cleanReferrer)
+    ) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid referral username"
+      });
+    }
+
+    if (cleanReferrer.toLowerCase() === cleanUsername.toLowerCase()) {
+      return res.status(400).json({
+        success: false,
+        message: "You cannot use your own referral link"
+      });
+    }
+
+    const paymentReference =
+      reference ||
+      "SM-" + Date.now() + "-" + crypto.randomBytes(6).toString("hex");
+
+    if (
+      typeof paymentReference !== "string" ||
+      !/^SM-[a-zA-Z0-9-]+$/.test(paymentReference)
+    ) {
+      return res.status(400).json({
+        success: false,
+        message: "Invalid payment reference"
+      });
+    }
+
+    const successURL = new URL(CALLBACK_URL);
+    successURL.searchParams.set("payment", "bachs");
 
     const checkout = await bachs.checkoutSessions.create(
       {
         pricing: {
           currency: "NGN",
-          amount: amountString
+          amount: numericAmount.toFixed(2)
         },
-
         customer: {
-          email: email.trim(),
-          name: name.trim()
+          email: cleanEmail,
+          name: cleanName
         },
-
-        reference,
-
-        success_url:
-          "https://bachsfor-first.vercel.app/"
+        reference: paymentReference,
+        metadata: {
+          application: "STATUSMINT",
+          plan,
+          plan_name: PLAN_NAMES[plan],
+          plan_price: numericAmount,
+          username: cleanUsername,
+          referrer_username: cleanReferrer
+        },
+        success_url: successURL.toString()
       },
       {
-        idempotencyKey: `checkout-${reference}`
+        idempotencyKey: `checkout-${paymentReference}`
       }
     );
 
     return res.status(200).json({
       success: true,
       gateway: "Bachs",
-      reference,
+      reference: paymentReference,
       checkout_id: checkout.checkout_id,
       checkout_url: checkout.checkout_url,
-      amount: amountString,
+      amount: numericAmount.toFixed(2),
       currency: "NGN"
     });
 
   } catch (error) {
-    console.error("Bachs checkout error:", {
-      message: error.message,
-      statusCode: error.statusCode,
-      errorCode: error.errorCode
-    });
+    console.error("STATUSMINT Bachs checkout error:", error);
 
     return res.status(error.statusCode || 500).json({
       success: false,
-      message: "Payment initialization failed",
-      error: error.errorCode || "INTERNAL_ERROR"
+      message: error.message || "Payment initialization failed"
     });
   }
 };
