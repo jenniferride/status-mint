@@ -1,7 +1,5 @@
-const {
-  webhooks,
-  BachsWebhookError
-} = require("@bachs/sdk");
+
+const { webhooks } = require("@bachs/sdk");
 
 const MAX_BODY_SIZE = 1024 * 1024;
 
@@ -13,16 +11,16 @@ async function readRawBody(req) {
     size += chunk.length;
 
     if (size > MAX_BODY_SIZE) {
-      throw new Error("Webhook payload too large");
+      throw new Error("Webhook body too large");
     }
 
     chunks.push(chunk);
   }
 
-  return Buffer.concat(chunks).toString("utf8");
+  return Buffer.concat(chunks);
 }
 
-async function handler(req, res) {
+module.exports = async function handler(req, res) {
   if (req.method !== "POST") {
     return res.status(405).json({
       success: false,
@@ -33,66 +31,70 @@ async function handler(req, res) {
   const secret = process.env.BACHS_WEBHOOK_SECRET;
 
   if (!secret) {
+    console.error("BACHS_WEBHOOK_SECRET is missing");
+
     return res.status(500).json({
       success: false,
-      message: "Webhook secret not configured"
+      message: "Webhook configuration error"
     });
   }
 
   try {
     const rawBody = await readRawBody(req);
 
-    let event;
+    const event = webhooks.constructEvent(
+      rawBody,
+      req.headers,
+      secret
+    );
 
-    try {
-      event = webhooks.constructEvent(
-        rawBody,
-        req.headers,
-        secret
+    const eventType = event.type;
+    const data = event.data || {};
+
+    const paymentSuccessful =
+      eventType === "collection.succeeded" ||
+      (
+        eventType === "checkout.completed" &&
+        data.payment_status === "paid"
       );
-    } catch (error) {
-      if (error instanceof BachsWebhookError) {
-        return res.status(400).json({
-          success: false,
-          message: "Invalid webhook signature"
-        });
-      }
-
-      throw error;
-    }
 
     console.log("Verified Bachs webhook:", {
-      event: event.type,
-      id: event.id
+      eventId: event.id,
+      eventType,
+      paymentSuccessful,
+      reference: data.reference || data.checkout_reference || null
     });
 
-    // Log the complete verified event payload for integration.
-    console.log(
-      "BACHS EVENT PAYLOAD:",
-      JSON.stringify(event, null, 2)
-    );
+    if (paymentSuccessful) {
+      console.log("Bachs payment confirmed:", {
+        eventId: event.id,
+        reference: data.reference || null,
+        checkoutId: data.checkout_id || null,
+        amount: data.amount || null,
+        currency: data.currency || null
+      });
+    }
 
     return res.status(200).json({
       success: true,
       received: true,
       verified: true,
-      event: event.type
+      paymentSuccessful,
+      event: eventType
     });
 
   } catch (error) {
     console.error("Bachs webhook error:", error.message);
 
-    return res.status(500).json({
+    return res.status(400).json({
       success: false,
-      message: "Webhook processing failed"
+      message: "Webhook verification failed"
     });
   }
-}
+};
 
-handler.config = {
+module.exports.config = {
   api: {
     bodyParser: false
   }
 };
-
-module.exports = handler;
