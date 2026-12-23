@@ -699,285 +699,1203 @@ button {
 
 </div>
 
+
 <script>
-(function () {
-  "use strict";
+(function(){
+"use strict";
 
-  if (window.StatusMintAuthV1) return;
-  window.StatusMintAuthV1 = true;
+if(window.StatusMintDashboardV3)return;
 
-  const LOGIN_API = "/api/paystack";
-  const DASHBOARD_URL = "/dashboard";
+const PROFILE_KEY="statusmint_profile_v1";
+const ACTIVATION_KEY="statusmint_activation_v1";
+const REFERRER_KEY="statusmint_referrer_username_v1";
 
-  const PROFILE_KEY = "statusmint_profile_v1";
-  const SESSION_KEY = "statusmint_session_v1";
-  const PENDING_REGISTRATION_KEY = "statusmint_pending_registration_v1";
+/* REFERRAL ATTRIBUTION */
+function normalizeReferrer(value){
+  return String(value||"").trim().replace(/^@/,"").replace(/\s+/g,"");
+}
 
-  const signupPanel = document.getElementById("signupPanel");
-  const loginPanel = document.getElementById("loginPanel");
-  const headerSwitch = document.getElementById("headerSwitch");
+function validReferrer(value){
+  return /^[a-zA-Z0-9_]{3,20}$/.test(value);
+}
 
-  const signupForm = document.getElementById("signupForm");
-  const loginForm = document.getElementById("loginForm");
+function captureReferralUsername(){
+  let ref="";
 
-  const signupMessage = document.getElementById("signupMessage");
-  const loginMessage = document.getElementById("loginMessage");
+  try{
+    const params=new URLSearchParams(window.location.search);
+    ref=normalizeReferrer(params.get("ref"));
 
-  const signupButton = document.getElementById("signupButton");
-  const loginButton = document.getElementById("loginButton");
-  const phoneInput = document.getElementById("phone");
+    if(!validReferrer(ref))ref="";
 
-  let currentMode = "signup";
+    if(!ref&&document.referrer){
+      const referringURL=new URL(document.referrer);
 
-  function showMessage(element, message, type) {
-    element.textContent = message;
-    element.className = "message " + type;
+      if(referringURL.origin===window.location.origin){
+        ref=normalizeReferrer(referringURL.searchParams.get("ref"));
+        if(!validReferrer(ref))ref="";
+      }
+    }
+
+    if(ref){
+      localStorage.setItem(REFERRER_KEY,ref);
+    }
+
+    if(!ref){
+      const saved=normalizeReferrer(localStorage.getItem(REFERRER_KEY));
+      if(validReferrer(saved))ref=saved;
+    }
+
+    return ref;
+  }catch(error){
+    return "";
   }
+}
 
-  function clearMessages() {
-    signupMessage.className = "message";
-    loginMessage.className = "message";
+captureReferralUsername();
+
+/* REGISTRATION GATE */
+function hasCreatedAccount(){
+  try{
+    const p=JSON.parse(localStorage.getItem(PROFILE_KEY)||"null");
+
+    return !!(
+      p &&
+      typeof p==="object" &&
+      (p.username||p.userName||p.email||p.emailAddress||p.fullName)
+    );
+  }catch(e){
+    return false;
   }
+}
 
-  function switchMode(mode) {
-    currentMode = mode;
-    clearMessages();
+if(!hasCreatedAccount()){
+  const signupURL=new URL("./index.html",window.location.href);
+  const params=new URLSearchParams(window.location.search);
+  const ref=params.get("ref")||localStorage.getItem(REFERRER_KEY);
 
-    signupPanel.classList.toggle("hidden", mode !== "signup");
-    loginPanel.classList.toggle("hidden", mode !== "login");
+  if(ref)signupURL.searchParams.set("ref",ref);
 
-    headerSwitch.textContent =
-      mode === "signup" ? "Login" : "Sign up";
+  window.location.replace(signupURL.toString());
+  return;
+}
 
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
+window.StatusMintDashboardV3=true;
 
-  headerSwitch.addEventListener("click", function () {
-    switchMode(currentMode === "signup" ? "login" : "signup");
+/* ADMIN SETTINGS */
+const SUPPORT_URL_KEY="statusmint_support_url_v1";
+const SETTINGS_API="/api/admin-settings";
+
+let SUPPORT_URL=localStorage.getItem(SUPPORT_URL_KEY)||"";
+
+const DEFAULT_PLANS={
+  lite:{name:"Mint Lite",amount:3500},
+  pro:{name:"Mint Pro",amount:5500},
+  creator:{name:"Mint Creator",amount:10500}
+};
+
+let PLANS={
+  lite:{...DEFAULT_PLANS.lite},
+  pro:{...DEFAULT_PLANS.pro},
+  creator:{...DEFAULT_PLANS.creator}
+};
+
+let settingsLoaded=false;
+
+function formatPlanPrice(value){
+  return "₦"+Number(value||0).toLocaleString("en-NG",{
+    maximumFractionDigits:2
+  });
+}
+
+function renderPackagePrices(){
+  document.querySelectorAll(".plan-card").forEach(card=>{
+    const button=card.querySelector("[data-plan]");
+    if(!button)return;
+
+    const plan=button.dataset.plan;
+    const chosen=PLANS[plan];
+    const price=card.querySelector(".plan-price strong");
+
+    if(chosen&&price){
+      price.textContent=formatPlanPrice(chosen.amount);
+    }
   });
 
-  document.querySelectorAll(".switchMode").forEach(function (button) {
-    button.addEventListener("click", function () {
-      switchMode(currentMode === "signup" ? "login" : "signup");
+  document.querySelectorAll(".amount-option").forEach(button=>{
+    const plan=button.dataset.plan;
+    const chosen=PLANS[plan];
+
+    if(!chosen)return;
+
+    button.dataset.amount=String(chosen.amount);
+    button.innerHTML=
+      chosen.name+"<br>"+formatPlanPrice(chosen.amount);
+  });
+
+  if(selectedPlanKey&&PLANS[selectedPlanKey]){
+    selectedAmount=PLANS[selectedPlanKey].amount;
+
+    if(currentView==="paymentView"){
+      $("paymentAmount").textContent=money(selectedAmount);
+      $("paymentPlanLabel").textContent=
+        PLANS[selectedPlanKey].name.toUpperCase()+" MEMBERSHIP";
+    }
+  }
+}
+
+async function loadAdminSettings(){
+  try{
+    const response=await fetch(SETTINGS_API,{
+      method:"GET",
+      credentials:"include",
+      headers:{"Accept":"application/json"}
     });
-  });
 
-  document.querySelectorAll("[data-toggle]").forEach(function (button) {
-    button.addEventListener("click", function () {
-      const input = document.getElementById(
-        button.getAttribute("data-toggle")
-      );
+    const result=await response.json().catch(()=>({}));
 
-      input.type = input.type === "password" ? "text" : "password";
-    });
-  });
-
-  phoneInput.addEventListener("input", function () {
-    this.value = this.value.replace(/\D/g, "").slice(0, 11);
-    this.setCustomValidity("");
-  });
-
-  phoneInput.addEventListener("invalid", function () {
-    if (this.value.length !== 11) {
-      this.setCustomValidity(
-        "Phone number must contain exactly 11 digits."
-      );
-    }
-  });
-
-  // SIGNUP: FRONTEND ONLY
-  signupForm.addEventListener("submit", function (event) {
-    event.preventDefault();
-    clearMessages();
-
-    const fullName = document.getElementById("fullName").value.trim();
-    const username = document.getElementById("username").value.trim();
-    const email = document.getElementById("email").value.trim().toLowerCase();
-    const phone = phoneInput.value;
-    const password = document.getElementById("signupPassword").value;
-
-    if (fullName.split(/\s+/).length < 2) {
-      return showMessage(
-        signupMessage,
-        "Please enter your full name.",
-        "error"
-      );
+    if(!response.ok||result.success!==true){
+      throw new Error(result.message||"Unable to load admin settings");
     }
 
-    if (!/^[a-zA-Z0-9_]{3,20}$/.test(username)) {
-      return showMessage(
-        signupMessage,
-        "Username must be 3–20 characters and contain only letters, numbers or underscores.",
-        "error"
-      );
-    }
+    const settings=result.settings||{};
 
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      return showMessage(
-        signupMessage,
-        "Please enter a valid email address.",
-        "error"
-      );
-    }
-
-    if (!/^\d{11}$/.test(phone)) {
-      return showMessage(
-        signupMessage,
-        "Phone number must contain exactly 11 digits.",
-        "error"
-      );
-    }
-
-    if (password.length < 8) {
-      return showMessage(
-        signupMessage,
-        "Password must contain at least 8 characters.",
-        "error"
-      );
-    }
-
-    signupButton.disabled = true;
-    signupButton.textContent = "Creating Account...";
-
-    const profile = {
-      fullName,
-      username,
-      email,
-      phone,
-      createdAt: new Date().toISOString()
+    const updatedPlans={
+      lite:Number(settings.litePrice),
+      pro:Number(settings.proPrice),
+      creator:Number(settings.creatorPrice)
     };
 
-    const pendingRegistration = {
-      fullName,
-      username,
+    Object.keys(updatedPlans).forEach(key=>{
+      const value=updatedPlans[key];
+
+      if(Number.isFinite(value)&&value>0){
+        PLANS[key].amount=value;
+      }
+    });
+
+    const savedUrl=String(settings.supportUrl||"").trim();
+
+    SUPPORT_URL=/^https?:\/\/.+/i.test(savedUrl)?savedUrl:"";
+
+    if(SUPPORT_URL){
+      localStorage.setItem(SUPPORT_URL_KEY,SUPPORT_URL);
+    }else{
+      localStorage.removeItem(SUPPORT_URL_KEY);
+    }
+
+    settingsLoaded=true;
+    renderPackagePrices();
+
+    return true;
+
+  }catch(error){
+    console.warn("STATUSMINT admin settings:",error.message);
+
+    settingsLoaded=false;
+    renderPackagePrices();
+
+    return false;
+  }
+}
+
+function openSupport(){
+  if(SUPPORT_URL){
+    window.open(SUPPORT_URL,"_blank","noopener,noreferrer");
+  }else{
+    showToast("Support link has not been configured yet");
+    loadAdminSettings();
+  }
+}
+
+const PROMO_IMAGE_URL="";
+
+const THEME_KEY="statusmint_theme_v1";
+const DEPOSIT_KEY="statusmint_deposit_balance_v1";
+const TOTAL_BALANCE_KEY="statusmint_total_balance_v1";
+const SALES_BALANCE_KEY="statusmint_referral_earnings_v1";
+const REFERRAL_STATS_KEY="statusmint_referral_stats_v1";
+const SESSION_KEY="statusmint_session_v1";
+const PENDING_PAYMENT_KEY="statusmint_pending_bachs_payment_v1";
+const PENDING_REGISTRATION_KEY="statusmint_pending_registration_v1";
+
+const PLAN_ORDER=["lite","pro","creator"];
+
+const $=id=>document.getElementById(id);
+const views=["membershipView","paymentView","fetchView","homeView"];
+
+let selectedAmount=null;
+let selectedPlanKey=null;
+let balanceMode="total";
+let currentView="membershipView";
+let verifyingPayment=false;
+let referralSyncing=false;
+
+function readJSON(key,fallback){
+  try{
+    return JSON.parse(localStorage.getItem(key)||JSON.stringify(fallback));
+  }catch(e){
+    return fallback;
+  }
+}
+
+function readSessionJSON(key,fallback){
+  try{
+    return JSON.parse(sessionStorage.getItem(key)||JSON.stringify(fallback));
+  }catch(e){
+    return fallback;
+  }
+}
+
+function profile(){
+  return readJSON(PROFILE_KEY,{});
+}
+
+function pendingRegistration(){
+  return readSessionJSON(PENDING_REGISTRATION_KEY,{});
+}
+
+function activation(){
+  return readJSON(ACTIVATION_KEY,null);
+}
+
+function isActivated(){
+  const a=activation();
+
+  return !!(a&&a.active===true&&a.paymentVerified===true);
+}
+
+function money(value){
+  return "₦"+Number(value||0).toLocaleString("en-NG",{
+    minimumFractionDigits:2,
+    maximumFractionDigits:2
+  });
+}
+
+function getUsername(){
+  const p=profile();
+
+  return String(p.username||p.userName||p.fullName||"member")
+    .trim().replace(/^@/,"").replace(/\s+/g,"");
+}
+
+function getRealUsername(){
+  const p=profile();
+  const r=pendingRegistration();
+
+  return String(p.username||p.userName||r.username||"")
+    .trim().replace(/^@/,"").replace(/\s+/g,"");
+}
+
+function getReferralUsername(){
+  const params=new URLSearchParams(window.location.search);
+  let ref=normalizeReferrer(params.get("ref"));
+
+  if(validReferrer(ref)){
+    localStorage.setItem(REFERRER_KEY,ref);
+    return ref;
+  }
+
+  ref=normalizeReferrer(localStorage.getItem(REFERRER_KEY));
+  return validReferrer(ref)?ref:"";
+}
+
+function showToast(message){
+  const toast=$("toast");
+
+  toast.textContent=message;
+  toast.classList.add("show");
+
+  clearTimeout(showToast.timer);
+
+  showToast.timer=setTimeout(()=>{
+    toast.classList.remove("show");
+  },1900);
+}
+
+function setView(id){
+  if(!$(id))return;
+
+  currentView=id;
+
+  views.forEach(view=>{
+    if($(view)){
+      $(view).classList.toggle("page-hidden",view!==id);
+    }
+  });
+
+  window.scrollTo({top:0,behavior:"smooth"});
+
+  if(window.StatusMintFooterSetActive){
+    window.StatusMintFooterSetActive(id);
+  }
+}
+
+function applyTheme(theme){
+  document.documentElement.dataset.theme=theme;
+  localStorage.setItem(THEME_KEY,theme);
+
+  $("themeIcon").innerHTML=theme==="dark"
+    ?'<circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l-1.42-1.42m11.3-11.3 1.42-1.42" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'
+    :'<path d="M20.2 15.2A8.5 8.5 0 0 1 8.8 3.8 8.6 8.6 0 1 0 20.2 15.2Z" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>';
+
+  $("themeToggle").setAttribute(
+    "aria-label",
+    theme==="dark"?"Switch to light theme":"Switch to dark theme"
+  );
+
+  const themeMeta=document.querySelector('meta[name="theme-color"]');
+
+  if(themeMeta){
+    themeMeta.content=theme==="dark"?"#171717":"#F6F4F1";
+  }
+}
+
+function getSalesBalance(){
+  return Number(localStorage.getItem(SALES_BALANCE_KEY)||0);
+}
+
+function getTotalBalance(){
+  const saved=localStorage.getItem(TOTAL_BALANCE_KEY);
+
+  if(saved!==null)return Number(saved||0);
+
+  return Number(localStorage.getItem(DEPOSIT_KEY)||0);
+}
+
+function renderBalance(){
+  const total=getTotalBalance();
+  const sales=getSalesBalance();
+  const value=balanceMode==="sales"?sales:total;
+
+  $("homeBalance").textContent=money(value);
+  $("balanceTypeLabel").textContent=balanceMode==="sales"?"Sales Balance":"Total Balance";
+
+  $("balanceSubtitle").textContent=balanceMode==="sales"
+    ?"Your referral and sales earnings"
+    :"Your available platform balance";
+
+  document.querySelectorAll("[data-balance]").forEach(btn=>{
+    btn.classList.toggle("active",btn.dataset.balance===balanceMode);
+  });
+}
+
+function getPlanKey(plan){
+  const normalized=String(plan||"").toLowerCase();
+
+  if(normalized.includes("creator"))return "creator";
+  if(normalized.includes("pro"))return "pro";
+
+  return "lite";
+}
+
+function renderMembership(){
+  const a=activation()||{};
+  const p=profile();
+
+  const plan=a.plan||"Mint Lite";
+  const planKey=getPlanKey(plan);
+
+  $("homePlanName").textContent=plan;
+  $("membershipBadge").textContent="ACTIVE";
+
+  $("walletUsername").textContent=(
+    p.username?p.username:"@"+(p.fullName||"STATUSMINT MEMBER")
+  ).toUpperCase();
+
+  const canUpgrade=planKey!=="creator";
+  $("upgradeButton").disabled=!canUpgrade;
+
+  $("upgradeButton").title=
+    planKey==="lite"?"Upgrade to Mint Pro":
+    planKey==="pro"?"Upgrade to Mint Creator":
+    "You are already on the highest plan";
+
+  $("upgradeButton").innerHTML=canUpgrade
+    ?'<svg viewBox="0 0 24 24" fill="none"><path d="m12 3 2.3 5 5.5.8-4 3.9.9 5.5-4.7-2.6-4.7 2.6.9-5.5-4-3.9 5.5-.8L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M7 21h10" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Upgrade'
+    :'<svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Highest plan';
+}
+
+function refreshDrawer(){
+  const p=profile();
+  const a=activation()||{};
+
+  $("drawerUsername").textContent=
+    p.username?"@"+p.username:(p.fullName||"STATUSMINT MEMBER");
+
+  $("drawerPlan").textContent=a.plan||"Membership";
+}
+
+function buildReferralLink(){
+  const username=getUsername();
+  const base=window.location.origin+"/index.html";
+  const url=base+"?ref="+encodeURIComponent(username);
+
+  $("referralUrl").textContent=url;
+  $("referralUrl").title=url;
+
+  return url;
+}
+
+function renderReferralOverview(){
+  const stats=readJSON(REFERRAL_STATS_KEY,{});
+  const referrals=Array.isArray(stats.referrals)?stats.referrals:[];
+
+  const activatedFromList=referrals.filter(r=>
+    r&&(r.active===true||r.activated===true||r.status==="active"||r.status==="activated")
+  ).length;
+
+  const joined=Number(stats.activatedFriends??stats.friendsJoined??activatedFromList);
+  const pending=Number(stats.pending??0);
+  const earnings=Number(stats.totalEarnings??getSalesBalance());
+  const today=Number(stats.todayEarnings??0);
+
+  $("overviewEarnings").textContent=money(earnings);
+  $("todayEarnings").textContent="+"+money(today);
+  $("friendsJoined").textContent=String(joined);
+  $("qualifiedReferrals").textContent=String(Number(stats.qualified??joined));
+  $("pendingReferrals").textContent=String(pending);
+}
+
+/* REFERRAL DATA */
+async function syncReferralData(){
+  if(referralSyncing)return;
+
+  const username=getRealUsername();
+  let token=localStorage.getItem(SESSION_KEY);
+
+  if(!token){
+    token=sessionStorage.getItem(SESSION_KEY);
+
+    if(token){
+      localStorage.setItem(SESSION_KEY,token);
+    }
+  }
+
+  if(!username||!isActivated())return;
+
+  if(!token){
+    console.warn("STATUSMINT referral sync: Session token missing.");
+    return;
+  }
+
+  referralSyncing=true;
+
+  try{
+    const response=await fetch("/api/paystack?action=referrals",{
+      method:"GET",
+      credentials:"include",
+      headers:{
+        "Accept":"application/json",
+        "Authorization":"Bearer "+token
+      }
+    });
+
+    const result=await response.json().catch(()=>({}));
+
+    if(!response.ok||result.success!==true){
+      throw new Error(result.message||"Referral sync failed");
+    }
+
+    const sales=Number(result.salesBalance??result.sales??0);
+    const stats=result.stats||result.referralStats||{};
+
+    localStorage.setItem(SALES_BALANCE_KEY,String(sales));
+
+    localStorage.setItem(
+      REFERRAL_STATS_KEY,
+      JSON.stringify({
+        ...stats,
+        totalEarnings:Number(stats.totalEarnings??sales),
+        activatedFriends:Number(stats.activatedFriends??stats.friendsJoined??0),
+        friendsJoined:Number(stats.friendsJoined??stats.activatedFriends??0),
+        referrals:Array.isArray(stats.referrals)?stats.referrals:[]
+      })
+    );
+
+    renderBalance();
+    renderReferralOverview();
+
+    window.dispatchEvent(new CustomEvent("statusmint:referral-updated"));
+
+  }catch(error){
+    console.warn("STATUSMINT referral sync:",error.message);
+  }finally{
+    referralSyncing=false;
+  }
+}
+
+function renderHome(){
+  renderMembership();
+  renderBalance();
+  buildReferralLink();
+  renderReferralOverview();
+
+  refreshDrawer();
+
+  if(PROMO_IMAGE_URL){
+    $("promoBanner").style.backgroundImage="url('"+PROMO_IMAGE_URL+"')";
+    $("promoBanner").style.backgroundSize="cover";
+    $("promoBanner").style.backgroundPosition="center";
+  }
+
+  syncReferralData();
+}
+
+/* MEMBERSHIP CHECKOUT */
+function openPayment(amount,planKey){
+  selectedPlanKey=planKey||null;
+  selectedAmount=amount||null;
+
+  $("amountSelection").classList.toggle("page-hidden",!!amount);
+  $("paymentDetails").classList.toggle("page-hidden",!amount);
+
+  $("amountError").classList.remove("show");
+  $("paymentError").textContent="";
+  $("paymentError").classList.remove("show");
+
+  $("paymentAmount").textContent=amount?money(amount):"Select amount";
+
+  $("paymentPlanLabel").textContent=planKey&&PLANS[planKey]
+    ?PLANS[planKey].name.toUpperCase()+" MEMBERSHIP"
+    :"MEMBERSHIP";
+
+  document.querySelectorAll(".amount-option").forEach(button=>{
+    button.classList.toggle(
+      "selected",
+      !!planKey&&button.dataset.plan===planKey
+    );
+  });
+
+  setView("paymentView");
+}
+
+function choosePlan(plan){
+  const chosen=PLANS[plan];
+  if(!chosen)return;
+
+  setView("fetchView");
+
+  window.setTimeout(()=>{
+    openPayment(chosen.amount,plan);
+  },350);
+}
+
+function showPaymentError(message){
+  const el=$("paymentError");
+  el.textContent=message||"Unable to start payment. Please try again.";
+  el.classList.add("show");
+}
+
+function getAccountEmail(){
+  const p=profile();
+  const r=pendingRegistration();
+  const registration=readJSON("statusmint_registration_v1",{});
+
+  return String(
+    p.email||p.emailAddress||p.userEmail||
+    r.email||registration.email||""
+  ).trim().toLowerCase();
+}
+
+function setPaymentButtonLoading(loading){
+  const button=$("confirmPayment");
+  button.disabled=loading;
+  button.textContent=loading?"Connecting to Bachs…":"Continue to Bachs";
+}
+
+/* BACHS PAYMENT INITIALIZATION */
+async function startBachs(){
+  const planKey=selectedPlanKey;
+  const chosen=PLANS[planKey];
+
+  if(!chosen||!selectedAmount){
+    $("amountError").classList.add("show");
+    return;
+  }
+
+  if(Number(selectedAmount)!==Number(chosen.amount)){
+    selectedAmount=chosen.amount;
+    $("paymentAmount").textContent=money(selectedAmount);
+  }
+
+  const registration=pendingRegistration();
+  const email=getAccountEmail();
+  const username=getRealUsername();
+  const referrerUsername=getReferralUsername();
+
+  const fullName=String(
+    registration.fullName||profile().fullName||""
+  ).trim();
+
+  const phone=String(
+    registration.phone||profile().phone||""
+  ).trim();
+
+  const password=String(registration.password||"");
+
+  if(!email||!username||!fullName||!phone||!password){
+    showPaymentError(
+      "Your registration details are incomplete. Please sign up again."
+    );
+    return;
+  }
+
+  if(!/^\d{11}$/.test(phone)){
+    showPaymentError("Your registered phone number must contain 11 digits.");
+    return;
+  }
+
+  if(password.length<8){
+    showPaymentError("Your registration password is invalid. Please sign up again.");
+    return;
+  }
+
+  if(
+    referrerUsername&&
+    referrerUsername.toLowerCase()===username.toLowerCase()
+  ){
+    showPaymentError("You cannot use your own referral link.");
+    return;
+  }
+
+  setPaymentButtonLoading(true);
+  $("paymentError").classList.remove("show");
+
+  try{
+    const reference=
+      "SM-"+Date.now()+"-"+Math.random().toString(36).slice(2,10);
+
+    const response=await fetch("/api/create-payment",{
+      method:"POST",
+      credentials:"include",
+      headers:{
+        "Content-Type":"application/json",
+        "Accept":"application/json"
+      },
+      body:JSON.stringify({
+        reference,
+        plan:planKey,
+        amount:selectedAmount,
+        email,
+        name:fullName,
+        username,
+        referrerUsername:referrerUsername||""
+      })
+    });
+
+    const result=await response.json().catch(()=>({}));
+
+    if(
+      !response.ok||
+      result.success!==true||
+      !result.checkout_url||
+      !result.checkout_id||
+      !result.reference
+    ){
+      throw new Error(
+        result.message||"Bachs could not initialize this payment."
+      );
+    }
+
+    const pending={
+      checkout_id:result.checkout_id,
+      reference:result.reference,
+      plan:planKey,
+      amount:Number(result.amount||selectedAmount),
       email,
-      phone,
-      password,
-      createdAt: profile.createdAt
+      username,
+      referrerUsername,
+      createdAt:Date.now()
     };
 
-    try {
-      localStorage.setItem(
-        PROFILE_KEY,
-        JSON.stringify(profile)
+    sessionStorage.setItem(
+      PENDING_PAYMENT_KEY,
+      JSON.stringify(pending)
+    );
+
+    window.location.assign(result.checkout_url);
+
+  }catch(error){
+    showPaymentError(
+      error.message||"Payment initialization failed. Please try again."
+    );
+
+    setPaymentButtonLoading(false);
+  }
+}
+
+/* BACHS PAYMENT VERIFICATION */
+async function verifyBachsReturn(){
+  if(verifyingPayment)return;
+
+  const params=new URLSearchParams(window.location.search);
+  const checkoutId=params.get("checkout_id");
+
+  if(!checkoutId)return;
+
+  const pending=readSessionJSON(PENDING_PAYMENT_KEY,null);
+
+  if(!pending||!pending.plan||!pending.reference){
+    showToast("Payment session not found. Please contact support.");
+    return;
+  }
+
+  if(pending.checkout_id!==checkoutId){
+    showToast("Payment session mismatch. Please contact support.");
+    return;
+  }
+
+  verifyingPayment=true;
+  setView("fetchView");
+
+  const statusText=$("fetchView").querySelector("p");
+
+  if(statusText){
+    statusText.textContent="Verifying your Bachs payment…";
+  }
+
+  try{
+    const registration=pendingRegistration();
+
+    const registeredEmail=String(
+      registration.email||pending.email||getAccountEmail()
+    ).trim().toLowerCase();
+
+    const registeredUsername=String(
+      registration.username||pending.username||getRealUsername()
+    ).trim().replace(/^@/,"");
+
+    const fullName=String(
+      registration.fullName||profile().fullName||""
+    ).trim();
+
+    const phone=String(
+      registration.phone||profile().phone||""
+    ).trim();
+
+    const password=String(registration.password||"");
+
+    if(!registeredEmail||!registeredUsername||!fullName||!phone||!password){
+      throw new Error(
+        "Your registration details are missing. Please contact support."
       );
-
-      sessionStorage.setItem(
-        PENDING_REGISTRATION_KEY,
-        JSON.stringify(pendingRegistration)
-      );
-
-      showMessage(
-        signupMessage,
-        "Account details saved. Opening dashboard...",
-        "success"
-      );
-
-      setTimeout(function () {
-        window.location.assign(DASHBOARD_URL);
-      }, 500);
-
-    } catch (error) {
-      showMessage(
-        signupMessage,
-        "Unable to save account details. Please try again.",
-        "error"
-      );
-
-      signupButton.disabled = false;
-      signupButton.textContent = "Create Account";
     }
-  });
 
-  // LOGIN: SHARED API ROUTE
-  loginForm.addEventListener("submit", async function (event) {
-    event.preventDefault();
-    clearMessages();
+    const response=await fetch("/api/verify-bachs-payment",{
+      method:"POST",
+      credentials:"include",
+      headers:{
+        "Content-Type":"application/json",
+        "Accept":"application/json"
+      },
+      body:JSON.stringify({
+        checkout_id:checkoutId,
+        reference:pending.reference,
+        email:registeredEmail,
+        username:registeredUsername,
+        fullName,
+        phone,
+        password,
+        plan:pending.plan,
+        referrerUsername:pending.referrerUsername||""
+      })
+    });
 
-    const identity = document.getElementById("loginIdentity").value.trim();
-    const password = document.getElementById("loginPassword").value;
+    const result=await response.json().catch(()=>({}));
+    const user=result.user||result.data?.user||{};
 
-    loginButton.disabled = true;
-    loginButton.textContent = "Signing in...";
+    const verified=
+      response.ok&&
+      result.success===true&&
+      result.activated===true&&
+      !!result.token&&
+      user.activated===true;
 
-    try {
-      const response = await fetch(LOGIN_API, {
-        method: "POST",
-        credentials: "include",
-        headers: {
-          "Content-Type": "application/json",
-          "Accept": "application/json"
-        },
-        body: JSON.stringify({
-          action: "login",
-          identity,
-          password
-        })
-      });
-
-      const result = await response.json();
-
-      if (!response.ok || !result.success || !result.token) {
-        throw new Error(
-          result.message || "Invalid login details."
-        );
-      }
-
-      const user = result.user;
-
-      if (!user || user.activated !== true) {
-        throw new Error("Your account is not activated.");
-      }
-
-      /* SAVE SESSION */
-      localStorage.setItem(SESSION_KEY, result.token);
-
-      /* RESTORE ACCOUNT PROFILE */
-      localStorage.setItem(PROFILE_KEY, JSON.stringify({
-        id: user.id,
-        fullName: user.fullName || "",
-        username: user.username || "",
-        email: user.email || "",
-        phone: user.phone || ""
-      }));
-
-      /* RESTORE ACTIVATION */
-      localStorage.setItem("statusmint_activation_v1", JSON.stringify({
-        active: true,
-        paymentVerified: true,
-        plan: user.plan || "Mint Lite",
-        amount: Number(user.amount || 0),
-        activatedAt: user.activatedAt || new Date().toISOString()
-      }));
-
-      /* REQUEST ONE-TIME BALANCE SYNC ON DASHBOARD */
-      localStorage.setItem(
-        "statusmint_login_balance_sync_v1",
-        "1"
+    if(!verified){
+      throw new Error(
+        result.message||
+        "Payment could not be verified. Your membership has not been activated."
       );
-
-      window.location.assign(DASHBOARD_URL);
-
-    } catch (error) {
-      showMessage(
-        loginMessage,
-        error.message || "Unable to login. Please try again.",
-        "error"
-      );
-
-      loginButton.disabled = false;
-      loginButton.textContent = "Login to Account";
     }
+
+    /* SAVE SESSION TOKEN */
+    localStorage.setItem(SESSION_KEY,result.token);
+    sessionStorage.removeItem(SESSION_KEY);
+
+    /* SAVE ACTIVATED PROFILE */
+    localStorage.setItem(
+      PROFILE_KEY,
+      JSON.stringify({
+        id:user.id,
+        fullName:user.fullName||fullName,
+        username:user.username||registeredUsername,
+        email:user.email||registeredEmail,
+        phone:user.phone||phone
+      })
+    );
+
+    const planName=user.plan||PLANS[pending.plan]?.name||"Membership";
+
+    const amount=Number(
+      user.amount||pending.amount||PLANS[pending.plan]?.amount||0
+    );
+
+    /* SAVE ACTIVATION */
+    localStorage.setItem(
+      ACTIVATION_KEY,
+      JSON.stringify({
+        active:true,
+        paymentVerified:true,
+        plan:planName,
+        amount,
+        paymentReference:pending.reference,
+        activatedAt:user.activatedAt||new Date().toISOString()
+      })
+    );
+
+    /* CLEAR TEMPORARY REGISTRATION DATA AFTER SUCCESS */
+    sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+    sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
+
+    window.history.replaceState(
+      {},
+      document.title,
+      window.location.pathname
+    );
+
+    renderHome();
+    setView("homeView");
+
+    window.dispatchEvent(
+      new CustomEvent("statusmint:activated",{
+        detail:{
+          plan:planName,
+          amount,
+          reference:pending.reference
+        }
+      })
+    );
+
+    await syncReferralData();
+
+    showToast("Your account is activated");
+
+  }catch(error){
+    setView("membershipView");
+
+    showToast(
+      error.message||"Payment verification failed. Please try again."
+    );
+
+  }finally{
+    verifyingPayment=false;
+  }
+}
+
+/* PAGE NAVIGATION */
+function navigate(target){
+  if(!isActivated()){
+    setView("membershipView");
+    return;
+  }
+
+  const destinations={
+    home:"./dashboard.html",
+    status:"./status.html",
+    profile:"./profile.html",
+    withdraw:"./withdraw.html"
+  };
+
+  if(destinations[target]){
+    window.location.assign(destinations[target]);
+    return;
+  }
+
+  if(target==="promote"){
+    $("referralOverview").scrollIntoView({behavior:"smooth",block:"start"});
+  }
+}
+
+/* DRAWER OPEN/CLOSE */
+function openDrawer(){
+  refreshDrawer();
+  $("drawerBackdrop").classList.add("open");
+  $("drawerBackdrop").setAttribute("aria-hidden","false");
+  document.body.classList.add("drawer-open");
+  $("menuToggle").setAttribute("aria-expanded","true");
+}
+
+function closeDrawer(){
+  $("drawerBackdrop").classList.remove("open");
+  $("drawerBackdrop").setAttribute("aria-hidden","true");
+  document.body.classList.remove("drawer-open");
+  $("menuToggle").setAttribute("aria-expanded","false");
+}
+
+$("menuToggle").addEventListener("click",openDrawer);
+$("drawerClose").addEventListener("click",closeDrawer);
+
+$("drawerBackdrop").addEventListener("click",event=>{
+  if(event.target===$("drawerBackdrop"))closeDrawer();
+});
+
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape")closeDrawer();
+});
+
+/* THEME */
+$("themeToggle").addEventListener("click",()=>{
+  applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark");
+});
+
+/* DRAWER NAVIGATION */
+document.querySelectorAll("[data-drawer-route]").forEach(button=>{
+  button.addEventListener("click",()=>{
+    const target=button.dataset.drawerRoute;
+    closeDrawer();
+    navigate(target);
   });
+});
 
-  const requestedMode = new URLSearchParams(
-    window.location.search
-  ).get("mode");
+$("needHelpButton").addEventListener("click",()=>{
+  closeDrawer();
+  openSupport();
+});
 
-  switchMode(requestedMode === "login" ? "login" : "signup");
+/* LOGOUT */
+$("logoutButton").addEventListener("click",async()=>{
+  const button=$("logoutButton");
+  button.disabled=true;
 
-  document.getElementById("year").textContent =
-    new Date().getFullYear();
+  let token=localStorage.getItem(SESSION_KEY);
+
+  if(!token){
+    token=sessionStorage.getItem(SESSION_KEY);
+  }
+
+  try{
+    await fetch("/api/logout",{
+      method:"POST",
+      credentials:"include",
+      headers:{
+        "Content-Type":"application/json",
+        ...(token?{"Authorization":"Bearer "+token}:{})
+      },
+      body:JSON.stringify({})
+    });
+  }catch(error){}
+
+  localStorage.removeItem(SESSION_KEY);
+  sessionStorage.removeItem(SESSION_KEY);
+
+  sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
+  sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+
+  closeDrawer();
+  window.location.assign("/?mode=login");
+});
+
+/* CHECKOUT */
+document.querySelectorAll("[data-plan]").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    choosePlan(btn.dataset.plan);
+  });
+});
+
+$("paymentBack").addEventListener("click",()=>{
+  setView(isActivated()?"homeView":"membershipView");
+});
+
+document.querySelectorAll(".amount-option").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    const plan=btn.dataset.plan;
+    const chosen=PLANS[plan];
+
+    if(!chosen)return;
+
+    selectedPlanKey=plan;
+    selectedAmount=chosen.amount;
+
+    document.querySelectorAll(".amount-option").forEach(option=>{
+      option.classList.toggle("selected",option===btn);
+    });
+
+    $("paymentAmount").textContent=money(selectedAmount);
+    $("paymentPlanLabel").textContent=
+      chosen.name.toUpperCase()+" MEMBERSHIP";
+
+    $("amountError").classList.remove("show");
+  });
+});
+
+$("generateDetails").addEventListener("click",()=>{
+  if(!selectedPlanKey||!selectedAmount){
+    $("amountError").classList.add("show");
+    return;
+  }
+
+  $("amountSelection").classList.add("page-hidden");
+  $("paymentDetails").classList.remove("page-hidden");
+  $("paymentError").classList.remove("show");
+});
+
+document.querySelectorAll("[data-copy]").forEach(btn=>{
+  btn.addEventListener("click",async()=>{
+    const value=$(btn.dataset.copy).textContent.trim();
+
+    try{
+      await navigator.clipboard.writeText(value);
+    }catch(e){
+      const temp=document.createElement("textarea");
+      temp.value=value;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand("copy");
+      temp.remove();
+    }
+
+    btn.innerHTML='<svg viewBox="0 0 24 24" fill="none"><path d="m5 12 4 4L19 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Copied';
+
+    setTimeout(()=>{
+      btn.innerHTML='<svg viewBox="0 0 24 24" fill="none"><rect x="8" y="8" width="12" height="13" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Copy';
+    },1300);
+  });
+});
+
+$("confirmPayment").addEventListener("click",startBachs);
+
+/* HOME INTERACTIONS */
+document.querySelectorAll("[data-balance]").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    balanceMode=btn.dataset.balance;
+    renderBalance();
+  });
+});
+
+$("withdrawButton").addEventListener("click",()=>{
+  navigate("withdraw");
+});
+
+$("upgradeButton").addEventListener("click",()=>{
+  if($("upgradeButton").disabled)return;
+
+  const currentKey=getPlanKey(activation()?.plan);
+  const currentIndex=PLAN_ORDER.indexOf(currentKey);
+  const nextPlan=PLAN_ORDER[currentIndex+1];
+
+  if(nextPlan)choosePlan(nextPlan);
+});
+
+$("statusShortcut").addEventListener("click",()=>{
+  navigate("status");
+});
+
+$("promoteShortcut").addEventListener("click",()=>{
+  navigate("promote");
+});
+
+$("supportShortcut").addEventListener("click",openSupport);
+
+$("copyReferral").addEventListener("click",async()=>{
+  const url=buildReferralLink();
+
+  try{
+    await navigator.clipboard.writeText(url);
+  }catch(e){
+    const temp=document.createElement("textarea");
+    temp.value=url;
+    document.body.appendChild(temp);
+    temp.select();
+    document.execCommand("copy");
+    temp.remove();
+  }
+
+  showToast("Referral link copied");
+});
+
+/* FOOTER NAVIGATION */
+window.addEventListener("statusmint:navigate",event=>{
+  const target=event.detail&&event.detail.target;
+
+  if(["home","status","profile","withdraw","promote"].includes(target)){
+    navigate(target);
+  }
+});
+
+window.addEventListener("statusmint:balance-updated",renderBalance);
+
+window.addEventListener("statusmint:referral-updated",()=>{
+  renderReferralOverview();
+  renderBalance();
+});
+
+window.addEventListener("storage",event=>{
+  if([TOTAL_BALANCE_KEY,DEPOSIT_KEY,SALES_BALANCE_KEY].includes(event.key)){
+    renderBalance();
+  }
+
+  if(event.key===REFERRAL_STATS_KEY){
+    renderReferralOverview();
+  }
+
+  if(event.key===ACTIVATION_KEY&&isActivated()){
+    renderHome();
+    setView("homeView");
+  }
+
+  if(event.key===SUPPORT_URL_KEY){
+    SUPPORT_URL=event.newValue||"";
+  }
+});
+
+/* INITIALISE */
+const savedTheme=localStorage.getItem(THEME_KEY);
+
+applyTheme(savedTheme==="dark"?"dark":"light");
+
+renderPackagePrices();
+loadAdminSettings();
+
+if(isActivated()){
+  renderHome();
+  setView("homeView");
+}else{
+  setView("membershipView");
+}
+
+verifyBachsReturn();
+
+window.StatusMintNavigate=navigate;
+window.StatusMintRefreshHome=renderHome;
+window.StatusMintSyncReferrals=syncReferralData;
+
+window.StatusMintSetBalances=function(data){
+  if(!data)return;
+
+  if(data.total!==undefined){
+    localStorage.setItem(TOTAL_BALANCE_KEY,String(Number(data.total)||0));
+  }
+
+  if(data.sales!==undefined){
+    localStorage.setItem(SALES_BALANCE_KEY,String(Number(data.sales)||0));
+  }
+
+  renderBalance();
+};
+
+window.StatusMintSetReferralStats=function(data){
+  if(!data)return;
+
+  localStorage.setItem(REFERRAL_STATS_KEY,JSON.stringify(data));
+
+  if(data.totalEarnings!==undefined){
+    localStorage.setItem(SALES_BALANCE_KEY,String(Number(data.totalEarnings)||0));
+  }
+
+  renderReferralOverview();
+  renderBalance();
+};
 
 })();
 </script>
