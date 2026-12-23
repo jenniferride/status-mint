@@ -3,7 +3,7 @@ const crypto = require("crypto");
 const { promisify } = require("util");
 const { Bachs } = require("@bachs/sdk");
 
-const { saveActivatedUser } = require("../lib/github/storage");
+const { saveActivatedUser } = require("../lib/api-handlers/github/storage");
 const { readSettings } = require("../lib/api-handlers/admin-settings");
 
 const scrypt = promisify(crypto.scrypt);
