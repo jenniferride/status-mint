@@ -1,4 +1,3 @@
-
 const {
   webhooks,
   BachsWebhookError
@@ -66,6 +65,12 @@ async function handler(req, res) {
       event: event.type,
       id: event.id
     });
+
+    // Log the complete verified event payload for integration.
+    console.log(
+      "BACHS EVENT PAYLOAD:",
+      JSON.stringify(event, null, 2)
+    );
 
     return res.status(200).json({
       success: true,
