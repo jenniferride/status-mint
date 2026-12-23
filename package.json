@@ -1,0 +1,13 @@
+
+{
+  "name": "status-mint",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bachs.io payment gateway integration",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@bachs/sdk": "latest"
+  }
+}
