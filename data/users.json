@@ -1571,7 +1571,16 @@
     "passwordSalt": "cdf6bafd4bc3abd75515e792d7f0e3aa",
     "passwordHash": "d339dd0da526ec15b106f020a460e75adc4fefb4386cf48fc9727e2db6549de8809aad99a049153b001cce47467068539b50bf62838936b902bdbbbb8f5d930f",
     "activated": true,
-    "activatedAt": "2026-12-24T17:19:49.505Z"
+    "activatedAt": "2026-12-24T17:19:49.505Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-24_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 1750,
+        "creditedAt": "2026-12-24T17:48:00.975Z"
+      }
+    ],
+    "totalBalance": 1750
   },
   {
     "id": "93e6ed75a315037145aa11536d2dbedcaf441581454d3d1507ea7b2af9a76b68",
