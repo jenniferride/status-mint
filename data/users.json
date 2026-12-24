@@ -950,17 +950,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T19:43:28.982Z"
+      },
+      {
+        "username": "emenike",
+        "email": "cynthiaemenike9@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798145099907-zpqrwzxa",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T20:45:41.923Z"
       }
     ],
-    "salesBalance": 84425,
-    "referralEarnings": 84425,
+    "salesBalance": 86350,
+    "referralEarnings": 86350,
     "referralStats": {
-      "activatedFriends": 35,
-      "friendsJoined": 35,
-      "qualified": 35,
+      "activatedFriends": 36,
+      "friendsJoined": 36,
+      "qualified": 36,
       "pending": 0,
-      "totalEarnings": 84425,
-      "todayEarnings": 84425,
+      "totalEarnings": 86350,
+      "todayEarnings": 86350,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1381,6 +1393,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T19:43:28.982Z"
+        },
+        {
+          "username": "emenike",
+          "email": "cynthiaemenike9@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798145099907-zpqrwzxa",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T20:45:41.923Z"
         }
       ]
     }
@@ -2426,5 +2450,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "21462554746d6a97fdeb356047fc958defc925d37b9958c3ae9fd3b0e7968509",
+    "fullName": "Cynthia  ifeyinwa",
+    "email": "cynthiaemenike9@gmail.com",
+    "username": "emenike",
+    "phone": "23481028940",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798145099907-zpqrwzxa",
+    "passwordSalt": "89d62bdde5425590d63b2af26e0291f0",
+    "passwordHash": "6b2cd59dee4a8eca309463e271dcec85203c39778613eacdfa8e0fa1a3ddb580763b1190dc4b29c2c43fb3ad9f8dbbb046614125b6b0685e9f8132cbd6d9ac4a",
+    "activated": true,
+    "activatedAt": "2026-12-24T20:45:41.923Z"
   }
 ]
