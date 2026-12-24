@@ -1034,17 +1034,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T21:36:58.792Z"
+      },
+      {
+        "username": "patience",
+        "email": "ogechukwuigwilo78@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798149410990-r8zatawd",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T22:12:07.796Z"
       }
     ],
-    "salesBalance": 100100,
-    "referralEarnings": 100100,
+    "salesBalance": 102025,
+    "referralEarnings": 102025,
     "referralStats": {
-      "activatedFriends": 42,
-      "friendsJoined": 42,
-      "qualified": 42,
+      "activatedFriends": 43,
+      "friendsJoined": 43,
+      "qualified": 43,
       "pending": 0,
-      "totalEarnings": 100100,
-      "todayEarnings": 100100,
+      "totalEarnings": 102025,
+      "todayEarnings": 102025,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1549,6 +1561,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T21:36:58.792Z"
+        },
+        {
+          "username": "patience",
+          "email": "ogechukwuigwilo78@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798149410990-r8zatawd",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T22:12:07.796Z"
         }
       ]
     }
@@ -2833,5 +2857,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "291e9cdf64b581ab6bc16e0ba34e75c171544bc808d7d66b6a9589a1dd1db7a4",
+    "fullName": "Igwilo ogechukwu",
+    "email": "ogechukwuigwilo78@gmail.com",
+    "username": "patience",
+    "phone": "23490179250",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798149410990-r8zatawd",
+    "passwordSalt": "6e29f4bb403f019567f237d1ca0504ac",
+    "passwordHash": "e6164323a24eb8364930f071b1145fe1501bdd10e855eae740710fbf7d47830bbec2fe512dd8c5113afd9be4835d60fbf099f4c587390a5c74621c52139a2e31",
+    "activated": true,
+    "activatedAt": "2026-12-24T22:12:07.796Z"
   }
 ]
