@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798108307087-c1094d4c17",
+    "userId": "91b139768290e9ee42510d4c551aa9249adb0ceb6e9626f17209d714179f345e",
+    "username": "jennifer001",
+    "fullName": "Jennifer Jennifer",
+    "email": "buzzerupdate@gmail.com",
+    "amount": 8750,
+    "wallet": "Status Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8102466975",
+      "name": "Osuoha Chidinma Jennifer",
+      "bank": "OPay"
+    },
+    "createdAt": "2026-12-24T10:31:47.205Z",
+    "updatedAt": "2026-12-24T10:31:47.205Z"
+  },
+  {
     "id": "SMW-1797670729559-a2ea8e66ac",
     "userId": "8e1c552569eeec91e4ab5fd15534485b14c4351f3c14f3e3fcdec28ff469897d",
     "username": "Mimi",
