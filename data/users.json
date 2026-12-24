@@ -590,17 +590,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T16:59:46.659Z"
+      },
+      {
+        "username": "pretty567",
+        "email": "asamatthew498@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798131218176-k5me4qgl",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:00:25.572Z"
       }
     ],
-    "salesBalance": 13475,
-    "referralEarnings": 13475,
+    "salesBalance": 15400,
+    "referralEarnings": 15400,
     "referralStats": {
-      "activatedFriends": 5,
-      "friendsJoined": 5,
-      "qualified": 5,
+      "activatedFriends": 6,
+      "friendsJoined": 6,
+      "qualified": 6,
       "pending": 0,
-      "totalEarnings": 13475,
-      "todayEarnings": 13475,
+      "totalEarnings": 15400,
+      "todayEarnings": 15400,
       "referrals": [
         {
           "username": "jennifer001",
@@ -661,6 +673,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T16:59:46.659Z"
+        },
+        {
+          "username": "pretty567",
+          "email": "asamatthew498@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798131218176-k5me4qgl",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:00:25.572Z"
         }
       ]
     }
@@ -836,5 +860,19 @@
     "passwordHash": "ff0eb5c71b5d3e6e21135263a1df1d9f862223e589b52d3e6af9da9c239dd4f456e48c3ed919219b17339953feb82a50b2cd0069fc162b163967b8357915ff1d",
     "activated": true,
     "activatedAt": "2026-12-24T16:59:46.659Z"
+  },
+  {
+    "id": "98282eb571677564f43398b91634e5b8f7483f2b3121d40e01e45a2e2caadc22",
+    "fullName": "PRETTY NGOZI OGBONNA",
+    "email": "asamatthew498@gmail.com",
+    "username": "pretty567",
+    "phone": "08039191871",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798131218176-k5me4qgl",
+    "passwordSalt": "a65fd11df0fe01706ec1b495073d5054",
+    "passwordHash": "29131c740180d055994a20c2f45bfa030774e426a11bfa85c7fb47a34a931da316b7ce5495f0680a760f8c2f60a48fb8ffdc1d82f89c2ed4d8d9c80661f946a3",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:00:25.572Z"
   }
 ]
