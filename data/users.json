@@ -1070,17 +1070,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T22:47:01.157Z"
+      },
+      {
+        "username": "ytee001",
+        "email": "norogyang51@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798153037632-ri0tfbfw",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T22:59:18.854Z"
       }
     ],
-    "salesBalance": 109725,
-    "referralEarnings": 109725,
+    "salesBalance": 115500,
+    "referralEarnings": 115500,
     "referralStats": {
-      "activatedFriends": 45,
-      "friendsJoined": 45,
-      "qualified": 45,
+      "activatedFriends": 46,
+      "friendsJoined": 46,
+      "qualified": 46,
       "pending": 0,
-      "totalEarnings": 109725,
-      "todayEarnings": 109725,
+      "totalEarnings": 115500,
+      "todayEarnings": 115500,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1621,6 +1633,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T22:47:01.157Z"
+        },
+        {
+          "username": "ytee001",
+          "email": "norogyang51@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798153037632-ri0tfbfw",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T22:59:18.854Z"
         }
       ]
     }
@@ -3013,5 +3037,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "162d8a22a88f22a39228c4a16564a8f7c0efbf2a7d3e7508cf5319dff3bf44f5",
+    "fullName": "Noro Gyang",
+    "email": "norogyang51@gmail.com",
+    "username": "ytee001",
+    "phone": "09019388769",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798153037632-ri0tfbfw",
+    "passwordSalt": "ebc12e3fd483efcf2ddba1cee64952fa",
+    "passwordHash": "ff753241c2bbd72cd2e8074d6de73c3f96027fedd469f60aea37730af2f93f01442cf4f890e9aaace02390d54b909da290841d512435b92b0e607f7b89d8ee07",
+    "activated": true,
+    "activatedAt": "2026-12-24T22:59:18.854Z"
   }
 ]
