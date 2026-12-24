@@ -1046,17 +1046,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T22:12:07.796Z"
+      },
+      {
+        "username": "joyce",
+        "email": "joy398876@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798151928874-q3d503kc",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T22:39:54.480Z"
       }
     ],
-    "salesBalance": 102025,
-    "referralEarnings": 102025,
+    "salesBalance": 103950,
+    "referralEarnings": 103950,
     "referralStats": {
-      "activatedFriends": 43,
-      "friendsJoined": 43,
-      "qualified": 43,
+      "activatedFriends": 44,
+      "friendsJoined": 44,
+      "qualified": 44,
       "pending": 0,
-      "totalEarnings": 102025,
-      "todayEarnings": 102025,
+      "totalEarnings": 103950,
+      "todayEarnings": 103950,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1573,6 +1585,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T22:12:07.796Z"
+        },
+        {
+          "username": "joyce",
+          "email": "joy398876@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798151928874-q3d503kc",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T22:39:54.480Z"
         }
       ]
     }
@@ -2892,5 +2916,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "f605a6be0ed9d41182bc4e56aaca372d5b1f9172a548fa6403e33da78a4e702a",
+    "fullName": "Joy erim john",
+    "email": "joy398876@gmail.com",
+    "username": "joyce",
+    "phone": "08100899712",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798151928874-q3d503kc",
+    "passwordSalt": "1050d393a2fdfabfc59bdfa4d8eb0c10",
+    "passwordHash": "dd37609168783e6c10840268c0b70e2b76a37b644dd1816ab031cc60f0f521aee3126e47b96f82d3c8a05b0d16bbd0094e7b881f820548e94eefd870fc98ba03",
+    "activated": true,
+    "activatedAt": "2026-12-24T22:39:54.480Z"
   }
 ]
