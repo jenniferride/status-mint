@@ -5,6 +5,6 @@
   "supportUrl": "https://t.me/statusmintsupport",
   "statusReward": 1750,
   "withdrawalsEnabled": false,
-  "statusWalletEnabled": false,
-  "salesWalletEnabled": true
+  "statusWalletEnabled": true,
+  "salesWalletEnabled": false
 }
