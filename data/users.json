@@ -866,17 +866,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T18:01:43.532Z"
+      },
+      {
+        "username": "boss001",
+        "email": "chiemeriej498@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798135873658-v2qzuckm",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T18:16:54.151Z"
       }
     ],
-    "salesBalance": 67100,
-    "referralEarnings": 67100,
+    "salesBalance": 72875,
+    "referralEarnings": 72875,
     "referralStats": {
-      "activatedFriends": 28,
-      "friendsJoined": 28,
-      "qualified": 28,
+      "activatedFriends": 29,
+      "friendsJoined": 29,
+      "qualified": 29,
       "pending": 0,
-      "totalEarnings": 67100,
-      "todayEarnings": 67100,
+      "totalEarnings": 72875,
+      "todayEarnings": 72875,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1213,6 +1225,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T18:01:43.532Z"
+        },
+        {
+          "username": "boss001",
+          "email": "chiemeriej498@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798135873658-v2qzuckm",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T18:16:54.151Z"
         }
       ]
     }
@@ -2034,5 +2058,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "b8f930fd469c987ad53c19da82336a2f02f8e322f6547f287258aa6966625f7a",
+    "fullName": "Chiemerie John",
+    "email": "chiemeriej498@gmail.com",
+    "username": "boss001",
+    "phone": "07049156193",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798135873658-v2qzuckm",
+    "passwordSalt": "c0adc9e89a1f0b53db17a6ee8b550363",
+    "passwordHash": "170a044c11932a4de0da95c819ac2d2004c1c8ed1c6c97b9c5d477e3bc3fb6c6d7019f8f0ecbe59b8963d6553c2b8fd10417f26becc278c7f10bf38a253b417f",
+    "activated": true,
+    "activatedAt": "2026-12-24T18:16:54.151Z"
   }
 ]
