@@ -237,11 +237,11 @@ module.exports = async function handler(req, res) {
       });
     }
 
-    const settings = await readSettings();
+    const { settings } = await readSettings();
 
-    const currentPrice = Number(
-      settings?.[`${plan}Price`]
-    );
+const currentPrice = Number(
+  settings?.[`${plan}Price`]
+);
 
     if (!Number.isFinite(currentPrice) || currentPrice <= 0) {
       return res.status(500).json({
