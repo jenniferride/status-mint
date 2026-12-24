@@ -1106,17 +1106,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T23:27:47.444Z"
+      },
+      {
+        "username": "ellazikkly11",
+        "email": "juliusella763@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798156074880-c844t49l",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T23:49:38.878Z"
       }
     ],
-    "salesBalance": 119350,
-    "referralEarnings": 119350,
+    "salesBalance": 121275,
+    "referralEarnings": 121275,
     "referralStats": {
-      "activatedFriends": 48,
-      "friendsJoined": 48,
-      "qualified": 48,
+      "activatedFriends": 49,
+      "friendsJoined": 49,
+      "qualified": 49,
       "pending": 0,
-      "totalEarnings": 119350,
-      "todayEarnings": 3850,
+      "totalEarnings": 121275,
+      "todayEarnings": 5775,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1693,6 +1705,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T23:27:47.444Z"
+        },
+        {
+          "username": "ellazikkly11",
+          "email": "juliusella763@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798156074880-c844t49l",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T23:49:38.878Z"
         }
       ]
     }
@@ -3319,5 +3343,19 @@
     "passwordHash": "7019b6d7e7b1d893b8674e6b19eed332dc267c7bcdc3853cc4cb6d076ff4285d1fc89bf6960d76bd29cb611f0f9ff810fcf62d190cd432b81840662e21f9f7cd",
     "activated": true,
     "activatedAt": "2026-12-24T23:27:47.444Z"
+  },
+  {
+    "id": "63c34bd296c76563ddab6d9acee2761da5905f9bc82a61d3d2c453d535355bc6",
+    "fullName": "Emmanuella Julius",
+    "email": "juliusella763@gmail.com",
+    "username": "ellazikkly11",
+    "phone": "09114210248",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798156074880-c844t49l",
+    "passwordSalt": "bf2d87c0fbf9c2883e5d1fe54bef259f",
+    "passwordHash": "52ce420ded66c298ba571582a4b8ce6e5d86b25f40faf13434f41fc0fed2899f92144aa91b16870c6bf1f17cfceb6377cf33c469870f75ca98dcd99d277f4fd4",
+    "activated": true,
+    "activatedAt": "2026-12-24T23:49:38.878Z"
   }
 ]
