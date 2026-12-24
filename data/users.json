@@ -1022,17 +1022,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T21:36:51.800Z"
+      },
+      {
+        "username": "christabel",
+        "email": "ebiotuchiemelie@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798147503949-f8u0jpip",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T21:36:58.792Z"
       }
     ],
-    "salesBalance": 98175,
-    "referralEarnings": 98175,
+    "salesBalance": 100100,
+    "referralEarnings": 100100,
     "referralStats": {
-      "activatedFriends": 41,
-      "friendsJoined": 41,
-      "qualified": 41,
+      "activatedFriends": 42,
+      "friendsJoined": 42,
+      "qualified": 42,
       "pending": 0,
-      "totalEarnings": 98175,
-      "todayEarnings": 98175,
+      "totalEarnings": 100100,
+      "todayEarnings": 100100,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1525,6 +1537,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T21:36:51.800Z"
+        },
+        {
+          "username": "christabel",
+          "email": "ebiotuchiemelie@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798147503949-f8u0jpip",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T21:36:58.792Z"
         }
       ]
     }
@@ -2732,5 +2756,19 @@
     "passwordHash": "c917655b2f3ce04dd879e950ee9edd01557c02a6695837b2f0b554f45e0213da7ec1db344a74b1cc6367244816976c5924d8b760403829836f0963940e9dcda3",
     "activated": true,
     "activatedAt": "2026-12-24T21:36:51.800Z"
+  },
+  {
+    "id": "19fcec1f92bce61802ce20f89feb829bbfe8a78e309c48a0bd7c1e8600981f13",
+    "fullName": "Ebiotu chiemelie christabel",
+    "email": "ebiotuchiemelie@gmail.com",
+    "username": "christabel",
+    "phone": "08144839516",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798147503949-f8u0jpip",
+    "passwordSalt": "88a6ee75da0bc041969c1b2ba765d3e9",
+    "passwordHash": "f6fe51a93b9ff1f6ff77f063f3f2d38fd0979cca3b7fdb9c2edc01d986a5a9596eaa196576dbef6b998e1064f797554c9107a48614ca9c68ddc9c9449d147fdb",
+    "activated": true,
+    "activatedAt": "2026-12-24T21:36:58.792Z"
   }
 ]
