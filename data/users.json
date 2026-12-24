@@ -626,17 +626,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:09:46.475Z"
+      },
+      {
+        "username": "akpan145",
+        "email": "akpan145.com@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798132268245-jthho76c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:12:30.342Z"
       }
     ],
-    "salesBalance": 20350,
-    "referralEarnings": 20350,
+    "salesBalance": 22275,
+    "referralEarnings": 22275,
     "referralStats": {
-      "activatedFriends": 8,
-      "friendsJoined": 8,
-      "qualified": 8,
+      "activatedFriends": 9,
+      "friendsJoined": 9,
+      "qualified": 9,
       "pending": 0,
-      "totalEarnings": 20350,
-      "todayEarnings": 20350,
+      "totalEarnings": 22275,
+      "todayEarnings": 22275,
       "referrals": [
         {
           "username": "jennifer001",
@@ -733,6 +745,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:09:46.475Z"
+        },
+        {
+          "username": "akpan145",
+          "email": "akpan145.com@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798132268245-jthho76c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:12:30.342Z"
         }
       ]
     }
@@ -965,5 +989,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "ada4c5ccd8813189f5a73c37675b8b5ae00aee487fc5951110f08fc878de94bb",
+    "fullName": "Blessing Isong",
+    "email": "akpan145.com@gmail.com",
+    "username": "akpan145",
+    "phone": "08144088899",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798132268245-jthho76c",
+    "passwordSalt": "4d81ba0cfe28a2ccb264d94543795ae1",
+    "passwordHash": "238d82573111ab14649a3f643ab7eed28e2080695f4c3c8ab7b373afab730743a3d22636133358f1f699a683c89ef3aaed2da7f06657943103bfca0360367e64",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:12:30.342Z"
   }
 ]
