@@ -638,17 +638,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:12:30.342Z"
+      },
+      {
+        "username": "aramide",
+        "email": "ayanfeoladipupo4@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798132358886-wk3ehrih",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:15:19.767Z"
       }
     ],
-    "salesBalance": 22275,
-    "referralEarnings": 22275,
+    "salesBalance": 24200,
+    "referralEarnings": 24200,
     "referralStats": {
-      "activatedFriends": 9,
-      "friendsJoined": 9,
-      "qualified": 9,
+      "activatedFriends": 10,
+      "friendsJoined": 10,
+      "qualified": 10,
       "pending": 0,
-      "totalEarnings": 22275,
-      "todayEarnings": 22275,
+      "totalEarnings": 24200,
+      "todayEarnings": 24200,
       "referrals": [
         {
           "username": "jennifer001",
@@ -757,6 +769,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:12:30.342Z"
+        },
+        {
+          "username": "aramide",
+          "email": "ayanfeoladipupo4@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798132358886-wk3ehrih",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:15:19.767Z"
         }
       ]
     }
@@ -1003,5 +1027,19 @@
     "passwordHash": "238d82573111ab14649a3f643ab7eed28e2080695f4c3c8ab7b373afab730743a3d22636133358f1f699a683c89ef3aaed2da7f06657943103bfca0360367e64",
     "activated": true,
     "activatedAt": "2026-12-24T17:12:30.342Z"
+  },
+  {
+    "id": "0f28e810a07a54a2cb6052577626c371ce00a94241a2563e5092a6a7e330bbcc",
+    "fullName": "Tifemide Sanusi",
+    "email": "ayanfeoladipupo4@gmail.com",
+    "username": "aramide",
+    "phone": "09055583187",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798132358886-wk3ehrih",
+    "passwordSalt": "4b7829eb835c65d71a1b432dda42e336",
+    "passwordHash": "1ad27da127b64f6f3eac1e5b9b723526f7d2884b5919486954ff7ac0ef203666b1a320195bc01eb5cca7b14914fba3040d05b70fbe5f4c49f34a7007998be0be",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:15:19.767Z"
   }
 ]
