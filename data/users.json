@@ -806,17 +806,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:44:26.057Z"
+      },
+      {
+        "username": "esther",
+        "email": "echimuanya06@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798133818477-jez5fqto",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:45:21.862Z"
       }
     ],
-    "salesBalance": 53625,
-    "referralEarnings": 53625,
+    "salesBalance": 55550,
+    "referralEarnings": 55550,
     "referralStats": {
-      "activatedFriends": 23,
-      "friendsJoined": 23,
-      "qualified": 23,
+      "activatedFriends": 24,
+      "friendsJoined": 24,
+      "qualified": 24,
       "pending": 0,
-      "totalEarnings": 53625,
-      "todayEarnings": 53625,
+      "totalEarnings": 55550,
+      "todayEarnings": 55550,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1093,6 +1105,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:44:26.057Z"
+        },
+        {
+          "username": "esther",
+          "email": "echimuanya06@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798133818477-jez5fqto",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:45:21.862Z"
         }
       ]
     }
@@ -1646,5 +1670,19 @@
     "passwordHash": "e8c130643843fc30c7ab8b84be458b39ca2f61a22a34b7e34052a7c83b123a4a0c3b505226c0b608a7119466d43b5f5d8e1b9cc4bfdc8a154809d392aba7e63e",
     "activated": true,
     "activatedAt": "2026-12-24T17:44:26.057Z"
+  },
+  {
+    "id": "3cfa4b219e2136f53b85a6467f94c52febf9b3aaa8113070fa7dd562dd7c80b9",
+    "fullName": "Mbaeri chimuanya Esther",
+    "email": "echimuanya06@gmail.com",
+    "username": "esther",
+    "phone": "07073518814",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798133818477-jez5fqto",
+    "passwordSalt": "94553c55a7ad016ad17cb20e24bb1af7",
+    "passwordHash": "ff6597182b2c28fa3a27fd1b6da0d72174e788ee0c0d010bfba2db8cb527b882f86339b3a97e193d47260c993a75907f7ac2704da8e432a374263dcf854727a4",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:45:21.862Z"
   }
 ]
