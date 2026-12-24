@@ -914,17 +914,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T19:19:23.638Z"
+      },
+      {
+        "username": "beauty001",
+        "email": "beautyimhs2024@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798140844608-rk7z8suk",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T19:36:18.155Z"
       }
     ],
-    "salesBalance": 78650,
-    "referralEarnings": 78650,
+    "salesBalance": 80575,
+    "referralEarnings": 80575,
     "referralStats": {
-      "activatedFriends": 32,
-      "friendsJoined": 32,
-      "qualified": 32,
+      "activatedFriends": 33,
+      "friendsJoined": 33,
+      "qualified": 33,
       "pending": 0,
-      "totalEarnings": 78650,
-      "todayEarnings": 78650,
+      "totalEarnings": 80575,
+      "todayEarnings": 80575,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1309,6 +1321,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T19:19:23.638Z"
+        },
+        {
+          "username": "beauty001",
+          "email": "beautyimhs2024@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798140844608-rk7z8suk",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T19:36:18.155Z"
         }
       ]
     }
@@ -2240,5 +2264,19 @@
     "passwordHash": "ba64c4415e607e9b083e0bb5df103a068aabf75907b07c0e6d9f3c7689bb1c88bff445fb99bf7e5cf57fc16e3ee6a79a85c2d5b29c9c827a20fdb2ffe8f1ffed",
     "activated": true,
     "activatedAt": "2026-12-24T19:19:23.638Z"
+  },
+  {
+    "id": "6818d3889271f21653a16e4ef61808037c3b52f0ff8321f809beff7cc0fcdbb8",
+    "fullName": "Beauty bosede",
+    "email": "beautyimhs2024@gmail.com",
+    "username": "beauty001",
+    "phone": "09019208054",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798140844608-rk7z8suk",
+    "passwordSalt": "d11dc742c573c757dbce410b1c265483",
+    "passwordHash": "0ea4a04c0e4b5534f71fb7bc15709a9aa69f9af2b4ab6ca124bea385ad9a4597d698f2cfd5a8c92346ac6c968c0cecc5b21672f22c99a6bde5449a396fad0bb8",
+    "activated": true,
+    "activatedAt": "2026-12-24T19:36:18.155Z"
   }
 ]
