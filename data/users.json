@@ -2165,9 +2165,15 @@
         "brandId": "b-milo",
         "amount": 1750,
         "creditedAt": "2026-12-24T19:08:01.967Z"
+      },
+      {
+        "transactionId": "2026-12-24_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 1750,
+        "creditedAt": "2026-12-24T22:14:38.964Z"
       }
     ],
-    "totalBalance": 5250
+    "totalBalance": 7000
   },
   {
     "id": "ce0d77f82cbebb09c384e28989e55f76b14c1e2faeaf1203d644202a8beaa2fb",
