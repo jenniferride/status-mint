@@ -1058,17 +1058,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T22:39:54.480Z"
+      },
+      {
+        "username": "onuorah001",
+        "email": "eonuorah254@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798152237559-e8r4n4jp",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T22:47:01.157Z"
       }
     ],
-    "salesBalance": 103950,
-    "referralEarnings": 103950,
+    "salesBalance": 109725,
+    "referralEarnings": 109725,
     "referralStats": {
-      "activatedFriends": 44,
-      "friendsJoined": 44,
-      "qualified": 44,
+      "activatedFriends": 45,
+      "friendsJoined": 45,
+      "qualified": 45,
       "pending": 0,
-      "totalEarnings": 103950,
-      "todayEarnings": 103950,
+      "totalEarnings": 109725,
+      "todayEarnings": 109725,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1597,6 +1609,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T22:39:54.480Z"
+        },
+        {
+          "username": "onuorah001",
+          "email": "eonuorah254@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798152237559-e8r4n4jp",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T22:47:01.157Z"
         }
       ]
     }
@@ -2930,5 +2954,19 @@
     "passwordHash": "dd37609168783e6c10840268c0b70e2b76a37b644dd1816ab031cc60f0f521aee3126e47b96f82d3c8a05b0d16bbd0094e7b881f820548e94eefd870fc98ba03",
     "activated": true,
     "activatedAt": "2026-12-24T22:39:54.480Z"
+  },
+  {
+    "id": "01421f32c78b6254729d0b187eb623e7b747dc748ba536ac54f63a3513bb353d",
+    "fullName": "Emmanuel Onuorah",
+    "email": "eonuorah254@gmail.com",
+    "username": "onuorah001",
+    "phone": "07039572417",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798152237559-e8r4n4jp",
+    "passwordSalt": "61dab316127005d8652df1d05b26ffc0",
+    "passwordHash": "67a241db26c065ee3ecb9cfe06368dce5542fc8ad36feefa79e5c00315d52ee334e1273a9398553391712b026e37542c7b6fd430a1d262c838b8be8a09902ec0",
+    "activated": true,
+    "activatedAt": "2026-12-24T22:47:01.157Z"
   }
 ]
