@@ -736,8 +736,14 @@
         "brandId": "b-mtnnigeria",
         "amount": 1750,
         "creditedAt": "2026-12-24T14:28:48.610Z"
+      },
+      {
+        "transactionId": "2026-12-24_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 1750,
+        "creditedAt": "2026-12-24T14:29:18.808Z"
       }
     ],
-    "totalBalance": 1750
+    "totalBalance": 3500
   }
 ]
