@@ -770,17 +770,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:33:30.945Z"
+      },
+      {
+        "username": "emmanuel",
+        "email": "seej7371@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798133270356-sztsc3in",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:33:32.383Z"
       }
     ],
-    "salesBalance": 46750,
-    "referralEarnings": 46750,
+    "salesBalance": 48675,
+    "referralEarnings": 48675,
     "referralStats": {
-      "activatedFriends": 20,
-      "friendsJoined": 20,
-      "qualified": 20,
+      "activatedFriends": 21,
+      "friendsJoined": 21,
+      "qualified": 21,
       "pending": 0,
-      "totalEarnings": 46750,
-      "todayEarnings": 46750,
+      "totalEarnings": 48675,
+      "todayEarnings": 48675,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1021,6 +1033,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:33:30.945Z"
+        },
+        {
+          "username": "emmanuel",
+          "email": "seej7371@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798133270356-sztsc3in",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:33:32.383Z"
         }
       ]
     }
@@ -1517,5 +1541,19 @@
     "passwordHash": "2575e642a85a060b35a75e05e88a436e8e0492ced1931da3b2dbadd70d31acc3250626908e7dfa23c5b85d1cd851bcb75b7bc0b1979a16e96d2b4484f5cc3e5a",
     "activated": true,
     "activatedAt": "2026-12-24T17:33:30.945Z"
+  },
+  {
+    "id": "ce0d77f82cbebb09c384e28989e55f76b14c1e2faeaf1203d644202a8beaa2fb",
+    "fullName": "Nwankwo Chukwuemeka",
+    "email": "seej7371@gmail.com",
+    "username": "emmanuel",
+    "phone": "09018291368",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798133270356-sztsc3in",
+    "passwordSalt": "f0222784ab1986e6aaa76090da2b206b",
+    "passwordHash": "589e064fc383d503a091679e6d94ec6d7a9ae0dcbe6d6c6a575549d91f2c66955304ff7424d419a6f721956b3dcc742401641ed82a9186395f5020202e1233c9",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:33:32.383Z"
   }
 ]
