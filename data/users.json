@@ -746,17 +746,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:22:04.577Z"
+      },
+      {
+        "username": "morgan",
+        "email": "kelechicynthia25@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798133225840-i2ncxw90",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:31:30.196Z"
       }
     ],
-    "salesBalance": 42900,
-    "referralEarnings": 42900,
+    "salesBalance": 44825,
+    "referralEarnings": 44825,
     "referralStats": {
-      "activatedFriends": 18,
-      "friendsJoined": 18,
-      "qualified": 18,
+      "activatedFriends": 19,
+      "friendsJoined": 19,
+      "qualified": 19,
       "pending": 0,
-      "totalEarnings": 42900,
-      "todayEarnings": 42900,
+      "totalEarnings": 44825,
+      "todayEarnings": 44825,
       "referrals": [
         {
           "username": "jennifer001",
@@ -973,6 +985,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:22:04.577Z"
+        },
+        {
+          "username": "morgan",
+          "email": "kelechicynthia25@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798133225840-i2ncxw90",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:31:30.196Z"
         }
       ]
     }
@@ -1441,5 +1465,19 @@
     "passwordHash": "25071aef51be36c7d8d0dc149e8ceeb5cd3ec18b0190304cc3a1cbb11290fe1cd2e4b81c16bc3edaf0707dff5d06cf305a0611d0c16853b060823ddc836efff8",
     "activated": true,
     "activatedAt": "2026-12-24T17:22:04.577Z"
+  },
+  {
+    "id": "dc5cb2f204e6b265aba42c0c0186c08e3c4498113d251da9c3dedf50b1afcc10",
+    "fullName": "Cynthia kelechi George",
+    "email": "kelechicynthia25@gmail.com",
+    "username": "morgan",
+    "phone": "07052074216",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798133225840-i2ncxw90",
+    "passwordSalt": "00fda1d52adc94a1b00b8f96d0dea3e5",
+    "passwordHash": "de4b7198f94dc4517c31b89014f3bbfb05c9e7e836183d27594dded38952611dc169c8f7340f7a067b975f9a584fe4cb898593d9f005da526a48badd193240e1",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:31:30.196Z"
   }
 ]
