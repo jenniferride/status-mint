@@ -674,17 +674,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:17:00.202Z"
+      },
+      {
+        "username": "ewetoegude",
+        "email": "edemavictoria80@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798131395950-svmer1md",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:17:22.664Z"
       }
     ],
-    "salesBalance": 29150,
-    "referralEarnings": 29150,
+    "salesBalance": 31075,
+    "referralEarnings": 31075,
     "referralStats": {
-      "activatedFriends": 12,
-      "friendsJoined": 12,
-      "qualified": 12,
+      "activatedFriends": 13,
+      "friendsJoined": 13,
+      "qualified": 13,
       "pending": 0,
-      "totalEarnings": 29150,
-      "todayEarnings": 29150,
+      "totalEarnings": 31075,
+      "todayEarnings": 31075,
       "referrals": [
         {
           "username": "jennifer001",
@@ -829,6 +841,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:17:00.202Z"
+        },
+        {
+          "username": "ewetoegude",
+          "email": "edemavictoria80@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798131395950-svmer1md",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:17:22.664Z"
         }
       ]
     }
@@ -1117,5 +1141,19 @@
     "passwordHash": "587f1300cc92469386676811a925e800fa69988e994dae0e0892f94b37b28a9192f436b012f94a47f2c65b3ae908f6e5d9630aaa3f5ca0b6feb3092c79fad01f",
     "activated": true,
     "activatedAt": "2026-12-24T17:17:00.202Z"
+  },
+  {
+    "id": "1267ce249afe3430e9bd66bd141bffdac06ddbf6402afdb55ce27a422b95df33",
+    "fullName": "Edema Victoria",
+    "email": "edemavictoria80@gmail.com",
+    "username": "ewetoegude",
+    "phone": "09015651704",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798131395950-svmer1md",
+    "passwordSalt": "b6df2790d69e4bace2e33b1ef6196331",
+    "passwordHash": "fdbe77795eb433ae179a889895a2a6ea9dfe4d1a48bc0c0e6caa2a42e47b5b78efcbd3cc8e3ea05c6f1efd3b76fa484275a60624a47db85121cbc91fc538d9fd",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:17:22.664Z"
   }
 ]
