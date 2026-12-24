@@ -938,17 +938,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T19:36:25.983Z"
+      },
+      {
+        "username": "lama",
+        "email": "peacelamainuwa57@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798141143774-d536ydsj",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T19:43:28.982Z"
       }
     ],
-    "salesBalance": 82500,
-    "referralEarnings": 82500,
+    "salesBalance": 84425,
+    "referralEarnings": 84425,
     "referralStats": {
-      "activatedFriends": 34,
-      "friendsJoined": 34,
-      "qualified": 34,
+      "activatedFriends": 35,
+      "friendsJoined": 35,
+      "qualified": 35,
       "pending": 0,
-      "totalEarnings": 82500,
-      "todayEarnings": 82500,
+      "totalEarnings": 84425,
+      "todayEarnings": 84425,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1357,6 +1369,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T19:36:25.983Z"
+        },
+        {
+          "username": "lama",
+          "email": "peacelamainuwa57@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798141143774-d536ydsj",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T19:43:28.982Z"
         }
       ]
     }
@@ -2361,5 +2385,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "32133705ff5866fddf81530e749b2a10432f7f65afb5b9d50f4aae6f296d984c",
+    "fullName": "Peace lama inuwa",
+    "email": "peacelamainuwa57@gmail.com",
+    "username": "lama",
+    "phone": "09021007794",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798141143774-d536ydsj",
+    "passwordSalt": "27b2d1952fb87ab5c3e1d2d536e83c11",
+    "passwordHash": "54a4c7f39c17854ea2dae92a6748dcb7f5cdd29afa8273c6f1999fe88dd2abb7bc1b4d2eddb771633ac97b6939a379973a5c9cdd03a3a1b4407b8c15847cd8e7",
+    "activated": true,
+    "activatedAt": "2026-12-24T19:43:28.982Z"
   }
 ]
