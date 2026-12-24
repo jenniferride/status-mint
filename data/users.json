@@ -998,17 +998,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T21:10:43.570Z"
+      },
+      {
+        "username": "julzworld",
+        "email": "itajuliet98@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798147422556-tsjisqcj",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T21:24:41.755Z"
       }
     ],
-    "salesBalance": 93225,
-    "referralEarnings": 93225,
+    "salesBalance": 96250,
+    "referralEarnings": 96250,
     "referralStats": {
-      "activatedFriends": 39,
-      "friendsJoined": 39,
-      "qualified": 39,
+      "activatedFriends": 40,
+      "friendsJoined": 40,
+      "qualified": 40,
       "pending": 0,
-      "totalEarnings": 93225,
-      "todayEarnings": 93225,
+      "totalEarnings": 96250,
+      "todayEarnings": 96250,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1477,6 +1489,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T21:10:43.570Z"
+        },
+        {
+          "username": "julzworld",
+          "email": "itajuliet98@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798147422556-tsjisqcj",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T21:24:41.755Z"
         }
       ]
     }
@@ -2623,5 +2647,19 @@
     "passwordHash": "5c87134fc0630f5e5b00d65b443cca658f7a8d08e280d2f10bad61d07ab98886d8dd79246ad1ec06ebbc5c4980f25b8ef694015ff745a5995ed2539dbe5ab5ee",
     "activated": true,
     "activatedAt": "2026-12-24T21:10:43.570Z"
+  },
+  {
+    "id": "26cec70ce952b61efcc0233989f092fa2dfc6f5f7685a068fda5e6f156c78421",
+    "fullName": "Juliet Andem ita",
+    "email": "itajuliet98@gmail.com",
+    "username": "julzworld",
+    "phone": "07040701750",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798147422556-tsjisqcj",
+    "passwordSalt": "966e4ad5954803a87febbc9142e4f425",
+    "passwordHash": "4d2f50f5e9ac052331307aea370dc276d0855772e2dce90ea48ac1ea9542bbdc14a23e042905f3c1186e759b578962f76fdef6699493511d38387c2e7faf8524",
+    "activated": true,
+    "activatedAt": "2026-12-24T21:24:41.755Z"
   }
 ]
