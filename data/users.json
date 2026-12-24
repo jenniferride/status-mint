@@ -902,17 +902,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T18:59:42.105Z"
+      },
+      {
+        "username": "bright001",
+        "email": "brightfavour457@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798139919202-nbglvrl5",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T19:19:23.638Z"
       }
     ],
-    "salesBalance": 76725,
-    "referralEarnings": 76725,
+    "salesBalance": 78650,
+    "referralEarnings": 78650,
     "referralStats": {
-      "activatedFriends": 31,
-      "friendsJoined": 31,
-      "qualified": 31,
+      "activatedFriends": 32,
+      "friendsJoined": 32,
+      "qualified": 32,
       "pending": 0,
-      "totalEarnings": 76725,
-      "todayEarnings": 76725,
+      "totalEarnings": 78650,
+      "todayEarnings": 78650,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1285,6 +1297,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T18:59:42.105Z"
+        },
+        {
+          "username": "bright001",
+          "email": "brightfavour457@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798139919202-nbglvrl5",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T19:19:23.638Z"
         }
       ]
     }
@@ -2169,5 +2193,19 @@
     "passwordHash": "53658f6031adfe5cad173c342ba29dadadce0defaef8e6907e4fb61832bef9354b4ca1b47369e8f911b58a0b471e5539013e43163cdade4ace030a498719a401",
     "activated": true,
     "activatedAt": "2026-12-24T18:59:42.105Z"
+  },
+  {
+    "id": "636f21a0a36b1aee6e7d2984a60f43f14ba12947cc8c8208d5e46dc90d7d8a2f",
+    "fullName": "Bright favour 12345",
+    "email": "brightfavour457@gmail.com",
+    "username": "bright001",
+    "phone": "07064950345",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798139919202-nbglvrl5",
+    "passwordSalt": "ef94cd1f664e314f65ad6776be2b6f99",
+    "passwordHash": "ba64c4415e607e9b083e0bb5df103a068aabf75907b07c0e6d9f3c7689bb1c88bff445fb99bf7e5cf57fc16e3ee6a79a85c2d5b29c9c827a20fdb2ffe8f1ffed",
+    "activated": true,
+    "activatedAt": "2026-12-24T19:19:23.638Z"
   }
 ]
