@@ -4,7 +4,7 @@
   "creatorPrice": 10500,
   "supportUrl": "https://t.me/statusmintsupport",
   "statusReward": 1750,
-  "withdrawalsEnabled": true,
+  "withdrawalsEnabled": false,
   "statusWalletEnabled": true,
   "salesWalletEnabled": false
 }
