@@ -2174,9 +2174,15 @@
         "brandId": "b-meta",
         "amount": 1750,
         "creditedAt": "2026-12-24T19:24:48.172Z"
+      },
+      {
+        "transactionId": "2026-12-24_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 1750,
+        "creditedAt": "2026-12-24T19:24:55.775Z"
       }
     ],
-    "totalBalance": 7000
+    "totalBalance": 8750
   },
   {
     "id": "031d1c357889c33674f0dcb97a23a265ea932eb3efd735804db823bd1ca3876c",
