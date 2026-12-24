@@ -1010,17 +1010,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T21:24:41.755Z"
+      },
+      {
+        "username": "mercy",
+        "email": "www.mercychinedu@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798148162251-h5eg5zhz",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T21:36:51.800Z"
       }
     ],
-    "salesBalance": 96250,
-    "referralEarnings": 96250,
+    "salesBalance": 98175,
+    "referralEarnings": 98175,
     "referralStats": {
-      "activatedFriends": 40,
-      "friendsJoined": 40,
-      "qualified": 40,
+      "activatedFriends": 41,
+      "friendsJoined": 41,
+      "qualified": 41,
       "pending": 0,
-      "totalEarnings": 96250,
-      "todayEarnings": 96250,
+      "totalEarnings": 98175,
+      "todayEarnings": 98175,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1501,6 +1513,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T21:24:41.755Z"
+        },
+        {
+          "username": "mercy",
+          "email": "www.mercychinedu@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798148162251-h5eg5zhz",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T21:36:51.800Z"
         }
       ]
     }
@@ -2694,5 +2718,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "b9a7eb3247a10ea2a1e4cd977048717ca5717a313006f35746cb2cb21f3df6fe",
+    "fullName": "Chinedu kalu ukoha",
+    "email": "www.mercychinedu@gmail.com",
+    "username": "mercy",
+    "phone": "07030493896",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798148162251-h5eg5zhz",
+    "passwordSalt": "4eb17c15da1c4dedb77b3086695d6bd5",
+    "passwordHash": "c917655b2f3ce04dd879e950ee9edd01557c02a6695837b2f0b554f45e0213da7ec1db344a74b1cc6367244816976c5924d8b760403829836f0963940e9dcda3",
+    "activated": true,
+    "activatedAt": "2026-12-24T21:36:51.800Z"
   }
 ]
