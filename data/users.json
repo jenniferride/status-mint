@@ -974,17 +974,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T20:54:04.650Z"
+      },
+      {
+        "username": "krav2026",
+        "email": "krav4real74@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798146312029-sn0ai5o9",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T21:07:13.928Z"
       }
     ],
-    "salesBalance": 88275,
-    "referralEarnings": 88275,
+    "salesBalance": 90200,
+    "referralEarnings": 90200,
     "referralStats": {
-      "activatedFriends": 37,
-      "friendsJoined": 37,
-      "qualified": 37,
+      "activatedFriends": 38,
+      "friendsJoined": 38,
+      "qualified": 38,
       "pending": 0,
-      "totalEarnings": 88275,
-      "todayEarnings": 88275,
+      "totalEarnings": 90200,
+      "todayEarnings": 90200,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1429,6 +1441,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T20:54:04.650Z"
+        },
+        {
+          "username": "krav2026",
+          "email": "krav4real74@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798146312029-sn0ai5o9",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T21:07:13.928Z"
         }
       ]
     }
@@ -2517,5 +2541,19 @@
     "passwordHash": "9c6c4c5eb2b57863ae283584b475354de199d4dc848111ac7e76b93de0407733954e96ccc28c1a8ad96c83afffa5c1c16c3a9f516d0b1ada94beab93021e9c2a",
     "activated": true,
     "activatedAt": "2026-12-24T20:54:04.650Z"
+  },
+  {
+    "id": "5c908cb943fe92fd0a1a78f02d1d9d958ed808e3ab71feaf1678de9e3e2514de",
+    "fullName": "Adeyemi Ruth Kehinde",
+    "email": "krav4real74@gmail.com",
+    "username": "krav2026",
+    "phone": "08137098352",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798146312029-sn0ai5o9",
+    "passwordSalt": "c79aeea13b75a3a2d5de93d494e3be51",
+    "passwordHash": "7b11b4c1f4e99a29dd3a644ba9857a34a2e090f21273be3f292457b064360c1483ff0dd9e7dc0a9ec88be871e2b46f9407425525f1a074079ae5424e0fde6d02",
+    "activated": true,
+    "activatedAt": "2026-12-24T21:07:13.928Z"
   }
 ]
