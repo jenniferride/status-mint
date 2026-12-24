@@ -602,17 +602,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:00:25.572Z"
+      },
+      {
+        "username": "angel4144",
+        "email": "jamesufoumaangel@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798131605745-qrmjpih6",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:07:15.047Z"
       }
     ],
-    "salesBalance": 15400,
-    "referralEarnings": 15400,
+    "salesBalance": 18425,
+    "referralEarnings": 18425,
     "referralStats": {
-      "activatedFriends": 6,
-      "friendsJoined": 6,
-      "qualified": 6,
+      "activatedFriends": 7,
+      "friendsJoined": 7,
+      "qualified": 7,
       "pending": 0,
-      "totalEarnings": 15400,
-      "todayEarnings": 15400,
+      "totalEarnings": 18425,
+      "todayEarnings": 18425,
       "referrals": [
         {
           "username": "jennifer001",
@@ -685,6 +697,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:00:25.572Z"
+        },
+        {
+          "username": "angel4144",
+          "email": "jamesufoumaangel@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798131605745-qrmjpih6",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:07:15.047Z"
         }
       ]
     }
@@ -874,5 +898,19 @@
     "passwordHash": "29131c740180d055994a20c2f45bfa030774e426a11bfa85c7fb47a34a931da316b7ce5495f0680a760f8c2f60a48fb8ffdc1d82f89c2ed4d8d9c80661f946a3",
     "activated": true,
     "activatedAt": "2026-12-24T17:00:25.572Z"
+  },
+  {
+    "id": "7c11c01c5d1a150256a06249a36c34b160c7e055cdf4aa5cf81477739618be8d",
+    "fullName": "James ufouma angel",
+    "email": "jamesufoumaangel@gmail.com",
+    "username": "angel4144",
+    "phone": "07044675047",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798131605745-qrmjpih6",
+    "passwordSalt": "2181ad09bb6d0df1617071a42c802ed3",
+    "passwordHash": "e629d4b22cf52df1ef9e559905da964b36952a31602317e8d7f3df0a1d128eefc671ef109364f576d966a53e25e02b8bea570c64433665a48d822fb84876aaaf",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:07:15.047Z"
   }
 ]
