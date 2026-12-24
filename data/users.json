@@ -794,17 +794,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:40:32.509Z"
+      },
+      {
+        "username": "vivian001",
+        "email": "ohierovivian3@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798133981822-wi8fmr83",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:44:26.057Z"
       }
     ],
-    "salesBalance": 50600,
-    "referralEarnings": 50600,
+    "salesBalance": 53625,
+    "referralEarnings": 53625,
     "referralStats": {
-      "activatedFriends": 22,
-      "friendsJoined": 22,
-      "qualified": 22,
+      "activatedFriends": 23,
+      "friendsJoined": 23,
+      "qualified": 23,
       "pending": 0,
-      "totalEarnings": 50600,
-      "todayEarnings": 50600,
+      "totalEarnings": 53625,
+      "todayEarnings": 53625,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1069,6 +1081,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:40:32.509Z"
+        },
+        {
+          "username": "vivian001",
+          "email": "ohierovivian3@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798133981822-wi8fmr83",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:44:26.057Z"
         }
       ]
     }
@@ -1608,5 +1632,19 @@
     "passwordHash": "de6d3590c2f35abfd57451b3f3efacd26a51386a0d42f7c04a77bd07245b7fe6a7c9a99b3d672d2f2656a416470c9f69073f2572f73dc66c48df81f5cd75a1e5",
     "activated": true,
     "activatedAt": "2026-12-24T17:40:32.509Z"
+  },
+  {
+    "id": "34d11234ffac40735962a34175215639c6c4a554e2f298779deab73bf2e1c455",
+    "fullName": "Ohiero Vivian",
+    "email": "ohierovivian3@gmail.com",
+    "username": "vivian001",
+    "phone": "09066295967",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798133981822-wi8fmr83",
+    "passwordSalt": "22747efdf0a526ab24420966a312e7ed",
+    "passwordHash": "e8c130643843fc30c7ab8b84be458b39ca2f61a22a34b7e34052a7c83b123a4a0c3b505226c0b608a7119466d43b5f5d8e1b9cc4bfdc8a154809d392aba7e63e",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:44:26.057Z"
   }
 ]
