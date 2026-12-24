@@ -1272,9 +1272,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 1750,
         "creditedAt": "2026-12-24T17:23:06.764Z"
+      },
+      {
+        "transactionId": "2026-12-24_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 1750,
+        "creditedAt": "2026-12-24T17:23:17.069Z"
       }
     ],
-    "totalBalance": 1750
+    "totalBalance": 3500
   },
   {
     "id": "9ebe0bc42cf8f6c129ed47939b08e65d8e4f934344c1a10717f65cce0f1449c7",
