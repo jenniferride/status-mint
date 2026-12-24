@@ -986,17 +986,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T21:07:13.928Z"
+      },
+      {
+        "username": "blessing96",
+        "email": "nwachukwublessing87@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798146275413-wbp9pyz3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T21:10:43.570Z"
       }
     ],
-    "salesBalance": 90200,
-    "referralEarnings": 90200,
+    "salesBalance": 93225,
+    "referralEarnings": 93225,
     "referralStats": {
-      "activatedFriends": 38,
-      "friendsJoined": 38,
-      "qualified": 38,
+      "activatedFriends": 39,
+      "friendsJoined": 39,
+      "qualified": 39,
       "pending": 0,
-      "totalEarnings": 90200,
-      "todayEarnings": 90200,
+      "totalEarnings": 93225,
+      "todayEarnings": 93225,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1453,6 +1465,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T21:07:13.928Z"
+        },
+        {
+          "username": "blessing96",
+          "email": "nwachukwublessing87@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798146275413-wbp9pyz3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T21:10:43.570Z"
         }
       ]
     }
@@ -2585,5 +2609,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "594ec2156539b56713c3e003057831ebbfb79e165c3338d2d9bc14b3576bbddb",
+    "fullName": "Nwachukwu Blessing",
+    "email": "nwachukwublessing87@gmail.com",
+    "username": "blessing96",
+    "phone": "08149052672",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798146275413-wbp9pyz3",
+    "passwordSalt": "bb0b77cf553e051ed5d9a7b124eb2177",
+    "passwordHash": "5c87134fc0630f5e5b00d65b443cca658f7a8d08e280d2f10bad61d07ab98886d8dd79246ad1ec06ebbc5c4980f25b8ef694015ff745a5995ed2539dbe5ab5ee",
+    "activated": true,
+    "activatedAt": "2026-12-24T21:10:43.570Z"
   }
 ]
