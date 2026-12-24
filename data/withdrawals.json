@@ -7,14 +7,14 @@
     "email": "buzzerupdate@gmail.com",
     "amount": 8750,
     "wallet": "Status Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8102466975",
       "name": "Osuoha Chidinma Jennifer",
       "bank": "OPay"
     },
     "createdAt": "2026-12-24T10:31:47.205Z",
-    "updatedAt": "2026-12-24T10:31:47.205Z"
+    "updatedAt": "2026-12-24T13:45:59.811Z"
   },
   {
     "id": "SMW-1797670729559-a2ea8e66ac",
