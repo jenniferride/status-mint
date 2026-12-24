@@ -650,17 +650,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:15:19.767Z"
+      },
+      {
+        "username": "oyindamola",
+        "email": "oyindamolapraise692@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798132119545-wgymlhjf",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:16:03.701Z"
       }
     ],
-    "salesBalance": 24200,
-    "referralEarnings": 24200,
+    "salesBalance": 27225,
+    "referralEarnings": 27225,
     "referralStats": {
-      "activatedFriends": 10,
-      "friendsJoined": 10,
-      "qualified": 10,
+      "activatedFriends": 11,
+      "friendsJoined": 11,
+      "qualified": 11,
       "pending": 0,
-      "totalEarnings": 24200,
-      "todayEarnings": 24200,
+      "totalEarnings": 27225,
+      "todayEarnings": 27225,
       "referrals": [
         {
           "username": "jennifer001",
@@ -781,6 +793,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:15:19.767Z"
+        },
+        {
+          "username": "oyindamola",
+          "email": "oyindamolapraise692@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798132119545-wgymlhjf",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:16:03.701Z"
         }
       ]
     }
@@ -1041,5 +1065,19 @@
     "passwordHash": "1ad27da127b64f6f3eac1e5b9b723526f7d2884b5919486954ff7ac0ef203666b1a320195bc01eb5cca7b14914fba3040d05b70fbe5f4c49f34a7007998be0be",
     "activated": true,
     "activatedAt": "2026-12-24T17:15:19.767Z"
+  },
+  {
+    "id": "9ebe0bc42cf8f6c129ed47939b08e65d8e4f934344c1a10717f65cce0f1449c7",
+    "fullName": "Oyindamola Praise",
+    "email": "oyindamolapraise692@gmail.com",
+    "username": "oyindamola",
+    "phone": "07026270253",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798132119545-wgymlhjf",
+    "passwordSalt": "c499cebc6ba26b96d7167fff682879ef",
+    "passwordHash": "49e01b52d8080f37e623d78af5b10ce8cea22f6f8aa8327df8eebe33942d7d3e4faf3c5e1bbc9749afe72615523ff59317f992c35a65abd4eb6b83031790c5d2",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:16:03.701Z"
   }
 ]
