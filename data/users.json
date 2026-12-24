@@ -1854,9 +1854,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 1750,
         "creditedAt": "2026-12-24T17:53:10.463Z"
+      },
+      {
+        "transactionId": "2026-12-24_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 1750,
+        "creditedAt": "2026-12-24T17:56:03.421Z"
       }
     ],
-    "totalBalance": 1750
+    "totalBalance": 3500
   },
   {
     "id": "7fd89aedd88892664e7a97b6c688e5bebe3e2cafdb1677c97a551d7a781205b9",
