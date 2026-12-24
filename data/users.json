@@ -1817,7 +1817,16 @@
     "passwordSalt": "9f322f57ff5fd7a36072e4f1744631ae",
     "passwordHash": "b3fc370b6844d0b15b208a1d3cc7dbf7a233daff8847f6b4939c0a5cfbc6ff57d06cd52dcd6e8c86c2f0958954970871bff814b0878863c03e3fbe72d8dd2c5e",
     "activated": true,
-    "activatedAt": "2026-12-24T17:52:30.197Z"
+    "activatedAt": "2026-12-24T17:52:30.197Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-24_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 1750,
+        "creditedAt": "2026-12-24T17:53:10.463Z"
+      }
+    ],
+    "totalBalance": 1750
   },
   {
     "id": "7fd89aedd88892664e7a97b6c688e5bebe3e2cafdb1677c97a551d7a781205b9",
