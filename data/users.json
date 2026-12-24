@@ -722,17 +722,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:19:49.505Z"
+      },
+      {
+        "username": "chidiebube",
+        "email": "ebubeb918@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798131833027-et2bnlx7",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:21:31.360Z"
       }
     ],
-    "salesBalance": 39050,
-    "referralEarnings": 39050,
+    "salesBalance": 40975,
+    "referralEarnings": 40975,
     "referralStats": {
-      "activatedFriends": 16,
-      "friendsJoined": 16,
-      "qualified": 16,
+      "activatedFriends": 17,
+      "friendsJoined": 17,
+      "qualified": 17,
       "pending": 0,
-      "totalEarnings": 39050,
-      "todayEarnings": 39050,
+      "totalEarnings": 40975,
+      "todayEarnings": 40975,
       "referrals": [
         {
           "username": "jennifer001",
@@ -925,6 +937,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:19:49.505Z"
+        },
+        {
+          "username": "chidiebube",
+          "email": "ebubeb918@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798131833027-et2bnlx7",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:21:31.360Z"
         }
       ]
     }
@@ -1335,5 +1359,19 @@
     "passwordHash": "d339dd0da526ec15b106f020a460e75adc4fefb4386cf48fc9727e2db6549de8809aad99a049153b001cce47467068539b50bf62838936b902bdbbbb8f5d930f",
     "activated": true,
     "activatedAt": "2026-12-24T17:19:49.505Z"
+  },
+  {
+    "id": "93e6ed75a315037145aa11536d2dbedcaf441581454d3d1507ea7b2af9a76b68",
+    "fullName": "Blessing Ebube",
+    "email": "ebubeb918@gmail.com",
+    "username": "chidiebube",
+    "phone": "08148533267",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798131833027-et2bnlx7",
+    "passwordSalt": "f9089dae74a30bc06712cf2a6170b1bf",
+    "passwordHash": "ec5f66cbae6de0cffe2b2bc624078d63fad1fedffc2e0e1749e4d2a37fc38688f3624817fe47d9f032abb9ec6c348af6a390f8810f75a30d88208df515c1360a",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:21:31.360Z"
   }
 ]
