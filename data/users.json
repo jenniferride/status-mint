@@ -830,17 +830,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:52:30.197Z"
+      },
+      {
+        "username": "presh001",
+        "email": "offorpreciouschinaza71@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798134537316-z9tspcxe",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:52:53.259Z"
       }
     ],
-    "salesBalance": 57475,
-    "referralEarnings": 57475,
+    "salesBalance": 59400,
+    "referralEarnings": 59400,
     "referralStats": {
-      "activatedFriends": 25,
-      "friendsJoined": 25,
-      "qualified": 25,
+      "activatedFriends": 26,
+      "friendsJoined": 26,
+      "qualified": 26,
       "pending": 0,
-      "totalEarnings": 57475,
-      "todayEarnings": 57475,
+      "totalEarnings": 59400,
+      "todayEarnings": 59400,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1141,6 +1153,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:52:30.197Z"
+        },
+        {
+          "username": "presh001",
+          "email": "offorpreciouschinaza71@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798134537316-z9tspcxe",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:52:53.259Z"
         }
       ]
     }
@@ -1785,5 +1809,19 @@
     "passwordHash": "b3fc370b6844d0b15b208a1d3cc7dbf7a233daff8847f6b4939c0a5cfbc6ff57d06cd52dcd6e8c86c2f0958954970871bff814b0878863c03e3fbe72d8dd2c5e",
     "activated": true,
     "activatedAt": "2026-12-24T17:52:30.197Z"
+  },
+  {
+    "id": "7fd89aedd88892664e7a97b6c688e5bebe3e2cafdb1677c97a551d7a781205b9",
+    "fullName": "Offor precious chinaza",
+    "email": "offorpreciouschinaza71@gmail.com",
+    "username": "presh001",
+    "phone": "07071821275",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798134537316-z9tspcxe",
+    "passwordSalt": "09952215bee0372b3fc962d55e89c660",
+    "passwordHash": "be6e83724c532086eb70c32a329f17b394771b76665bade3644b3e9c6a1f60f6d63fcec938843e6746e225b454e537bec25d820f4264e72a2ac8917aa326769b",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:52:53.259Z"
   }
 ]
