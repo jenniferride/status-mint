@@ -710,17 +710,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T17:19:26.768Z"
+      },
+      {
+        "username": "stella001",
+        "email": "stellamarisamarachi34@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798132273953-8kyz6ll7",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-24T17:19:49.505Z"
       }
     ],
-    "salesBalance": 36025,
-    "referralEarnings": 36025,
+    "salesBalance": 39050,
+    "referralEarnings": 39050,
     "referralStats": {
-      "activatedFriends": 15,
-      "friendsJoined": 15,
-      "qualified": 15,
+      "activatedFriends": 16,
+      "friendsJoined": 16,
+      "qualified": 16,
       "pending": 0,
-      "totalEarnings": 36025,
-      "todayEarnings": 36025,
+      "totalEarnings": 39050,
+      "todayEarnings": 39050,
       "referrals": [
         {
           "username": "jennifer001",
@@ -901,6 +913,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T17:19:26.768Z"
+        },
+        {
+          "username": "stella001",
+          "email": "stellamarisamarachi34@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798132273953-8kyz6ll7",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-24T17:19:49.505Z"
         }
       ]
     }
@@ -1264,5 +1288,19 @@
     "passwordHash": "0142e15855e42278d13b5720994f85384a365f85a13d9e5d53342996d0c779b96ada5444e5389140f2332311b9c867f23a3064fd72c470fd96eb1bbdee66e508",
     "activated": true,
     "activatedAt": "2026-12-24T17:19:26.768Z"
+  },
+  {
+    "id": "45d35c6ac31ea436c83f7a3793d0c6c35e0987b564d45eab5e7ac6dcc661d96c",
+    "fullName": "Amarachi ekeocha",
+    "email": "stellamarisamarachi34@gmail.com",
+    "username": "stella001",
+    "phone": "08100566074",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798132273953-8kyz6ll7",
+    "passwordSalt": "cdf6bafd4bc3abd75515e792d7f0e3aa",
+    "passwordHash": "d339dd0da526ec15b106f020a460e75adc4fefb4386cf48fc9727e2db6549de8809aad99a049153b001cce47467068539b50bf62838936b902bdbbbb8f5d930f",
+    "activated": true,
+    "activatedAt": "2026-12-24T17:19:49.505Z"
   }
 ]
