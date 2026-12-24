@@ -518,5 +518,19 @@
         "createdAt": "2026-12-19T08:58:49.676Z"
       }
     ]
+  },
+  {
+    "id": "1f6eb34f93f9c914d1d89dd86d3c6e1fc0b53c13f85949e879212513389d3e17",
+    "fullName": "Popoo pol",
+    "email": "poolarr@gmail.com",
+    "username": "poolarr",
+    "phone": "08134649699",
+    "plan": "lite",
+    "amount": 120,
+    "paymentReference": "SM-1798076096978-h912tcva",
+    "passwordSalt": "7c6eadd243dd9a1889592115d2bf817b",
+    "passwordHash": "b615e9b4774019677e5ed4ca50696b82f7407f48255da6256def08fdbbf1a194f429c87eae2800af4a11bda6bf9fd418571f514e6625f096f6eabbb8bd726b66",
+    "activated": true,
+    "activatedAt": "2026-12-24T01:37:02.029Z"
   }
 ]
