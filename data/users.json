@@ -5717,17 +5717,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T19:49:56.205Z"
+      },
+      {
+        "username": "jane678",
+        "email": "obidikemaryjane3@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798229306346-zhn984k0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T20:10:01.314Z"
       }
     ],
-    "salesBalance": 23925,
-    "referralEarnings": 23925,
+    "salesBalance": 26950,
+    "referralEarnings": 26950,
     "referralStats": {
-      "activatedFriends": 7,
-      "friendsJoined": 7,
-      "qualified": 7,
+      "activatedFriends": 8,
+      "friendsJoined": 8,
+      "qualified": 8,
       "pending": 0,
-      "totalEarnings": 23925,
-      "todayEarnings": 23925,
+      "totalEarnings": 26950,
+      "todayEarnings": 26950,
       "referrals": [
         {
           "username": "bigfave",
@@ -5812,6 +5824,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T19:49:56.205Z"
+        },
+        {
+          "username": "jane678",
+          "email": "obidikemaryjane3@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798229306346-zhn984k0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T20:10:01.314Z"
         }
       ]
     },
@@ -6161,5 +6185,19 @@
     "passwordHash": "da2db526881bc51b8b6ca9544174dc7a91ed47a8f259ceb469afbbc1fc320c65aa3b0e4d373836058044cf1b072d3ec10a51e04713164fc3a06681d063ef2253",
     "activated": true,
     "activatedAt": "2026-12-25T19:49:56.205Z"
+  },
+  {
+    "id": "7289bf0be1513bfb528b70af3a0ae42da7b2be0ef72f0dc9e5c7870454297332",
+    "fullName": "Obidike maryjane",
+    "email": "obidikemaryjane3@gmail.com",
+    "username": "jane678",
+    "phone": "08137604972",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798229306346-zhn984k0",
+    "passwordSalt": "45de1be224095fa9e8616a1dc7d2ba0e",
+    "passwordHash": "d4e24a91f06c364c7295de09ed30246a40a82d7c89c3ac8fb69e5f2494224982255b8da0e4267d1f0fc10a8fbe4a1f5aab00625f8852c473c6a7eb40a5b74289",
+    "activated": true,
+    "activatedAt": "2026-12-25T20:10:01.314Z"
   }
 ]
