@@ -5813,17 +5813,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T21:09:15.648Z"
+      },
+      {
+        "username": "louis78",
+        "email": "divinelouis360@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798233535761-px5nphtb",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T21:20:34.650Z"
       }
     ],
-    "salesBalance": 34925,
-    "referralEarnings": 34925,
+    "salesBalance": 37950,
+    "referralEarnings": 37950,
     "referralStats": {
-      "activatedFriends": 11,
-      "friendsJoined": 11,
-      "qualified": 11,
+      "activatedFriends": 12,
+      "friendsJoined": 12,
+      "qualified": 12,
       "pending": 0,
-      "totalEarnings": 34925,
-      "todayEarnings": 34925,
+      "totalEarnings": 37950,
+      "todayEarnings": 37950,
       "referrals": [
         {
           "username": "bigfave",
@@ -5956,6 +5968,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T21:09:15.648Z"
+        },
+        {
+          "username": "louis78",
+          "email": "divinelouis360@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798233535761-px5nphtb",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T21:20:34.650Z"
         }
       ]
     },
@@ -6533,5 +6557,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "2eb35c0532f6d825bbd6c24ed17d0f07c51a13a76bb7902d0febfb847590b4cf",
+    "fullName": "Divine Louis",
+    "email": "divinelouis360@gmail.com",
+    "username": "louis78",
+    "phone": "09034756151",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798233535761-px5nphtb",
+    "passwordSalt": "ed776a242d7ce3cdea3a9f2f2c60f538",
+    "passwordHash": "453586c8c32d0d608eca4f25a80cf51f3d11967ad1696f1330ef0204bcf7139e52c348304cb97307bb950f01d1c4b549bc596b74a4fa52a60a9decd64c3013be",
+    "activated": true,
+    "activatedAt": "2026-12-25T21:20:34.650Z"
   }
 ]
