@@ -6922,7 +6922,16 @@
           "activatedAt": "2026-12-25T22:18:34.501Z"
         }
       ]
-    }
+    },
+    "withdrawalTransactions": [
+      {
+        "withdrawalId": "SMW-1798238734548-cf1d9b017a",
+        "wallet": "Sales Wallet",
+        "amount": 1925,
+        "status": "Pending",
+        "createdAt": "2026-12-25T22:45:34.722Z"
+      }
+    ]
   },
   {
     "id": "1b6f783098e7de8afb7d6b2b93778662f0c54822281eea38ce1567fed4b775ac",
