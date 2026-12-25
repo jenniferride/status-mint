@@ -6132,9 +6132,15 @@
         "brandId": "b-paystack",
         "amount": 1750,
         "creditedAt": "2026-12-25T19:53:54.593Z"
+      },
+      {
+        "transactionId": "2026-12-25_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 1750,
+        "creditedAt": "2026-12-25T19:54:03.718Z"
       }
     ],
-    "totalBalance": 5250
+    "totalBalance": 7000
   },
   {
     "id": "e21f89664e64de053741e312d8a625ae34fa66bb6c34b47c1fdc0958cf999469",
