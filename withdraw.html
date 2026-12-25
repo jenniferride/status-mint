@@ -86,6 +86,7 @@ button{cursor:pointer}
 .balance-amount{font-size:36px;font-weight:800;letter-spacing:-1.7px;margin-top:8px}
 .balance-amount.locked{font-size:29px;color:var(--coral);letter-spacing:0}
 .minimum-label{font-size:12px;color:var(--muted);margin-top:9px}
+.minimum-label.warning{color:var(--coral);font-weight:600}
 .bank-panel{
   border:1px solid var(--border);border-radius:25px;
   background:var(--surface);padding:25px 19px 22px;
@@ -114,6 +115,12 @@ button{cursor:pointer}
 }
 .amount-input:focus{border-color:var(--coral);background:var(--surface)}
 .amount-input::placeholder{color:#AAA49B;font-size:15px;font-weight:500}
+.amount-input.invalid{border-color:var(--coral)}
+.amount-warning{
+  display:none;font-size:11px;color:var(--coral);
+  font-weight:600;margin-top:9px;line-height:1.5;
+}
+.amount-warning.show{display:block}
 .bank-summary{
   margin-top:19px;padding:15px 13px;border:1px solid var(--border);
   background:var(--soft);border-radius:15px;
@@ -155,9 +162,7 @@ button{cursor:pointer}
   .total-card{min-height:160px}
 }
 </style>
-<!-- CSS_ADSBLOCK_START -->
 <link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
-<!-- CSS_ADSBLOCK_END -->
 </head>
 <body>
 <div class="page">
@@ -199,7 +204,7 @@ button{cursor:pointer}
     <section class="balance-area">
       <div class="balance-label" id="balanceLabel">Status Wallet balance</div>
       <div class="balance-amount" id="walletBalance">₦0.00</div>
-      <div class="minimum-label" id="availabilityNote">Withdraw any available amount.</div>
+      <div class="minimum-label" id="availabilityNote">Minimum withdrawal amount is ₦50,000.</div>
     </section>
 
     <section class="bank-panel page-hidden" id="noBankPanel">
@@ -220,6 +225,7 @@ button{cursor:pointer}
     <section class="withdraw-form page-hidden" id="withdrawForm">
       <div class="section-label">Withdrawal amount</div>
       <input class="amount-input" id="withdrawAmount" type="text" inputmode="decimal" autocomplete="off" placeholder="₦ Enter amount" aria-label="Withdrawal amount">
+      <div class="amount-warning" id="amountWarning" role="alert">Minimum withdrawal amount is ₦50,000.</div>
       <div class="bank-summary">
         <div class="bank-summary-label">Payout bank account</div>
         <div class="bank-summary-value" id="bankSummary">Bank account details</div>
@@ -242,6 +248,8 @@ button{cursor:pointer}
 "use strict";
 if(window.StatusMintWithdrawV2)return;
 window.StatusMintWithdrawV2=true;
+
+const MIN_WITHDRAWAL=50000;
 
 const TOTAL_BALANCE_KEY="statusmint_total_balance_v1";
 const DEPOSIT_BALANCE_KEY="statusmint_deposit_balance_v1";
@@ -343,7 +351,6 @@ function applyTheme(theme){
 }
 $("themeToggle").addEventListener("click",()=>applyTheme(document.documentElement.dataset.theme==="dark"?"light":"dark"));
 
-/* Both wallet tabs stay clickable, regardless of withdrawal availability. */
 function renderTabs(){
   document.querySelectorAll("[data-wallet]").forEach(button=>{
     const active=button.dataset.wallet===activeWallet;
@@ -373,7 +380,7 @@ function renderBalance(){
   balance.classList.toggle("locked",!enabled);
 
   $("availabilityNote").textContent=enabled
-    ?"Withdraw any available amount."
+    ?"Minimum withdrawal amount is ₦50,000."
     :getLockMessage();
 
   renderTabs();
@@ -435,6 +442,7 @@ function selectWallet(wallet){
   if(!["status","sales"].includes(wallet))return;
   activeWallet=wallet;
   $("withdrawAmount").value="";
+  updateAmountWarning();
   render();
 }
 
@@ -508,6 +516,23 @@ async function refreshFromServer(){
   render();
 }
 
+/* MINIMUM WITHDRAWAL VALIDATION */
+
+function updateAmountWarning(){
+  const amount=parseAmount();
+  const hasValue=$("withdrawAmount").value.trim()!=="";
+  const invalid=hasValue&&(!Number.isFinite(amount)||amount<MIN_WITHDRAWAL);
+
+  $("amountWarning").classList.toggle("show",invalid);
+  $("withdrawAmount").classList.toggle("invalid",invalid);
+
+  if(invalid){
+    $("amountWarning").textContent="Minimum withdrawal amount is ₦50,000.";
+  }
+
+  return !invalid;
+}
+
 $("withdrawAmount").addEventListener("input",function(){
   let value=this.value.replace(/[^\d.]/g,"");
   const firstDot=value.indexOf(".");
@@ -516,7 +541,10 @@ $("withdrawAmount").addEventListener("input",function(){
   const whole=parts[0].replace(/^0+(?=\d)/,"");
   const formatted=whole.replace(/\B(?=(\d{3})+(?!\d))/g,",");
   this.value=parts.length>1?formatted+"."+parts[1].slice(0,2):formatted;
+
+  updateAmountWarning();
 });
+
 function parseAmount(){
   return Number($("withdrawAmount").value.replace(/,/g,"").trim());
 }
@@ -545,8 +573,17 @@ $("withdrawButton").addEventListener("click",async function(){
   }
 
   const amount=parseAmount();
+
   if(!Number.isFinite(amount)||amount<=0){
     showToast("Enter a valid withdrawal amount.");
+    return;
+  }
+
+  if(amount<MIN_WITHDRAWAL){
+    $("amountWarning").textContent="Minimum withdrawal amount is ₦50,000.";
+    $("amountWarning").classList.add("show");
+    $("withdrawAmount").classList.add("invalid");
+    showToast("Minimum withdrawal amount is ₦50,000.");
     return;
   }
 
@@ -600,6 +637,7 @@ $("withdrawButton").addEventListener("click",async function(){
     }
 
     $("withdrawAmount").value="";
+    updateAmountWarning();
     render();
     window.dispatchEvent(new CustomEvent("statusmint:balance-updated"));
     showToast("Withdrawal request submitted.");
