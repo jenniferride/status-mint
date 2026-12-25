@@ -4611,6 +4611,15 @@
     "passwordSalt": "40faa2ac315e61c802fd71a95293770b",
     "passwordHash": "32c44f8fda2992547d24c66bece47647c398e21e31b27df98f2bed5a44b0c35340ece867970b562c29dc6bc678695c29719e81e0d196cd11cce8d77af2b2b7da",
     "activated": true,
-    "activatedAt": "2026-12-25T10:49:02.947Z"
+    "activatedAt": "2026-12-25T10:49:02.947Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-25_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 1750,
+        "creditedAt": "2026-12-25T10:49:34.035Z"
+      }
+    ],
+    "totalBalance": 1750
   }
 ]
