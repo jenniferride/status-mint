@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798238734548-cf1d9b017a",
+    "userId": "cbcb92b73374ab6e6b6761f5cc817a2b752dc01dd022e6e9ba64acc5bb4a6011",
+    "username": "marvelous12",
+    "fullName": "Marvelous David",
+    "email": "marvelouschichi66@gmail.com",
+    "amount": 1925,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "7072964096",
+      "name": "Uzonicha stalla eze",
+      "bank": "OPay"
+    },
+    "createdAt": "2026-12-25T22:45:34.722Z",
+    "updatedAt": "2026-12-25T22:45:34.722Z"
+  },
+  {
     "id": "SMW-1798234192903-9baff1dcc3",
     "userId": "bc40ddc23534e8a9cfdda42cda391fe58a60030e893f10d316182a4dbd9cc781",
     "username": "coachswendy",
