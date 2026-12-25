@@ -1427,17 +1427,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T14:12:00.768Z"
+      },
+      {
+        "username": "bose",
+        "email": "julietbosedassanou@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798213229850-6huh5qh8",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T15:50:13.539Z"
       }
     ],
-    "salesBalance": 176275,
-    "referralEarnings": 176275,
+    "salesBalance": 178200,
+    "referralEarnings": 178200,
     "referralStats": {
-      "activatedFriends": 73,
-      "friendsJoined": 73,
-      "qualified": 73,
+      "activatedFriends": 74,
+      "friendsJoined": 74,
+      "qualified": 74,
       "pending": 0,
-      "totalEarnings": 176275,
-      "todayEarnings": 60775,
+      "totalEarnings": 178200,
+      "todayEarnings": 62700,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2314,6 +2326,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T14:12:00.768Z"
+        },
+        {
+          "username": "bose",
+          "email": "julietbosedassanou@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798213229850-6huh5qh8",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T15:50:13.539Z"
         }
       ]
     }
@@ -5178,5 +5202,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "dd89c91436a012c23331db4aa55deed01b799c79aac3a3a6f234822edc1ba511",
+    "fullName": "Juliet Bose dasanu",
+    "email": "julietbosedassanou@gmail.com",
+    "username": "bose",
+    "phone": "09022088462",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798213229850-6huh5qh8",
+    "passwordSalt": "8969967f0ce7ba948c5a6fb8caf61c09",
+    "passwordHash": "0d3e85b7eb79ed43a20b1095094f9c910772e871cf7a90e7e4a9156db843d376dc3bfaf5df85447c7b4c4afaa693f36a60f586c11f736f299c3041955f149cf2",
+    "activated": true,
+    "activatedAt": "2026-12-25T15:50:13.539Z"
   }
 ]
