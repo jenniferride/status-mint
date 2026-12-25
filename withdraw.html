@@ -163,6 +163,9 @@ button{cursor:pointer}
 }
 </style>
 <link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
+<!-- CSS_ADSBLOCK_START -->
+<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
+<!-- CSS_ADSBLOCK_END -->
 </head>
 <body>
 <div class="page">
@@ -225,7 +228,7 @@ button{cursor:pointer}
     <section class="withdraw-form page-hidden" id="withdrawForm">
       <div class="section-label">Withdrawal amount</div>
       <input class="amount-input" id="withdrawAmount" type="text" inputmode="decimal" autocomplete="off" placeholder="₦ Enter amount" aria-label="Withdrawal amount">
-      <div class="amount-warning" id="amountWarning" role="alert">Minimum withdrawal amount is ₦50,000.</div>
+      <div class="amount-warning" id="amountWarning" role="alert">Minimum amount is ₦50,000.</div>
       <div class="bank-summary">
         <div class="bank-summary-label">Payout bank account</div>
         <div class="bank-summary-value" id="bankSummary">Bank account details</div>
@@ -379,9 +382,16 @@ function renderBalance(){
   balance.textContent=enabled?money(getBalance()):"Locked";
   balance.classList.toggle("locked",!enabled);
 
-  $("availabilityNote").textContent=enabled
-    ?"Minimum withdrawal amount is ₦50,000."
-    :getLockMessage();
+  if(!enabled){
+    $("availabilityNote").textContent=getLockMessage();
+    $("availabilityNote").classList.remove("warning");
+  }else if(activeWallet==="status"){
+    $("availabilityNote").textContent="Minimum withdrawal amount is ₦50,000.";
+    $("availabilityNote").classList.remove("warning");
+  }else{
+    $("availabilityNote").textContent="Withdraw any available balance.";
+    $("availabilityNote").classList.remove("warning");
+  }
 
   renderTabs();
   renderBankSection();
@@ -438,6 +448,7 @@ function render(){
   renderBalance();
   renderHistory();
 }
+
 function selectWallet(wallet){
   if(!["status","sales"].includes(wallet))return;
   activeWallet=wallet;
@@ -516,19 +527,18 @@ async function refreshFromServer(){
   render();
 }
 
-/* MINIMUM WITHDRAWAL VALIDATION */
-
+/* Minimum validation applies ONLY to Status Wallet. */
 function updateAmountWarning(){
   const amount=parseAmount();
   const hasValue=$("withdrawAmount").value.trim()!=="";
-  const invalid=hasValue&&(!Number.isFinite(amount)||amount<MIN_WITHDRAWAL);
+
+  const invalid=activeWallet==="status"&&hasValue&&
+    (!Number.isFinite(amount)||amount<MIN_WITHDRAWAL);
 
   $("amountWarning").classList.toggle("show",invalid);
   $("withdrawAmount").classList.toggle("invalid",invalid);
 
-  if(invalid){
-    $("amountWarning").textContent="Minimum withdrawal amount is ₦50,000.";
-  }
+  $("amountWarning").textContent="Minimum amount is ₦50,000.";
 
   return !invalid;
 }
@@ -574,16 +584,22 @@ $("withdrawButton").addEventListener("click",async function(){
 
   const amount=parseAmount();
 
-  if(!Number.isFinite(amount)||amount<=0){
+  if(!Number.isFinite(amount)||!Number.isSafeInteger(amount)||amount<=0){
     showToast("Enter a valid withdrawal amount.");
     return;
   }
 
-  if(amount<MIN_WITHDRAWAL){
-    $("amountWarning").textContent="Minimum withdrawal amount is ₦50,000.";
+  // Enforce ₦50,000 only for Status Wallet.
+  if(activeWallet==="status"&&amount<MIN_WITHDRAWAL){
+    $("amountWarning").textContent="Minimum amount is ₦50,000.";
     $("amountWarning").classList.add("show");
     $("withdrawAmount").classList.add("invalid");
-    showToast("Minimum withdrawal amount is ₦50,000.");
+    showToast("Minimum amount is ₦50,000.");
+    return;
+  }
+
+  if(amount>100000000){
+    showToast("Withdrawal amount exceeds the allowed limit.");
     return;
   }
 
