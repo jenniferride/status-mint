@@ -1454,17 +1454,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T15:50:32.450Z"
+      },
+      {
+        "username": "tamszy",
+        "email": "tamaraemiogunuku@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798214409476-m6b76vvc",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T16:01:30.177Z"
       }
     ],
-    "salesBalance": 180125,
-    "referralEarnings": 180125,
+    "salesBalance": 183150,
+    "referralEarnings": 183150,
     "referralStats": {
-      "activatedFriends": 75,
-      "friendsJoined": 75,
-      "qualified": 75,
+      "activatedFriends": 76,
+      "friendsJoined": 76,
+      "qualified": 76,
       "pending": 0,
-      "totalEarnings": 180125,
-      "todayEarnings": 64625,
+      "totalEarnings": 183150,
+      "todayEarnings": 67650,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2365,6 +2377,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T15:50:32.450Z"
+        },
+        {
+          "username": "tamszy",
+          "email": "tamaraemiogunuku@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798214409476-m6b76vvc",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T16:01:30.177Z"
         }
       ]
     }
@@ -5287,5 +5311,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "a5c0a0f9c1924cd71f3efa1553b0c263f2ae647994ff891acb9d10e0023458ff",
+    "fullName": "Ogunuku Tamaraemi",
+    "email": "tamaraemiogunuku@gmail.com",
+    "username": "tamszy",
+    "phone": "08159032941",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798214409476-m6b76vvc",
+    "passwordSalt": "e4d6581bc03b12a52f019f8b82c007ce",
+    "passwordHash": "751753dfaaec2caedf685a8eeb8a3bbd1dc52c4e24185383e46e3a5f35708bedfb92ce836d68bb80dc9315aaf1aae91df659321db1518d388d1bae9bfe845ef2",
+    "activated": true,
+    "activatedAt": "2026-12-25T16:01:30.177Z"
   }
 ]
