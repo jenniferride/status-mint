@@ -1166,17 +1166,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T08:22:35.801Z"
+      },
+      {
+        "username": "veronicachizorbam",
+        "email": "nwanwkoveronica@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798186740792-66785bph",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T08:25:40.002Z"
       }
     ],
-    "salesBalance": 132825,
-    "referralEarnings": 132825,
+    "salesBalance": 138600,
+    "referralEarnings": 138600,
     "referralStats": {
-      "activatedFriends": 53,
-      "friendsJoined": 53,
-      "qualified": 53,
+      "activatedFriends": 54,
+      "friendsJoined": 54,
+      "qualified": 54,
       "pending": 0,
-      "totalEarnings": 132825,
-      "todayEarnings": 17325,
+      "totalEarnings": 138600,
+      "todayEarnings": 23100,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1813,6 +1825,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T08:22:35.801Z"
+        },
+        {
+          "username": "veronicachizorbam",
+          "email": "nwanwkoveronica@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798186740792-66785bph",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T08:25:40.002Z"
         }
       ]
     }
@@ -3850,5 +3874,19 @@
     "passwordHash": "34d253f98c4e2cd04f04b6ad4c57f9f9cdb901bd20c230503b7daca4de39a791c599148b7ef9f044f3b3a89c714a5356872b86203577e12ad7610871e6e0f4f7",
     "activated": true,
     "activatedAt": "2026-12-25T08:22:35.801Z"
+  },
+  {
+    "id": "4a749940b24247f58c0cc432cc5e416554a8189c304487c73b9f5182e2267985",
+    "fullName": "veronica nwanwko",
+    "email": "nwanwkoveronica@gmail.com",
+    "username": "veronicachizorbam",
+    "phone": "08131930009",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798186740792-66785bph",
+    "passwordSalt": "a3293dce8c2b357ea97413485273e848",
+    "passwordHash": "dd59f258df7729304c6234594cc48ffb0967140303802b2dc1431f4081941fa2493f980f2963258520b110c57df40b73ff7a08e822ff46e7e1c41373ff6305fb",
+    "activated": true,
+    "activatedAt": "2026-12-25T08:25:40.002Z"
   }
 ]
