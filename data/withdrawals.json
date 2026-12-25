@@ -24,14 +24,14 @@
     "email": "temitopequeen53@gmail.com",
     "amount": 800,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8140858605",
       "name": "Adesuyan Temitope Queen",
       "bank": "Moniepoint MFB"
     },
     "createdAt": "2026-12-25T19:36:38.914Z",
-    "updatedAt": "2026-12-25T19:36:38.914Z"
+    "updatedAt": "2026-12-25T22:23:27.432Z"
   },
   {
     "id": "SMW-1798205711259-4a80d972d2",
