@@ -404,7 +404,7 @@
         "creditedAt": "2026-12-18T13:16:39.365Z"
       }
     ],
-    "totalBalance": 1000,
+    "totalBalance": 900,
     "withdrawalTransactions": [
       {
         "withdrawalId": "SMW-1797617511451-97e7e05ad8",
@@ -419,6 +419,13 @@
         "amount": 2000,
         "status": "Pending",
         "createdAt": "2026-12-25T13:32:03.327Z"
+      },
+      {
+        "withdrawalId": "SMW-1798205693825-8e4c5532d9",
+        "wallet": "Status Wallet",
+        "amount": 100,
+        "status": "Pending",
+        "createdAt": "2026-12-25T13:34:53.951Z"
       }
     ]
   },
