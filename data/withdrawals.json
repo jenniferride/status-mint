@@ -92,14 +92,14 @@
     "email": "mimi@gmail.com",
     "amount": 3500,
     "wallet": "Status Wallet",
-    "status": "Pending",
+    "status": "Rejected",
     "bankAccount": {
       "number": "08102466975",
       "name": "Osuoha Chidinma",
       "bank": "OPay"
     },
     "createdAt": "2026-12-19T08:58:49.676Z",
-    "updatedAt": "2026-12-19T08:58:49.676Z"
+    "updatedAt": "2026-12-25T17:03:29.798Z"
   },
   {
     "id": "SMW-1797617511451-97e7e05ad8",
