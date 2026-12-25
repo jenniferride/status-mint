@@ -1310,17 +1310,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T10:49:02.947Z"
+      },
+      {
+        "username": "joybaby32",
+        "email": "joybabybassey4@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798196089755-rezsmhez",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T10:56:09.619Z"
       }
     ],
-    "salesBalance": 160875,
-    "referralEarnings": 160875,
+    "salesBalance": 162800,
+    "referralEarnings": 162800,
     "referralStats": {
-      "activatedFriends": 65,
-      "friendsJoined": 65,
-      "qualified": 65,
+      "activatedFriends": 66,
+      "friendsJoined": 66,
+      "qualified": 66,
       "pending": 0,
-      "totalEarnings": 160875,
-      "todayEarnings": 45375,
+      "totalEarnings": 162800,
+      "todayEarnings": 47300,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2101,6 +2113,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T10:49:02.947Z"
+        },
+        {
+          "username": "joybaby32",
+          "email": "joybabybassey4@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798196089755-rezsmhez",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T10:56:09.619Z"
         }
       ]
     }
@@ -4657,5 +4681,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "1f4f1679abf747f3d449fe1b82e84b953b426d295bb84b8101b5a230f38a2d80",
+    "fullName": "Archibong bassey Christiana",
+    "email": "joybabybassey4@gmail.com",
+    "username": "joybaby32",
+    "phone": "09133144468",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798196089755-rezsmhez",
+    "passwordSalt": "627c5da08a457a0730bdb1cd5e3ef0e9",
+    "passwordHash": "81fb4c002e0e6076e106cb48c96f5df2090ee0884a323d9f9ace31704e6e92e15072090a5235fa3c46cd25084b845638742b720825e90f1d572defe4279e57db",
+    "activated": true,
+    "activatedAt": "2026-12-25T10:56:09.619Z"
   }
 ]
