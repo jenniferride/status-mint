@@ -1439,17 +1439,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T15:50:13.539Z"
+      },
+      {
+        "username": "kelvin",
+        "email": "adeolaobashola11@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798213745005-jgtmhhy3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T15:50:32.450Z"
       }
     ],
-    "salesBalance": 178200,
-    "referralEarnings": 178200,
+    "salesBalance": 180125,
+    "referralEarnings": 180125,
     "referralStats": {
-      "activatedFriends": 74,
-      "friendsJoined": 74,
-      "qualified": 74,
+      "activatedFriends": 75,
+      "friendsJoined": 75,
+      "qualified": 75,
       "pending": 0,
-      "totalEarnings": 178200,
-      "todayEarnings": 62700,
+      "totalEarnings": 180125,
+      "todayEarnings": 64625,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2338,6 +2350,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T15:50:13.539Z"
+        },
+        {
+          "username": "kelvin",
+          "email": "adeolaobashola11@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798213745005-jgtmhhy3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T15:50:32.450Z"
         }
       ]
     }
@@ -5216,5 +5240,19 @@
     "passwordHash": "0d3e85b7eb79ed43a20b1095094f9c910772e871cf7a90e7e4a9156db843d376dc3bfaf5df85447c7b4c4afaa693f36a60f586c11f736f299c3041955f149cf2",
     "activated": true,
     "activatedAt": "2026-12-25T15:50:13.539Z"
+  },
+  {
+    "id": "543f9886e9a90d19fffb9d3d353e040b216a66c4748f72de0341baa630247c99",
+    "fullName": "Adeolaobashola folawe",
+    "email": "adeolaobashola11@gmail.com",
+    "username": "kelvin",
+    "phone": "09075795155",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798213745005-jgtmhhy3",
+    "passwordSalt": "bb69b7f5e3f4e7d012c40e8bfa758e2c",
+    "passwordHash": "094f7dbc9757cecbb4d50eed0b19b798b98dcac3178537e9007564cb22d3599e0a49c3f119d7095f9b762696c026f08877899794b68894160a8c789f16f9048a",
+    "activated": true,
+    "activatedAt": "2026-12-25T15:50:32.450Z"
   }
 ]
