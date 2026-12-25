@@ -5621,17 +5621,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T18:26:22.402Z"
+      },
+      {
+        "username": "favyace",
+        "email": "gloryfavour924@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798223457554-ei3ga8ao",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T18:32:49.231Z"
       }
     ],
-    "salesBalance": 3025,
-    "referralEarnings": 3025,
+    "salesBalance": 6050,
+    "referralEarnings": 6050,
     "referralStats": {
-      "activatedFriends": 1,
-      "friendsJoined": 1,
-      "qualified": 1,
+      "activatedFriends": 2,
+      "friendsJoined": 2,
+      "qualified": 2,
       "pending": 0,
-      "totalEarnings": 3025,
-      "todayEarnings": 3025,
+      "totalEarnings": 6050,
+      "todayEarnings": 6050,
       "referrals": [
         {
           "username": "bigfave",
@@ -5644,6 +5656,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T18:26:22.402Z"
+        },
+        {
+          "username": "favyace",
+          "email": "gloryfavour924@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798223457554-ei3ga8ao",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T18:32:49.231Z"
         }
       ]
     }
@@ -5661,5 +5685,19 @@
     "passwordHash": "20b262f588d346a27ed12be1d6781bb93b11d2ddc3ce905a2165aef4a8b233c6f31887eaf8b80ba5c5d35e05dad6b2190ebf137756b88b13d5cfc93283f0cd72",
     "activated": true,
     "activatedAt": "2026-12-25T18:26:22.402Z"
+  },
+  {
+    "id": "7c02da10fa3509d2430f0f286d279d693ecb716eaf3dd9dc29c7521c65d61615",
+    "fullName": "Ugochukwu Gloria",
+    "email": "gloryfavour924@gmail.com",
+    "username": "favyace",
+    "phone": "08110589726",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798223457554-ei3ga8ao",
+    "passwordSalt": "5437d2b9f0bc54b5997d4c44f155b4d4",
+    "passwordHash": "b733e09025df16fd9d5fea4acaefb226417cd59e700dd58c7b33658b36aafc5a38f8657c6d1c719c7760891dd001572f6ca607862959f3c0f8cb7c2ec883cd2a",
+    "activated": true,
+    "activatedAt": "2026-12-25T18:32:49.231Z"
   }
 ]
