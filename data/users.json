@@ -1503,17 +1503,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T17:30:40.786Z"
+      },
+      {
+        "username": "erika",
+        "email": "kingdomerika23@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798220862028-koh8u2a0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T17:50:53.302Z"
       }
     ],
-    "salesBalance": 188925,
-    "referralEarnings": 188925,
+    "salesBalance": 190850,
+    "referralEarnings": 190850,
     "referralStats": {
-      "activatedFriends": 79,
-      "friendsJoined": 79,
-      "qualified": 79,
+      "activatedFriends": 80,
+      "friendsJoined": 80,
+      "qualified": 80,
       "pending": 0,
-      "totalEarnings": 188925,
-      "todayEarnings": 73425,
+      "totalEarnings": 190850,
+      "todayEarnings": 75350,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2462,6 +2474,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T17:30:40.786Z"
+        },
+        {
+          "username": "erika",
+          "email": "kingdomerika23@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798220862028-koh8u2a0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T17:50:53.302Z"
         }
       ]
     }
@@ -5518,5 +5542,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "5c85f55a439fe6c2a96531169c5d22144a2e7bc6b043b25d192d616a3e0499d1",
+    "fullName": "Magdalene Anthony john",
+    "email": "kingdomerika23@gmail.com",
+    "username": "erika",
+    "phone": "07013857474",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798220862028-koh8u2a0",
+    "passwordSalt": "535e608b76b666fddc029ad52ffa4d91",
+    "passwordHash": "bc938a1a7c80b3ffaff606387781adadd4bedd9110aefee58c6194509f0535af8d6147df138f27846bffd3219a6b12f71fb1eab34d86a0354d8d48ea4fb58aab",
+    "activated": true,
+    "activatedAt": "2026-12-25T17:50:53.302Z"
   }
 ]
