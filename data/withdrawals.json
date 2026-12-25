@@ -58,14 +58,14 @@
     "email": "samuelbeatrice2020@gmail.com",
     "amount": 7000,
     "wallet": "Status Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8161356368",
       "name": "Samuel Beatrice Meelubari",
       "bank": "PalmPay"
     },
     "createdAt": "2026-12-25T11:48:40.545Z",
-    "updatedAt": "2026-12-25T11:48:40.545Z"
+    "updatedAt": "2026-12-25T15:34:52.655Z"
   },
   {
     "id": "SMW-1798108307087-c1094d4c17",
