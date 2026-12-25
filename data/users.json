@@ -6038,6 +6038,13 @@
         "amount": 800,
         "status": "Pending",
         "createdAt": "2026-12-25T19:36:38.914Z"
+      },
+      {
+        "withdrawalId": "SMW-1798234192903-9baff1dcc3",
+        "wallet": "Sales Wallet",
+        "amount": 40000,
+        "status": "Pending",
+        "createdAt": "2026-12-25T21:29:53.007Z"
       }
     ]
   },
