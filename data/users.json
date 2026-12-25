@@ -3887,6 +3887,15 @@
     "passwordSalt": "a3293dce8c2b357ea97413485273e848",
     "passwordHash": "dd59f258df7729304c6234594cc48ffb0967140303802b2dc1431f4081941fa2493f980f2963258520b110c57df40b73ff7a08e822ff46e7e1c41373ff6305fb",
     "activated": true,
-    "activatedAt": "2026-12-25T08:25:40.002Z"
+    "activatedAt": "2026-12-25T08:25:40.002Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-25_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 1750,
+        "creditedAt": "2026-12-25T08:26:40.971Z"
+      }
+    ],
+    "totalBalance": 1750
   }
 ]
