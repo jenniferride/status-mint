@@ -1575,17 +1575,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T21:29:33.929Z"
+      },
+      {
+        "username": "princess001",
+        "email": "ifedimmajoy924@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798234032510-w9j4mljw",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T21:32:07.217Z"
       }
     ],
-    "salesBalance": 204325,
-    "referralEarnings": 204325,
+    "salesBalance": 206250,
+    "referralEarnings": 206250,
     "referralStats": {
-      "activatedFriends": 85,
-      "friendsJoined": 85,
-      "qualified": 85,
+      "activatedFriends": 86,
+      "friendsJoined": 86,
+      "qualified": 86,
       "pending": 0,
-      "totalEarnings": 204325,
-      "todayEarnings": 88825,
+      "totalEarnings": 206250,
+      "todayEarnings": 90750,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2606,6 +2618,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T21:29:33.929Z"
+        },
+        {
+          "username": "princess001",
+          "email": "ifedimmajoy924@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798234032510-w9j4mljw",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T21:32:07.217Z"
         }
       ]
     }
@@ -6735,5 +6759,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "2c5fc8f2b009e17e3ff270536aa2fc3f8e7edca99750b5196a986763450c8498",
+    "fullName": "Ifedimma princess",
+    "email": "ifedimmajoy924@gmail.com",
+    "username": "princess001",
+    "phone": "09069623610",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798234032510-w9j4mljw",
+    "passwordSalt": "c87c121dd469bd02c03a036fabd063e4",
+    "passwordHash": "644459e6f15250afe6dec9378fd95c8b88815a2d4e037d47178a054fb42d51c2a7caa85e682e92e63fd0f7edde7d206eeaef322e53362ee4e477cfd11ccb087a",
+    "activated": true,
+    "activatedAt": "2026-12-25T21:32:07.217Z"
   }
 ]
