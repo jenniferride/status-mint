@@ -1190,17 +1190,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T08:49:56.121Z"
+      },
+      {
+        "username": "nofisat",
+        "email": "olasuponofisat2002@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798188456846-jluyegdh",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T08:49:57.059Z"
       }
     ],
-    "salesBalance": 140525,
-    "referralEarnings": 140525,
+    "salesBalance": 142450,
+    "referralEarnings": 142450,
     "referralStats": {
-      "activatedFriends": 55,
-      "friendsJoined": 55,
-      "qualified": 55,
+      "activatedFriends": 56,
+      "friendsJoined": 56,
+      "qualified": 56,
       "pending": 0,
-      "totalEarnings": 140525,
-      "todayEarnings": 25025,
+      "totalEarnings": 142450,
+      "todayEarnings": 26950,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1861,6 +1873,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T08:49:56.121Z"
+        },
+        {
+          "username": "nofisat",
+          "email": "olasuponofisat2002@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798188456846-jluyegdh",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T08:49:57.059Z"
         }
       ]
     }
@@ -4007,5 +4031,19 @@
     "passwordHash": "d8aa6ff630850c732e63f6e622dc49461f99e73e4a968d68a1d22c9df531fb939af266c98ccd36f909926084a9c6daf1728f9b78ffebfacfc3b253d2b72edb06",
     "activated": true,
     "activatedAt": "2026-12-25T08:49:56.121Z"
+  },
+  {
+    "id": "0a0088a6c49f45663677dbad7798414a10ac3c46dddd5cad7bf087cee0cd6d3d",
+    "fullName": "Olasupo nofisat",
+    "email": "olasuponofisat2002@gmail.com",
+    "username": "nofisat",
+    "phone": "08069061091",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798188456846-jluyegdh",
+    "passwordSalt": "3f0df8718f3023ea417da1fd121ee61a",
+    "passwordHash": "15f388a954e22e854521d3a110b538388d9db7a0504cf8a2c0fb9eaee1d6b177a678b6204c97c068bd52794361ed33dd62c22c0f59d233d2ac7c6909dc72fcb9",
+    "activated": true,
+    "activatedAt": "2026-12-25T08:49:57.059Z"
   }
 ]
