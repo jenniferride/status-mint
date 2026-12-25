@@ -4893,8 +4893,14 @@
         "brandId": "b-jumia",
         "amount": 1750,
         "creditedAt": "2026-12-25T13:23:16.458Z"
+      },
+      {
+        "transactionId": "2026-12-25_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 1750,
+        "creditedAt": "2026-12-25T13:23:23.907Z"
       }
     ],
-    "totalBalance": 1750
+    "totalBalance": 3500
   }
 ]
