@@ -5693,17 +5693,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T19:28:29.751Z"
+      },
+      {
+        "username": "victor678",
+        "email": "victoradeloye10@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798227714611-5gdpeydn",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T19:43:44.234Z"
       }
     ],
-    "salesBalance": 17875,
-    "referralEarnings": 17875,
+    "salesBalance": 20900,
+    "referralEarnings": 20900,
     "referralStats": {
-      "activatedFriends": 5,
-      "friendsJoined": 5,
-      "qualified": 5,
+      "activatedFriends": 6,
+      "friendsJoined": 6,
+      "qualified": 6,
       "pending": 0,
-      "totalEarnings": 17875,
-      "todayEarnings": 17875,
+      "totalEarnings": 20900,
+      "todayEarnings": 20900,
       "referrals": [
         {
           "username": "bigfave",
@@ -5764,6 +5776,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T19:28:29.751Z"
+        },
+        {
+          "username": "victor678",
+          "email": "victoradeloye10@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798227714611-5gdpeydn",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T19:43:44.234Z"
         }
       ]
     },
@@ -6052,5 +6076,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "92c23283a4e5931dfa69a2ce60051aea8cf0aa307ee45051f2130a917891a332",
+    "fullName": "Adeloye victor ayodeji",
+    "email": "victoradeloye10@gmail.com",
+    "username": "victor678",
+    "phone": "08136261698",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798227714611-5gdpeydn",
+    "passwordSalt": "56a207720caf57fdd305e09c15f427d3",
+    "passwordHash": "709a1ab5a41d7c45d15f178522ecf2524903f5b06842fb84f77f5a1805ddeb88e95d19c9f0e174b921c479f50f1e896b3e7fe41498244538fe5aff563bbcfcc5",
+    "activated": true,
+    "activatedAt": "2026-12-25T19:43:44.234Z"
   }
 ]
