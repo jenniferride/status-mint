@@ -6,5 +6,5 @@
   "statusReward": 750,
   "withdrawalsEnabled": true,
   "statusWalletEnabled": false,
-  "salesWalletEnabled": false
+  "salesWalletEnabled": true
 }
