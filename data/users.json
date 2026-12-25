@@ -5681,17 +5681,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T19:23:03.852Z"
+      },
+      {
+        "username": "bamidele78",
+        "email": "abdulrahmananimasaun80@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798226825034-gp9xfx0t",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T19:28:29.751Z"
       }
     ],
-    "salesBalance": 12100,
-    "referralEarnings": 12100,
+    "salesBalance": 17875,
+    "referralEarnings": 17875,
     "referralStats": {
-      "activatedFriends": 4,
-      "friendsJoined": 4,
-      "qualified": 4,
+      "activatedFriends": 5,
+      "friendsJoined": 5,
+      "qualified": 5,
       "pending": 0,
-      "totalEarnings": 12100,
-      "todayEarnings": 12100,
+      "totalEarnings": 17875,
+      "todayEarnings": 17875,
       "referrals": [
         {
           "username": "bigfave",
@@ -5740,6 +5752,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T19:23:03.852Z"
+        },
+        {
+          "username": "bamidele78",
+          "email": "abdulrahmananimasaun80@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798226825034-gp9xfx0t",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T19:28:29.751Z"
         }
       ]
     }
@@ -5960,5 +5984,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "7fd1f30ae71b53dd4638ff932b6cea67b9cfd33dbc5288cf776452e2b035d56c",
+    "fullName": "Abdulrahman Animasaun Bamidele",
+    "email": "abdulrahmananimasaun80@gmail.com",
+    "username": "bamidele78",
+    "phone": "09063372151",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798226825034-gp9xfx0t",
+    "passwordSalt": "f5081d2c88d8a0dec6ca058a6d2f3ba4",
+    "passwordHash": "63f24e019257b1ca1d1549727a9b1d09aef3bd006bf4298d3a08df598c0d7bdad628f63351168dcd108fb82ad70078861ccc906d5336dea46ac3b01a0028cfb9",
+    "activated": true,
+    "activatedAt": "2026-12-25T19:28:29.751Z"
   }
 ]
