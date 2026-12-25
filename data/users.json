@@ -5608,6 +5608,58 @@
     "passwordSalt": "86ff8431285fb64517ce6bd59577cfae",
     "passwordHash": "f74152cc755ab05e1781b680741a1d7840ea305a1878c7aa017381ad54fa3fcbdd6b657444b7ec846a7daef7289790d1eb8607509a301071d7b5b493e4128a2d",
     "activated": true,
-    "activatedAt": "2026-12-25T17:59:49.367Z"
+    "activatedAt": "2026-12-25T17:59:49.367Z",
+    "referrals": [
+      {
+        "username": "bigfave",
+        "email": "favouremmanuel7824@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798223097907-42hz60dk",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T18:26:22.402Z"
+      }
+    ],
+    "salesBalance": 3025,
+    "referralEarnings": 3025,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 3025,
+      "todayEarnings": 3025,
+      "referrals": [
+        {
+          "username": "bigfave",
+          "email": "favouremmanuel7824@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798223097907-42hz60dk",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T18:26:22.402Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "d28dc9a5d02403953146eb08b66b87e936e3bdd762883534f64d3888e76eb9ab",
+    "fullName": "Oyigada favour kosisochukwu",
+    "email": "favouremmanuel7824@gmail.com",
+    "username": "bigfave",
+    "phone": "07072810802",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798223097907-42hz60dk",
+    "passwordSalt": "98ce1dea46a56aa19ec593a7823d726a",
+    "passwordHash": "20b262f588d346a27ed12be1d6781bb93b11d2ddc3ce905a2165aef4a8b233c6f31887eaf8b80ba5c5d35e05dad6b2190ebf137756b88b13d5cfc93283f0cd72",
+    "activated": true,
+    "activatedAt": "2026-12-25T18:26:22.402Z"
   }
 ]
