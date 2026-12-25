@@ -1527,17 +1527,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T17:59:49.367Z"
+      },
+      {
+        "username": "sunny_auggie",
+        "email": "osoguijeoma@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798226171807-fpfs3pby",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T19:18:26.105Z"
       }
     ],
-    "salesBalance": 196625,
-    "referralEarnings": 196625,
+    "salesBalance": 198550,
+    "referralEarnings": 198550,
     "referralStats": {
-      "activatedFriends": 81,
-      "friendsJoined": 81,
-      "qualified": 81,
+      "activatedFriends": 82,
+      "friendsJoined": 82,
+      "qualified": 82,
       "pending": 0,
-      "totalEarnings": 196625,
-      "todayEarnings": 81125,
+      "totalEarnings": 198550,
+      "todayEarnings": 83050,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2510,6 +2522,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T17:59:49.367Z"
+        },
+        {
+          "username": "sunny_auggie",
+          "email": "osoguijeoma@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798226171807-fpfs3pby",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T19:18:26.105Z"
         }
       ]
     }
@@ -5812,5 +5836,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "847856a9839dde66f2ebf32ff3dc621e28634aeb0caebd7fc97b13df87e9f684",
+    "fullName": "Osogu Ijeoma Augustina",
+    "email": "osoguijeoma@gmail.com",
+    "username": "sunny_auggie",
+    "phone": "09069042299",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798226171807-fpfs3pby",
+    "passwordSalt": "9c722fbff97930d7ec01860bd38bd488",
+    "passwordHash": "d0586c417f2de57cf48c182c628291f1c6182f2ce5449de167ccfdb65f15cb74993eecd305829bf1730d7a18536ea1c0f60dc474a322e283a4bfcf69cdaa0e79",
+    "activated": true,
+    "activatedAt": "2026-12-25T19:18:26.105Z"
   }
 ]
