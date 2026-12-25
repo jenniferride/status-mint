@@ -1214,17 +1214,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T08:55:56.067Z"
+      },
+      {
+        "username": "goodnew",
+        "email": "goodnewsfx1@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798188729327-edi5ip7u",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T08:58:31.498Z"
       }
     ],
-    "salesBalance": 144375,
-    "referralEarnings": 144375,
+    "salesBalance": 146300,
+    "referralEarnings": 146300,
     "referralStats": {
-      "activatedFriends": 57,
-      "friendsJoined": 57,
-      "qualified": 57,
+      "activatedFriends": 58,
+      "friendsJoined": 58,
+      "qualified": 58,
       "pending": 0,
-      "totalEarnings": 144375,
-      "todayEarnings": 28875,
+      "totalEarnings": 146300,
+      "todayEarnings": 30800,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1909,6 +1921,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T08:55:56.067Z"
+        },
+        {
+          "username": "goodnew",
+          "email": "goodnewsfx1@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798188729327-edi5ip7u",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T08:58:31.498Z"
         }
       ]
     }
@@ -4134,5 +4158,19 @@
       }
     ],
     "totalBalance": 1750
+  },
+  {
+    "id": "0c4469b526ee9f219b5cf97dfb41b08c614de1feb53568f3fd83e6fca30f6173",
+    "fullName": "Goodnews Fx",
+    "email": "goodnewsfx1@gmail.com",
+    "username": "goodnew",
+    "phone": "07071094373",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798188729327-edi5ip7u",
+    "passwordSalt": "105d50cd9e47e3fff4c1725303e540fa",
+    "passwordHash": "0535509ef9a89b88bccef32b08dda87ae15329e5950181eb000f83d3499bfde56f7b13377397facaca3cfc10760193dce0a44aecff04345a9374ff4cbf6b973d",
+    "activated": true,
+    "activatedAt": "2026-12-25T08:58:31.498Z"
   }
 ]
