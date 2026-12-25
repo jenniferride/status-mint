@@ -1118,17 +1118,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-24T23:49:38.878Z"
+      },
+      {
+        "username": "emmanuel78",
+        "email": "seej7371@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798184107121-2yeebm8f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T07:37:05.286Z"
       }
     ],
-    "salesBalance": 121275,
-    "referralEarnings": 121275,
+    "salesBalance": 123200,
+    "referralEarnings": 123200,
     "referralStats": {
-      "activatedFriends": 49,
-      "friendsJoined": 49,
-      "qualified": 49,
+      "activatedFriends": 50,
+      "friendsJoined": 50,
+      "qualified": 50,
       "pending": 0,
-      "totalEarnings": 121275,
-      "todayEarnings": 5775,
+      "totalEarnings": 123200,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1717,6 +1729,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-24T23:49:38.878Z"
+        },
+        {
+          "username": "emmanuel78",
+          "email": "seej7371@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798184107121-2yeebm8f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T07:37:05.286Z"
         }
       ]
     }
@@ -3552,5 +3576,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "ce0d77f82cbebb09c384e28989e55f76b14c1e2faeaf1203d644202a8beaa2fb",
+    "fullName": "Nwankwo Chukwuemeka",
+    "email": "seej7371@gmail.com",
+    "username": "emmanuel78",
+    "phone": "09018291368",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798184107121-2yeebm8f",
+    "passwordSalt": "09aae038d933d948ff0fe895a28cdc3d",
+    "passwordHash": "dad46c9c390f3a50383fce2d74a2b5cc7150d6647b31259ec17de143ebbf5060d1eedf1a4cb5ac544a175201a676efb9dcf1b72a286334f33e767b51a63b0907",
+    "activated": true,
+    "activatedAt": "2026-12-25T07:37:05.286Z"
   }
 ]
