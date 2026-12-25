@@ -1496,38 +1496,63 @@ $("needHelpButton").addEventListener("click",()=>{
   openSupport();
 });
 
-/* LOGOUT */
-$("logoutButton").addEventListener("click",async()=>{
-  const button=$("logoutButton");
-  button.disabled=true;
 
-  let token=localStorage.getItem(SESSION_KEY);
+/* LOGOUT — COMPLETE BROWSER ACCOUNT RESET */
 
-  if(!token){
-    token=sessionStorage.getItem(SESSION_KEY);
+$("logoutButton").addEventListener("click", () => {
+
+  const button = $("logoutButton");
+  button.disabled = true;
+
+  try {
+
+    // Preserve the user's theme preference.
+    const savedTheme = localStorage.getItem(THEME_KEY);
+
+    // Remove all STATUSMINT browser data.
+    // This clears old account profiles, activation flags,
+    // balances, referral data, sessions and cached flags.
+    Object.keys(localStorage).forEach(key => {
+      if (
+        key.startsWith("statusmint_") &&
+        key !== THEME_KEY
+      ) {
+        localStorage.removeItem(key);
+      }
+    });
+
+    // Clear temporary registration and payment data.
+    Object.keys(sessionStorage).forEach(key => {
+      if (key.startsWith("statusmint_")) {
+        sessionStorage.removeItem(key);
+      }
+    });
+
+    // Explicitly clear the primary account keys.
+    localStorage.removeItem(PROFILE_KEY);
+    localStorage.removeItem(ACTIVATION_KEY);
+    localStorage.removeItem(SESSION_KEY);
+    localStorage.removeItem(REFERRER_KEY);
+
+    sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
+    sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+
+    // Restore the saved theme preference.
+    if (savedTheme !== null) {
+      localStorage.setItem(THEME_KEY, savedTheme);
+    }
+
+  } catch (error) {
+    console.error("STATUSMINT logout error:", error);
   }
 
-  try{
-    await fetch("/api/logout",{
-      method:"POST",
-      credentials:"include",
-      headers:{
-        "Content-Type":"application/json",
-        ...(token?{"Authorization":"Bearer "+token}:{})
-      },
-      body:JSON.stringify({})
-    });
-  }catch(error){}
-
-  localStorage.removeItem(SESSION_KEY);
-  sessionStorage.removeItem(SESSION_KEY);
-
-  sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
-  sessionStorage.removeItem(PENDING_PAYMENT_KEY);
-
   closeDrawer();
-  window.location.assign("/?mode=login");
+
+  // Start a fresh login/registration flow.
+  window.location.replace("/?mode=login");
+
 });
+
 
 /* CHECKOUT */
 document.querySelectorAll("[data-plan]").forEach(btn=>{
