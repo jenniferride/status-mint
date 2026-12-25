@@ -24,14 +24,14 @@
     "email": "victorsuccess@gmail.com",
     "amount": 100,
     "wallet": "Status Wallet",
-    "status": "Pending",
+    "status": "Rejected",
     "bankAccount": {
       "number": "8555333698",
       "name": "Oookv igh",
       "bank": "Access Bank (Diamond)"
     },
     "createdAt": "2026-12-25T13:34:53.951Z",
-    "updatedAt": "2026-12-25T13:34:53.951Z"
+    "updatedAt": "2026-12-25T15:53:58.595Z"
   },
   {
     "id": "SMW-1798205523207-4e9b4b95ba",
