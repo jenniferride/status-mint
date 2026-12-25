@@ -1491,17 +1491,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T17:04:00.606Z"
+      },
+      {
+        "username": "solomoll",
+        "email": "solomondanjuma019@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798219788745-rp9t5iok",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T17:30:40.786Z"
       }
     ],
-    "salesBalance": 187000,
-    "referralEarnings": 187000,
+    "salesBalance": 188925,
+    "referralEarnings": 188925,
     "referralStats": {
-      "activatedFriends": 78,
-      "friendsJoined": 78,
-      "qualified": 78,
+      "activatedFriends": 79,
+      "friendsJoined": 79,
+      "qualified": 79,
       "pending": 0,
-      "totalEarnings": 187000,
-      "todayEarnings": 71500,
+      "totalEarnings": 188925,
+      "todayEarnings": 73425,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2438,6 +2450,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T17:04:00.606Z"
+        },
+        {
+          "username": "solomoll",
+          "email": "solomondanjuma019@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798219788745-rp9t5iok",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T17:30:40.786Z"
         }
       ]
     }
@@ -5465,5 +5489,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "9acfc0c318676325fae0bccddb8948aad0a7531cb7ee21fc9c2290865e6fe3fc",
+    "fullName": "Danjuma Solomon",
+    "email": "solomondanjuma019@gmail.com",
+    "username": "solomoll",
+    "phone": "07033745046",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798219788745-rp9t5iok",
+    "passwordSalt": "9fb1cb5b4951567c3c89e5a357ff53f9",
+    "passwordHash": "3bcc2f18f0a2a01abe482dc7547d446257d117f17eaf94c700323d9683c35d4971487765f49ec0df6d267bc926e309982f1f7c09477a7a74071388538fa51b1a",
+    "activated": true,
+    "activatedAt": "2026-12-25T17:30:40.786Z"
   }
 ]
