@@ -5669,17 +5669,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T18:48:38.505Z"
+      },
+      {
+        "username": "aanuoluwaposi",
+        "email": "sekonitemitope915@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798226499023-1mzspmz7",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T19:23:03.852Z"
       }
     ],
-    "salesBalance": 9075,
-    "referralEarnings": 9075,
+    "salesBalance": 12100,
+    "referralEarnings": 12100,
     "referralStats": {
-      "activatedFriends": 3,
-      "friendsJoined": 3,
-      "qualified": 3,
+      "activatedFriends": 4,
+      "friendsJoined": 4,
+      "qualified": 4,
       "pending": 0,
-      "totalEarnings": 9075,
-      "todayEarnings": 9075,
+      "totalEarnings": 12100,
+      "todayEarnings": 12100,
       "referrals": [
         {
           "username": "bigfave",
@@ -5716,6 +5728,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T18:48:38.505Z"
+        },
+        {
+          "username": "aanuoluwaposi",
+          "email": "sekonitemitope915@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798226499023-1mzspmz7",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T19:23:03.852Z"
         }
       ]
     }
@@ -5889,5 +5913,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "33e6e97988f6dd786a75c39220a85d191d56eb79704b3b81892d344d046cc6d3",
+    "fullName": "Sekoni Temitope",
+    "email": "sekonitemitope915@gmail.com",
+    "username": "aanuoluwaposi",
+    "phone": "07025981600",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798226499023-1mzspmz7",
+    "passwordSalt": "a8fa6747a48ed3a787f4672761467a3c",
+    "passwordHash": "8589a7dc0ddb230c8936ae028ba2ff165efb2c466c131c68a9f694e11495290e20defcf260b8e4c762f958ed0f0166cb9fb84e8f9b84b4490b024187f1b28318",
+    "activated": true,
+    "activatedAt": "2026-12-25T19:23:03.852Z"
   }
 ]
