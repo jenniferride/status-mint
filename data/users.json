@@ -1262,17 +1262,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T10:00:09.649Z"
+      },
+      {
+        "username": "precious456",
+        "email": "attahakayi@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798194980213-205m46o6",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T10:39:54.485Z"
       }
     ],
-    "salesBalance": 153175,
-    "referralEarnings": 153175,
+    "salesBalance": 155100,
+    "referralEarnings": 155100,
     "referralStats": {
-      "activatedFriends": 61,
-      "friendsJoined": 61,
-      "qualified": 61,
+      "activatedFriends": 62,
+      "friendsJoined": 62,
+      "qualified": 62,
       "pending": 0,
-      "totalEarnings": 153175,
-      "todayEarnings": 37675,
+      "totalEarnings": 155100,
+      "todayEarnings": 39600,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2005,6 +2017,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T10:00:09.649Z"
+        },
+        {
+          "username": "precious456",
+          "email": "attahakayi@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798194980213-205m46o6",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T10:39:54.485Z"
         }
       ]
     }
@@ -4430,5 +4454,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "e92e8dd52d3c85c1203b40e52ee68ca263792a9b1287ca42eae13a9c2b1f65e4",
+    "fullName": "Precious Charles",
+    "email": "attahakayi@gmail.com",
+    "username": "precious456",
+    "phone": "08061717880",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798194980213-205m46o6",
+    "passwordSalt": "fd524d9aba315aaa0b2663100ca3ed05",
+    "passwordHash": "4e4647fc643fbb645fcfb4f5821a09fec82ff4683aae01ba376eaf1ebb59a391ae699357db597eab8eeff16a64c470ff9dbcb652681cbed7f0eeaf22686a4cf1",
+    "activated": true,
+    "activatedAt": "2026-12-25T10:39:54.485Z"
   }
 ]
