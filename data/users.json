@@ -1334,17 +1334,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T11:14:20.427Z"
+      },
+      {
+        "username": "amarachi",
+        "email": "samuelamarachi115@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798198505664-fbffb81c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T11:38:32.996Z"
       }
     ],
-    "salesBalance": 164725,
-    "referralEarnings": 164725,
+    "salesBalance": 166650,
+    "referralEarnings": 166650,
     "referralStats": {
-      "activatedFriends": 67,
-      "friendsJoined": 67,
-      "qualified": 67,
+      "activatedFriends": 68,
+      "friendsJoined": 68,
+      "qualified": 68,
       "pending": 0,
-      "totalEarnings": 164725,
-      "todayEarnings": 49225,
+      "totalEarnings": 166650,
+      "todayEarnings": 51150,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2149,6 +2161,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T11:14:20.427Z"
+        },
+        {
+          "username": "amarachi",
+          "email": "samuelamarachi115@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798198505664-fbffb81c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T11:38:32.996Z"
         }
       ]
     }
@@ -4763,5 +4787,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "e7a71e07e65c1b6f1a5e82a438eb9cc2adf044d4999fd0527c01c50284d28415",
+    "fullName": "Amarachi Samuel",
+    "email": "samuelamarachi115@gmail.com",
+    "username": "amarachi",
+    "phone": "08074440533",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798198505664-fbffb81c",
+    "passwordSalt": "8e2e7f60c2e69a5fa41e598629414e6b",
+    "passwordHash": "a45b60ff3c88da4432de338b89971506d30a95c4dbf03ec54c293e12ebc00681e56b2f3580e5c7324d28d9861fad37db9bfc6e3cf7c76906451db9806d6d3a8c",
+    "activated": true,
+    "activatedAt": "2026-12-25T11:38:32.996Z"
   }
 ]
