@@ -1238,17 +1238,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T09:01:26.293Z"
+      },
+      {
+        "username": "immanuel",
+        "email": "immanuelharford539@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798191552605-1kd295tp",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T09:42:56.625Z"
       }
     ],
-    "salesBalance": 149325,
-    "referralEarnings": 149325,
+    "salesBalance": 151250,
+    "referralEarnings": 151250,
     "referralStats": {
-      "activatedFriends": 59,
-      "friendsJoined": 59,
-      "qualified": 59,
+      "activatedFriends": 60,
+      "friendsJoined": 60,
+      "qualified": 60,
       "pending": 0,
-      "totalEarnings": 149325,
-      "todayEarnings": 33825,
+      "totalEarnings": 151250,
+      "todayEarnings": 35750,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1957,6 +1969,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T09:01:26.293Z"
+        },
+        {
+          "username": "immanuel",
+          "email": "immanuelharford539@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798191552605-1kd295tp",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T09:42:56.625Z"
         }
       ]
     }
@@ -4294,5 +4318,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "571a512a296dd697de6d5b0f8e2dc725a5d1779544dc75c76068e6a46b04f034",
+    "fullName": "Immanuel Harford",
+    "email": "immanuelharford539@gmail.com",
+    "username": "immanuel",
+    "phone": "07062230997",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798191552605-1kd295tp",
+    "passwordSalt": "11907e111c3ddec7b7089fb13ea3dd41",
+    "passwordHash": "0181d0b6b9a4f73030834c90792eb05abd56af9feef2cb575fc5f33356a2ad8f396bd13d970c7ba73c36a37aa2eb1ed65e9ab28682b3b5b0ccb1a47bf58a06fd",
+    "activated": true,
+    "activatedAt": "2026-12-25T09:42:56.625Z"
   }
 ]
