@@ -5765,17 +5765,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T20:51:55.578Z"
+      },
+      {
+        "username": "queen67",
+        "email": "godwinayoka518@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798231993760-tf86v37k",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T20:54:31.686Z"
       }
     ],
-    "salesBalance": 28875,
-    "referralEarnings": 28875,
+    "salesBalance": 31900,
+    "referralEarnings": 31900,
     "referralStats": {
-      "activatedFriends": 9,
-      "friendsJoined": 9,
-      "qualified": 9,
+      "activatedFriends": 10,
+      "friendsJoined": 10,
+      "qualified": 10,
       "pending": 0,
-      "totalEarnings": 28875,
-      "todayEarnings": 28875,
+      "totalEarnings": 31900,
+      "todayEarnings": 31900,
       "referrals": [
         {
           "username": "bigfave",
@@ -5884,6 +5896,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T20:51:55.578Z"
+        },
+        {
+          "username": "queen67",
+          "email": "godwinayoka518@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798231993760-tf86v37k",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T20:54:31.686Z"
         }
       ]
     },
@@ -6371,5 +6395,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "33e44933898a5c5ff2759d3c89bc4006ac952e0f02e08bf1936e36af93ee4456",
+    "fullName": "Godwin Rita",
+    "email": "godwinayoka518@gmail.com",
+    "username": "queen67",
+    "phone": "08102535442",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798231993760-tf86v37k",
+    "passwordSalt": "ddab5ee20021e8734a623c98c5a1f10b",
+    "passwordHash": "97d2b08efe565aebf7f14fa0e02fd4038f4846a7355073e1af58f373d77211a6c7e4e1d918f969862462bbd4a544a47a4abb635110cc3a60e10161f3149d1225",
+    "activated": true,
+    "activatedAt": "2026-12-25T20:54:31.686Z"
   }
 ]
