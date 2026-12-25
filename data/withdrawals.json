@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798205711259-4a80d972d2",
+    "userId": "9424cb55835d15fb75706ca9d3e013ebddf676b9ce298606eb19d4b333aa9454",
+    "username": "Successo",
+    "fullName": "Victor Success",
+    "email": "victorsuccess@gmail.com",
+    "amount": 100,
+    "wallet": "Status Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8555333698",
+      "name": "Oookv igh",
+      "bank": "Access Bank (Diamond)"
+    },
+    "createdAt": "2026-12-25T13:35:11.374Z",
+    "updatedAt": "2026-12-25T13:35:11.374Z"
+  },
+  {
     "id": "SMW-1798205693825-8e4c5532d9",
     "userId": "9424cb55835d15fb75706ca9d3e013ebddf676b9ce298606eb19d4b333aa9454",
     "username": "Successo",
