@@ -1226,17 +1226,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T08:58:31.498Z"
+      },
+      {
+        "username": "donwale",
+        "email": "donwale001@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798189136441-58nmbic6",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T09:01:26.293Z"
       }
     ],
-    "salesBalance": 146300,
-    "referralEarnings": 146300,
+    "salesBalance": 149325,
+    "referralEarnings": 149325,
     "referralStats": {
-      "activatedFriends": 58,
-      "friendsJoined": 58,
-      "qualified": 58,
+      "activatedFriends": 59,
+      "friendsJoined": 59,
+      "qualified": 59,
       "pending": 0,
-      "totalEarnings": 146300,
-      "todayEarnings": 30800,
+      "totalEarnings": 149325,
+      "todayEarnings": 33825,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1933,6 +1945,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T08:58:31.498Z"
+        },
+        {
+          "username": "donwale",
+          "email": "donwale001@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798189136441-58nmbic6",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T09:01:26.293Z"
         }
       ]
     }
@@ -4193,5 +4217,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "51ba7769fb1bae8f77b866fc9a285521df919f3d18e75fe6dce87183df50e80e",
+    "fullName": "Fidelis ugwu",
+    "email": "donwale001@gmail.com",
+    "username": "donwale",
+    "phone": "08079532970",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798189136441-58nmbic6",
+    "passwordSalt": "ef8223bea7ef41b17309e14a76df3d68",
+    "passwordHash": "09bda46527db0cae403f3187e8fd1efde74871968abaad578066adf2a72acb08adc6da700e1feb39adcc8f7b833e22d5e7833594ec59f69e2e52005ee831ead8",
+    "activated": true,
+    "activatedAt": "2026-12-25T09:01:26.293Z"
   }
 ]
