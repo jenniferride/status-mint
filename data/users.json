@@ -1142,17 +1142,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T07:40:58.387Z"
+      },
+      {
+        "username": "fathia",
+        "email": "therealnikkyfathy@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798184764806-h7xllxlm",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T07:48:56.555Z"
       }
     ],
-    "salesBalance": 128975,
-    "referralEarnings": 128975,
+    "salesBalance": 130900,
+    "referralEarnings": 130900,
     "referralStats": {
-      "activatedFriends": 51,
-      "friendsJoined": 51,
-      "qualified": 51,
+      "activatedFriends": 52,
+      "friendsJoined": 52,
+      "qualified": 52,
       "pending": 0,
-      "totalEarnings": 128975,
-      "todayEarnings": 13475,
+      "totalEarnings": 130900,
+      "todayEarnings": 15400,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1765,6 +1777,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T07:40:58.387Z"
+        },
+        {
+          "username": "fathia",
+          "email": "therealnikkyfathy@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798184764806-h7xllxlm",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T07:48:56.555Z"
         }
       ]
     }
@@ -3705,5 +3729,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "79302538ac5b25585ec351a12d6034f0bfa2023b72afd74b75996767cda45d28",
+    "fullName": "Adekunle fathia folashade",
+    "email": "therealnikkyfathy@gmail.com",
+    "username": "fathia",
+    "phone": "09139058237",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798184764806-h7xllxlm",
+    "passwordSalt": "fc42121c5aa3fae08ecfe171a297fa13",
+    "passwordHash": "9ab8c3dd6eb73fd851f9bdd0adea5dff1a15b32b6533216dacdaae22362e7d3fa2de84ae22f456232c5f57cd54aaaca3ab2ef2d6fc673ff9500a70df3457fcf2",
+    "activated": true,
+    "activatedAt": "2026-12-25T07:48:56.555Z"
   }
 ]
