@@ -1178,17 +1178,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T08:25:40.002Z"
+      },
+      {
+        "username": "unity",
+        "email": "unityblessingforlife@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798187880002-crteg5ap",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T08:49:56.121Z"
       }
     ],
-    "salesBalance": 138600,
-    "referralEarnings": 138600,
+    "salesBalance": 140525,
+    "referralEarnings": 140525,
     "referralStats": {
-      "activatedFriends": 54,
-      "friendsJoined": 54,
-      "qualified": 54,
+      "activatedFriends": 55,
+      "friendsJoined": 55,
+      "qualified": 55,
       "pending": 0,
-      "totalEarnings": 138600,
-      "todayEarnings": 23100,
+      "totalEarnings": 140525,
+      "todayEarnings": 25025,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1837,6 +1849,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T08:25:40.002Z"
+        },
+        {
+          "username": "unity",
+          "email": "unityblessingforlife@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798187880002-crteg5ap",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T08:49:56.121Z"
         }
       ]
     }
@@ -3969,5 +3993,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "d61dfd87632dc5fc11ffb2566de7361ff64aed3a0a96c0326bba704ea8761928",
+    "fullName": "ndorne bariagara",
+    "email": "unityblessingforlife@gmail.com",
+    "username": "unity",
+    "phone": "09159331494",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798187880002-crteg5ap",
+    "passwordSalt": "5ecc23f61bf20c49a175f36d59af91c9",
+    "passwordHash": "d8aa6ff630850c732e63f6e622dc49461f99e73e4a968d68a1d22c9df531fb939af266c98ccd36f909926084a9c6daf1728f9b78ffebfacfc3b253d2b72edb06",
+    "activated": true,
+    "activatedAt": "2026-12-25T08:49:56.121Z"
   }
 ]
