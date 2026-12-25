@@ -1202,17 +1202,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T08:49:57.059Z"
+      },
+      {
+        "username": "tiffany",
+        "email": "mercyasuquo268@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798188887040-kgr09591",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T08:55:56.067Z"
       }
     ],
-    "salesBalance": 142450,
-    "referralEarnings": 142450,
+    "salesBalance": 144375,
+    "referralEarnings": 144375,
     "referralStats": {
-      "activatedFriends": 56,
-      "friendsJoined": 56,
-      "qualified": 56,
+      "activatedFriends": 57,
+      "friendsJoined": 57,
+      "qualified": 57,
       "pending": 0,
-      "totalEarnings": 142450,
-      "todayEarnings": 26950,
+      "totalEarnings": 144375,
+      "todayEarnings": 28875,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1885,6 +1897,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T08:49:57.059Z"
+        },
+        {
+          "username": "tiffany",
+          "email": "mercyasuquo268@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798188887040-kgr09591",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T08:55:56.067Z"
         }
       ]
     }
@@ -4087,5 +4111,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "c0712436a5abcf99833c305f91fd17466911e5d41585e98efa49553a9ca9b314",
+    "fullName": "Mercy asuquo orok",
+    "email": "mercyasuquo268@gmail.com",
+    "username": "tiffany",
+    "phone": "09117698539",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798188887040-kgr09591",
+    "passwordSalt": "cca0bec03080be497eae15ad1f61baa7",
+    "passwordHash": "8b9ba0985c7fdfa70236209cdf3362e9916d9cb1445e2e10cb442446a82b63f003e9bfb567386cd3016e38ccb23459f0e47595a83267087d90f96323ad35288f",
+    "activated": true,
+    "activatedAt": "2026-12-25T08:55:56.067Z"
   }
 ]
