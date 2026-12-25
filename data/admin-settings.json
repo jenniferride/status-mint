@@ -3,7 +3,7 @@
   "proPrice": 5500,
   "creatorPrice": 10500,
   "supportUrl": "https://t.me/statusmintsupport",
-  "statusReward": 1750,
+  "statusReward": 750,
   "withdrawalsEnabled": true,
   "statusWalletEnabled": false,
   "salesWalletEnabled": true
