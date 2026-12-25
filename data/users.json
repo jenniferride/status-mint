@@ -5777,17 +5777,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T20:54:31.686Z"
+      },
+      {
+        "username": "ruth678",
+        "email": "1ritaeze@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798232859373-qhpivu4o",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T21:09:15.648Z"
       }
     ],
-    "salesBalance": 31900,
-    "referralEarnings": 31900,
+    "salesBalance": 34925,
+    "referralEarnings": 34925,
     "referralStats": {
-      "activatedFriends": 10,
-      "friendsJoined": 10,
-      "qualified": 10,
+      "activatedFriends": 11,
+      "friendsJoined": 11,
+      "qualified": 11,
       "pending": 0,
-      "totalEarnings": 31900,
-      "todayEarnings": 31900,
+      "totalEarnings": 34925,
+      "todayEarnings": 34925,
       "referrals": [
         {
           "username": "bigfave",
@@ -5908,6 +5920,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T20:54:31.686Z"
+        },
+        {
+          "username": "ruth678",
+          "email": "1ritaeze@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798232859373-qhpivu4o",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T21:09:15.648Z"
         }
       ]
     },
@@ -6442,5 +6466,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "c8152eeb0e47f3fcc6abe03676a6068658c8dc14ea87277af9eb289f23853075",
+    "fullName": "Eze Ruth",
+    "email": "1ritaeze@gmail.com",
+    "username": "ruth678",
+    "phone": "09161836405",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798232859373-qhpivu4o",
+    "passwordSalt": "c9762d6a09fde0a2390220f897f2e740",
+    "passwordHash": "ef532f8191593f47229ccecc334706ed06247e8d1d0e9723ad80514494d3f2ce41e5b5f52b9f34bdc5c9719badb93a4cc4414c448c22d1e5b492260d6b26f574",
+    "activated": true,
+    "activatedAt": "2026-12-25T21:09:15.648Z"
   }
 ]
