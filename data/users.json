@@ -1365,17 +1365,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T13:22:40.630Z"
+      },
+      {
+        "username": "daviddave",
+        "email": "daviddave199910@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798205512568-qava6pwa",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T13:33:46.902Z"
       }
     ],
-    "salesBalance": 168575,
-    "referralEarnings": 168575,
+    "salesBalance": 170500,
+    "referralEarnings": 170500,
     "referralStats": {
-      "activatedFriends": 69,
-      "friendsJoined": 69,
-      "qualified": 69,
+      "activatedFriends": 70,
+      "friendsJoined": 70,
+      "qualified": 70,
       "pending": 0,
-      "totalEarnings": 168575,
-      "todayEarnings": 53075,
+      "totalEarnings": 170500,
+      "todayEarnings": 55000,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2204,6 +2216,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T13:22:40.630Z"
+        },
+        {
+          "username": "daviddave",
+          "email": "daviddave199910@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798205512568-qava6pwa",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T13:33:46.902Z"
         }
       ]
     }
@@ -4909,5 +4933,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "83892869fb517cf8e527f925d2a45e6bb9a9e7457b8792fa9e2ec313d8efe549",
+    "fullName": "David olaoshbekan",
+    "email": "daviddave199910@gmail.com",
+    "username": "daviddave",
+    "phone": "08112367519",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798205512568-qava6pwa",
+    "passwordSalt": "05178e8a46f4f698c55f39fdf6c70492",
+    "passwordHash": "8308b9937c3f48a1b447e13a165c5f08741bc899d2a1d312175421edc74aea9c11bb295e20c9f1dc01915f6388da383743533b148bb7a959e1f4ce5f0ba59a66",
+    "activated": true,
+    "activatedAt": "2026-12-25T13:33:46.902Z"
   }
 ]
