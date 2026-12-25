@@ -1515,17 +1515,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T17:50:53.302Z"
+      },
+      {
+        "username": "coachswendy",
+        "email": "temitopequeen53@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798221497098-ttwnobh1",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T17:59:49.367Z"
       }
     ],
-    "salesBalance": 190850,
-    "referralEarnings": 190850,
+    "salesBalance": 196625,
+    "referralEarnings": 196625,
     "referralStats": {
-      "activatedFriends": 80,
-      "friendsJoined": 80,
-      "qualified": 80,
+      "activatedFriends": 81,
+      "friendsJoined": 81,
+      "qualified": 81,
       "pending": 0,
-      "totalEarnings": 190850,
-      "todayEarnings": 75350,
+      "totalEarnings": 196625,
+      "todayEarnings": 81125,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2486,6 +2498,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T17:50:53.302Z"
+        },
+        {
+          "username": "coachswendy",
+          "email": "temitopequeen53@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798221497098-ttwnobh1",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T17:59:49.367Z"
         }
       ]
     }
@@ -5571,5 +5595,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "bc40ddc23534e8a9cfdda42cda391fe58a60030e893f10d316182a4dbd9cc781",
+    "fullName": "Temitope queen",
+    "email": "temitopequeen53@gmail.com",
+    "username": "coachswendy",
+    "phone": "09041215064",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798221497098-ttwnobh1",
+    "passwordSalt": "86ff8431285fb64517ce6bd59577cfae",
+    "passwordHash": "f74152cc755ab05e1781b680741a1d7840ea305a1878c7aa017381ad54fa3fcbdd6b657444b7ec846a7daef7289790d1eb8607509a301071d7b5b493e4128a2d",
+    "activated": true,
+    "activatedAt": "2026-12-25T17:59:49.367Z"
   }
 ]
