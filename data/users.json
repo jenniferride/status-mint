@@ -1130,17 +1130,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T07:37:05.286Z"
+      },
+      {
+        "username": "veesticks",
+        "email": "victormichael0004@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798184326411-61vjnsce",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T07:40:58.387Z"
       }
     ],
-    "salesBalance": 123200,
-    "referralEarnings": 123200,
+    "salesBalance": 128975,
+    "referralEarnings": 128975,
     "referralStats": {
-      "activatedFriends": 50,
-      "friendsJoined": 50,
-      "qualified": 50,
+      "activatedFriends": 51,
+      "friendsJoined": 51,
+      "qualified": 51,
       "pending": 0,
-      "totalEarnings": 123200,
-      "todayEarnings": 7700,
+      "totalEarnings": 128975,
+      "todayEarnings": 13475,
       "referrals": [
         {
           "username": "jennifer001",
@@ -1741,6 +1753,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T07:37:05.286Z"
+        },
+        {
+          "username": "veesticks",
+          "email": "victormichael0004@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798184326411-61vjnsce",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T07:40:58.387Z"
         }
       ]
     }
@@ -3622,5 +3646,19 @@
     "passwordHash": "0def1493dfb78d32d0f9c2b83e7bb6197328147001f895005a4252c9ca1fd6fba2f2825910efba611dc4128da410b4bf237fd3465ea3d0d5dc90af5aac908864",
     "activated": true,
     "activatedAt": "2026-12-25T07:38:47.396Z"
+  },
+  {
+    "id": "286b3031810068aa8c9099314ed89ad76d59efcf69aa4b5363518c6a00231c24",
+    "fullName": "Victor Michael",
+    "email": "victormichael0004@gmail.com",
+    "username": "veesticks",
+    "phone": "09018730717",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798184326411-61vjnsce",
+    "passwordSalt": "7eb3827d14b8eb9e59d92f07a480d743",
+    "passwordHash": "9ddb0d9ff1c7995693501801139f3c1a18b77256ea1c45da98d48614412967e6f47af094faf28995dbc795f5c684462dc6b8649551718670377f8f4dc2195e80",
+    "activated": true,
+    "activatedAt": "2026-12-25T07:40:58.387Z"
   }
 ]
