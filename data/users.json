@@ -1563,17 +1563,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T21:15:45.240Z"
+      },
+      {
+        "username": "lawrence",
+        "email": "aftersixdavid625@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798233970718-z7usqrow",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T21:29:33.929Z"
       }
     ],
-    "salesBalance": 202400,
-    "referralEarnings": 202400,
+    "salesBalance": 204325,
+    "referralEarnings": 204325,
     "referralStats": {
-      "activatedFriends": 84,
-      "friendsJoined": 84,
-      "qualified": 84,
+      "activatedFriends": 85,
+      "friendsJoined": 85,
+      "qualified": 85,
       "pending": 0,
-      "totalEarnings": 202400,
-      "todayEarnings": 86900,
+      "totalEarnings": 204325,
+      "todayEarnings": 88825,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2582,6 +2594,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T21:15:45.240Z"
+        },
+        {
+          "username": "lawrence",
+          "email": "aftersixdavid625@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798233970718-z7usqrow",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T21:29:33.929Z"
         }
       ]
     }
@@ -6675,5 +6699,19 @@
     "passwordHash": "e8c40ea5ebce035530f5b0a175a8ed0c9e5c50eff59dcd2b3a2017d349a720ef22e26d5aa6eea4d7492dbe88af10655e799077338a53bee7ca00d84e81aa7765",
     "activated": true,
     "activatedAt": "2026-12-25T21:25:31.157Z"
+  },
+  {
+    "id": "e4b0d397f0140fd3d531816a98c37e4cbbea5255461b94f9980339f571c76436",
+    "fullName": "David Lawrence",
+    "email": "aftersixdavid625@gmail.com",
+    "username": "lawrence",
+    "phone": "08124558131",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798233970718-z7usqrow",
+    "passwordSalt": "a870ae11c540c0d841e503e6a267d075",
+    "passwordHash": "a29a6f6d99bdf1432d1c3f025f86dc0fb4796e0f22053a569db30fd6485097d55e9dcc831487e24b28f0cd8a4bf9ee360fc83850691a87be2bf165def9036fde",
+    "activated": true,
+    "activatedAt": "2026-12-25T21:29:33.929Z"
   }
 ]
