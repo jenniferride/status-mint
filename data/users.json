@@ -1322,17 +1322,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T10:56:09.619Z"
+      },
+      {
+        "username": "gabrieljohnson33334",
+        "email": "gabrieljohnson33334@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798197088897-x7se13lb",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T11:14:20.427Z"
       }
     ],
-    "salesBalance": 162800,
-    "referralEarnings": 162800,
+    "salesBalance": 164725,
+    "referralEarnings": 164725,
     "referralStats": {
-      "activatedFriends": 66,
-      "friendsJoined": 66,
-      "qualified": 66,
+      "activatedFriends": 67,
+      "friendsJoined": 67,
+      "qualified": 67,
       "pending": 0,
-      "totalEarnings": 162800,
-      "todayEarnings": 47300,
+      "totalEarnings": 164725,
+      "todayEarnings": 49225,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2125,6 +2137,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T10:56:09.619Z"
+        },
+        {
+          "username": "gabrieljohnson33334",
+          "email": "gabrieljohnson33334@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798197088897-x7se13lb",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T11:14:20.427Z"
         }
       ]
     }
@@ -4710,5 +4734,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "17bcb1133bf9f3304c58b8adcdff94039ddfe4033e1fe0c979b9f2765968c4f9",
+    "fullName": "gabriel johnson",
+    "email": "gabrieljohnson33334@gmail.com",
+    "username": "gabrieljohnson33334",
+    "phone": "09015457296",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798197088897-x7se13lb",
+    "passwordSalt": "6d75873fa4e6313576127d70d001d4ed",
+    "passwordHash": "a8210c9a9ea419f99e6ace04100ae8a942175cf9a6cfb2e49174e80200fbf2a23beda4cf584d7dfa9986ebfc196cb34d0ad33702b94aa84f3711db96c430bb9f",
+    "activated": true,
+    "activatedAt": "2026-12-25T11:14:20.427Z"
   }
 ]
