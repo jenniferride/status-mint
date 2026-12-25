@@ -1539,17 +1539,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T19:18:26.105Z"
+      },
+      {
+        "username": "ezeudo",
+        "email": "chideraezeudo720@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798229521786-5dejgavm",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T20:13:38.104Z"
       }
     ],
-    "salesBalance": 198550,
-    "referralEarnings": 198550,
+    "salesBalance": 200475,
+    "referralEarnings": 200475,
     "referralStats": {
-      "activatedFriends": 82,
-      "friendsJoined": 82,
-      "qualified": 82,
+      "activatedFriends": 83,
+      "friendsJoined": 83,
+      "qualified": 83,
       "pending": 0,
-      "totalEarnings": 198550,
-      "todayEarnings": 83050,
+      "totalEarnings": 200475,
+      "todayEarnings": 84975,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2534,6 +2546,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T19:18:26.105Z"
+        },
+        {
+          "username": "ezeudo",
+          "email": "chideraezeudo720@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798229521786-5dejgavm",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T20:13:38.104Z"
         }
       ]
     }
@@ -6199,5 +6223,19 @@
     "passwordHash": "d4e24a91f06c364c7295de09ed30246a40a82d7c89c3ac8fb69e5f2494224982255b8da0e4267d1f0fc10a8fbe4a1f5aab00625f8852c473c6a7eb40a5b74289",
     "activated": true,
     "activatedAt": "2026-12-25T20:10:01.314Z"
+  },
+  {
+    "id": "b9f746d2476a0cadf76a7ff03a650465228785a3399b412685e8808530f7a90d",
+    "fullName": "Chidera Francis Mba",
+    "email": "chideraezeudo720@gmail.com",
+    "username": "ezeudo",
+    "phone": "09069503420",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798229521786-5dejgavm",
+    "passwordSalt": "bd149fb73548d0a34f3e4adb47e0b8d2",
+    "passwordHash": "17e6841ce5607585b323f10521a6dd55561af822c6c4d87daf8febe7da3ed6efd050902234142f32a41e9f7aaf1b5020d0d0865d1d653d85aedac7d3376b323e",
+    "activated": true,
+    "activatedAt": "2026-12-25T20:13:38.104Z"
   }
 ]
