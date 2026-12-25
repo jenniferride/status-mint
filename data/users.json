@@ -5633,17 +5633,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T18:32:49.231Z"
+      },
+      {
+        "username": "adunniade",
+        "email": "imoleadeyogbe@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798224424624-r33xij7v",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T18:48:38.505Z"
       }
     ],
-    "salesBalance": 6050,
-    "referralEarnings": 6050,
+    "salesBalance": 9075,
+    "referralEarnings": 9075,
     "referralStats": {
-      "activatedFriends": 2,
-      "friendsJoined": 2,
-      "qualified": 2,
+      "activatedFriends": 3,
+      "friendsJoined": 3,
+      "qualified": 3,
       "pending": 0,
-      "totalEarnings": 6050,
-      "todayEarnings": 6050,
+      "totalEarnings": 9075,
+      "todayEarnings": 9075,
       "referrals": [
         {
           "username": "bigfave",
@@ -5668,6 +5680,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T18:32:49.231Z"
+        },
+        {
+          "username": "adunniade",
+          "email": "imoleadeyogbe@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798224424624-r33xij7v",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T18:48:38.505Z"
         }
       ]
     }
@@ -5699,5 +5723,19 @@
     "passwordHash": "b733e09025df16fd9d5fea4acaefb226417cd59e700dd58c7b33658b36aafc5a38f8657c6d1c719c7760891dd001572f6ca607862959f3c0f8cb7c2ec883cd2a",
     "activated": true,
     "activatedAt": "2026-12-25T18:32:49.231Z"
+  },
+  {
+    "id": "aa1b8749807008bfb5c48623cac66216d7f258686893ab4f96602d42d178ee5b",
+    "fullName": "Adeyogbe precious iremide",
+    "email": "imoleadeyogbe@gmail.com",
+    "username": "adunniade",
+    "phone": "08029840926",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798224424624-r33xij7v",
+    "passwordSalt": "77b1c6966e56bbc45a5a2f92754ceba5",
+    "passwordHash": "4872801161deb8776fb6d6409baa33622bbf20be17c4f02f9cc91ac49fad60a96537c8f903e28b0263a1d4aa3c21d09c20b8bb4b42897eb38bb7d7c1da5c6173",
+    "activated": true,
+    "activatedAt": "2026-12-25T18:48:38.505Z"
   }
 ]
