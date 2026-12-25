@@ -1298,17 +1298,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T10:46:28.768Z"
+      },
+      {
+        "username": "09061167027",
+        "email": "ezealachidera85@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798195597724-3y6nzd7b",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-25T10:49:02.947Z"
       }
     ],
-    "salesBalance": 158950,
-    "referralEarnings": 158950,
+    "salesBalance": 160875,
+    "referralEarnings": 160875,
     "referralStats": {
-      "activatedFriends": 64,
-      "friendsJoined": 64,
-      "qualified": 64,
+      "activatedFriends": 65,
+      "friendsJoined": 65,
+      "qualified": 65,
       "pending": 0,
-      "totalEarnings": 158950,
-      "todayEarnings": 43450,
+      "totalEarnings": 160875,
+      "todayEarnings": 45375,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2077,6 +2089,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T10:46:28.768Z"
+        },
+        {
+          "username": "09061167027",
+          "email": "ezealachidera85@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798195597724-3y6nzd7b",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-25T10:49:02.947Z"
         }
       ]
     }
@@ -4574,5 +4598,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "77ae2ce13114e8790f618f3a352733e5efaba56ef7cd4df13a9673f6b83d735f",
+    "fullName": "cJOIN CHANNEL",
+    "email": "ezealachidera85@gmail.com",
+    "username": "09061167027",
+    "phone": "09061167027",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798195597724-3y6nzd7b",
+    "passwordSalt": "40faa2ac315e61c802fd71a95293770b",
+    "passwordHash": "32c44f8fda2992547d24c66bece47647c398e21e31b27df98f2bed5a44b0c35340ece867970b562c29dc6bc678695c29719e81e0d196cd11cce8d77af2b2b7da",
+    "activated": true,
+    "activatedAt": "2026-12-25T10:49:02.947Z"
   }
 ]
