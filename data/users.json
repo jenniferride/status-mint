@@ -9686,8 +9686,14 @@
         "brandId": "b-sunking",
         "amount": 1750,
         "creditedAt": "2026-12-26T11:33:18.540Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T11:33:43.822Z"
       }
     ],
-    "totalBalance": 10500
+    "totalBalance": 12250
   }
 ]
