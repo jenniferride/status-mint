@@ -1665,17 +1665,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T07:56:10.007Z"
+      },
+      {
+        "username": "morueen",
+        "email": "morueenidolo5@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798272820713-yf0jo58m",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T08:15:15.482Z"
       }
     ],
-    "salesBalance": 222750,
-    "referralEarnings": 222750,
+    "salesBalance": 224675,
+    "referralEarnings": 224675,
     "referralStats": {
-      "activatedFriends": 92,
-      "friendsJoined": 92,
-      "qualified": 92,
+      "activatedFriends": 93,
+      "friendsJoined": 93,
+      "qualified": 93,
       "pending": 0,
-      "totalEarnings": 222750,
-      "todayEarnings": 14575,
+      "totalEarnings": 224675,
+      "todayEarnings": 16500,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2780,6 +2792,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T07:56:10.007Z"
+        },
+        {
+          "username": "morueen",
+          "email": "morueenidolo5@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798272820713-yf0jo58m",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T08:15:15.482Z"
         }
       ]
     }
@@ -8465,5 +8489,19 @@
       }
     ],
     "totalBalance": 7000
+  },
+  {
+    "id": "4cfd406b1d630fc05733a266da397425914f806271359719531114b7105be1d0",
+    "fullName": "Morueen Idolo",
+    "email": "morueenidolo5@gmail.com",
+    "username": "morueen",
+    "phone": "09019253414",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798272820713-yf0jo58m",
+    "passwordSalt": "82fab9766e4cc0ce3879df158e95375a",
+    "passwordHash": "7ec0c4e905984361e99880e3cce7ea50f23c1a85aa1f600dc437ed30e8c6e9694c3bd604cf51e4715d70026ca35e2ef266699775715ceaebd131c88df5941eae",
+    "activated": true,
+    "activatedAt": "2026-12-26T08:15:15.482Z"
   }
 ]
