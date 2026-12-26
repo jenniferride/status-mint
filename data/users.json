@@ -1701,17 +1701,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T09:36:33.547Z"
+      },
+      {
+        "username": "solomon11",
+        "email": "solomondanjuma019@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798278223787-e2fyn2tm",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T09:44:49.442Z"
       }
     ],
-    "salesBalance": 228525,
-    "referralEarnings": 228525,
+    "salesBalance": 230450,
+    "referralEarnings": 230450,
     "referralStats": {
-      "activatedFriends": 95,
-      "friendsJoined": 95,
-      "qualified": 95,
+      "activatedFriends": 96,
+      "friendsJoined": 96,
+      "qualified": 96,
       "pending": 0,
-      "totalEarnings": 228525,
-      "todayEarnings": 20350,
+      "totalEarnings": 230450,
+      "todayEarnings": 22275,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2852,6 +2864,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T09:36:33.547Z"
+        },
+        {
+          "username": "solomon11",
+          "email": "solomondanjuma019@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798278223787-e2fyn2tm",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T09:44:49.442Z"
         }
       ]
     }
@@ -8872,5 +8896,19 @@
     "passwordHash": "c4321363a718773e27322aeca791d3c7d6662ccd5e491190b614da519adb4e75f8aebfd44c65c785eb28b4fe3c4ef333ea9cb01e124ab9f48b27925e57dc1c0e",
     "activated": true,
     "activatedAt": "2026-12-26T09:36:33.547Z"
+  },
+  {
+    "id": "9acfc0c318676325fae0bccddb8948aad0a7531cb7ee21fc9c2290865e6fe3fc",
+    "fullName": "Danjuma Solomon",
+    "email": "solomondanjuma019@gmail.com",
+    "username": "solomon11",
+    "phone": "07033745046",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798278223787-e2fyn2tm",
+    "passwordSalt": "d233982a3b3bffdec93510cd8bfd6cf9",
+    "passwordHash": "948eb9f37c03f8fb1f2c92cf255b2472ee333d9909030a70536d0454c7ee4b77233c1ae0ce23b4c027ce31ae1794a33c39bd0566da5dd1be2bef21843ca4398f",
+    "activated": true,
+    "activatedAt": "2026-12-26T09:44:49.442Z"
   }
 ]
