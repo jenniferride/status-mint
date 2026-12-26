@@ -1677,17 +1677,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T08:15:15.482Z"
+      },
+      {
+        "username": "queenzee001",
+        "email": "salisu.ahmedz17@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798276508945-v8ld267h",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T09:16:27.432Z"
       }
     ],
-    "salesBalance": 224675,
-    "referralEarnings": 224675,
+    "salesBalance": 226600,
+    "referralEarnings": 226600,
     "referralStats": {
-      "activatedFriends": 93,
-      "friendsJoined": 93,
-      "qualified": 93,
+      "activatedFriends": 94,
+      "friendsJoined": 94,
+      "qualified": 94,
       "pending": 0,
-      "totalEarnings": 224675,
-      "todayEarnings": 16500,
+      "totalEarnings": 226600,
+      "todayEarnings": 18425,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2804,6 +2816,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T08:15:15.482Z"
+        },
+        {
+          "username": "queenzee001",
+          "email": "salisu.ahmedz17@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798276508945-v8ld267h",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T09:16:27.432Z"
         }
       ]
     }
@@ -8768,5 +8792,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "70faea6bda8580a47c32f1ba795dcd41acb4a620cd6fef161edc8791d7a80974",
+    "fullName": "Igwe ifeoma queen",
+    "email": "salisu.ahmedz17@gmail.com",
+    "username": "queenzee001",
+    "phone": "08089947737",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798276508945-v8ld267h",
+    "passwordSalt": "394116af4c74f11aeb7b52b18c46e0ab",
+    "passwordHash": "d7ba5cf85405f9a7a6bb3602171df0a13424ac4d65d89a12cdbd980e633dcfb6f911e17c108af1ed9478515ff3298036c2b6d433bf42f564d37d6b933644dfe5",
+    "activated": true,
+    "activatedAt": "2026-12-26T09:16:27.432Z"
   }
 ]
