@@ -8106,8 +8106,14 @@
         "brandId": "b-cocacola",
         "amount": 1750,
         "creditedAt": "2026-12-26T07:47:09.971Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-milo",
+        "brandId": "b-milo",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T07:47:24.030Z"
       }
     ],
-    "totalBalance": 7000
+    "totalBalance": 8750
   }
 ]
