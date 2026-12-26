@@ -6671,17 +6671,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T07:46:20.502Z"
+      },
+      {
+        "username": "jude001",
+        "email": "judeopeyemi36@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798272979233-po8ej3fz",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T08:17:58.431Z"
       }
     ],
-    "salesBalance": 51700,
-    "referralEarnings": 51700,
+    "salesBalance": 53625,
+    "referralEarnings": 53625,
     "referralStats": {
-      "activatedFriends": 16,
-      "friendsJoined": 16,
-      "qualified": 16,
+      "activatedFriends": 17,
+      "friendsJoined": 17,
+      "qualified": 17,
       "pending": 0,
-      "totalEarnings": 51700,
-      "todayEarnings": 10725,
+      "totalEarnings": 53625,
+      "todayEarnings": 12650,
       "referrals": [
         {
           "username": "bigfave",
@@ -6874,6 +6886,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T07:46:20.502Z"
+        },
+        {
+          "username": "jude001",
+          "email": "judeopeyemi36@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798272979233-po8ej3fz",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T08:17:58.431Z"
         }
       ]
     },
@@ -8554,5 +8578,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "5f13224ae6ddecd15cfb87af4ffb4c9f87ea39d813742ff5d9a91848aa23f1f8",
+    "fullName": "Adesola Jude Opeyemi",
+    "email": "judeopeyemi36@gmail.com",
+    "username": "jude001",
+    "phone": "08162850746",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798272979233-po8ej3fz",
+    "passwordSalt": "cd1dcc19ceac6a003dd3baa2a4440506",
+    "passwordHash": "a55052502fc89b150b23787f6485b27e295fc1f5edbe17fa41afd2020aa0ab7da4aced0248c7ed7fd6870ede8c81b48d27614789051537242b592d884da8223a",
+    "activated": true,
+    "activatedAt": "2026-12-26T08:17:58.431Z"
   }
 ]
