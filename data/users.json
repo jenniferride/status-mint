@@ -1611,17 +1611,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T06:53:57.703Z"
+      },
+      {
+        "username": "rarechocolate",
+        "email": "awalamerit661@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798268299922-nm0wwpfw",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T07:43:43.431Z"
       }
     ],
-    "salesBalance": 210100,
-    "referralEarnings": 210100,
+    "salesBalance": 212025,
+    "referralEarnings": 212025,
     "referralStats": {
-      "activatedFriends": 88,
-      "friendsJoined": 88,
-      "qualified": 88,
+      "activatedFriends": 89,
+      "friendsJoined": 89,
+      "qualified": 89,
       "pending": 0,
-      "totalEarnings": 210100,
-      "todayEarnings": 1925,
+      "totalEarnings": 212025,
+      "todayEarnings": 3850,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2678,6 +2690,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T06:53:57.703Z"
+        },
+        {
+          "username": "rarechocolate",
+          "email": "awalamerit661@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798268299922-nm0wwpfw",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T07:43:43.431Z"
         }
       ]
     }
@@ -7991,5 +8015,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "d7036ba87f14f7efd41dec50fab44de40146571453482aa8c3e137af7383f438",
+    "fullName": "Awala merit",
+    "email": "awalamerit661@gmail.com",
+    "username": "rarechocolate",
+    "phone": "07034898439",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798268299922-nm0wwpfw",
+    "passwordSalt": "6de4958510e6509c705c38defbb0ab6c",
+    "passwordHash": "86e481baeb190003a4b8966156ad88382041d9f30a6e3ba62b9c31af504418f74ff58a5630a8ac08c2b5c9c2e2cc3ecdec423aa01f66994a72e4b61e48f86070",
+    "activated": true,
+    "activatedAt": "2026-12-26T07:43:43.431Z"
   }
 ]
