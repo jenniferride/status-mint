@@ -7434,17 +7434,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T21:49:23.716Z"
+      },
+      {
+        "username": "arnod678",
+        "email": "rockyfellaoluwatoba@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798323427216-7ehkguuy",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T22:18:38.821Z"
       }
     ],
-    "salesBalance": 80850,
-    "referralEarnings": 80850,
+    "salesBalance": 83875,
+    "referralEarnings": 83875,
     "referralStats": {
-      "activatedFriends": 24,
-      "friendsJoined": 24,
-      "qualified": 24,
+      "activatedFriends": 25,
+      "friendsJoined": 25,
+      "qualified": 25,
       "pending": 0,
-      "totalEarnings": 80850,
-      "todayEarnings": 39875,
+      "totalEarnings": 83875,
+      "todayEarnings": 42900,
       "referrals": [
         {
           "username": "bigfave",
@@ -7733,6 +7745,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T21:49:23.716Z"
+        },
+        {
+          "username": "arnod678",
+          "email": "rockyfellaoluwatoba@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798323427216-7ehkguuy",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T22:18:38.821Z"
         }
       ]
     },
@@ -10584,5 +10608,19 @@
     "passwordHash": "4864f101c55e3cfbb8b9107559408ef927347ac315003279d9f1282cb5e6293db9d2795162da97eb141ba74cc1b745c6a7a57b6b8da5cee4fa677ed14c58f68f",
     "activated": true,
     "activatedAt": "2026-12-26T21:49:23.716Z"
+  },
+  {
+    "id": "fb462a316b1a82cc0cddbddad073b5e3463d245afb7d4c378492e68b98a6b7ea",
+    "fullName": "Oluwatoba Rockyfella Oluwaferanmi",
+    "email": "rockyfellaoluwatoba@gmail.com",
+    "username": "arnod678",
+    "phone": "08065232962",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798323427216-7ehkguuy",
+    "passwordSalt": "f219f777138812f9cb4d7d1a4b1bc4af",
+    "passwordHash": "bcfac605d8cdd91819692451a2cb6e8c2851151508a1d1439b9019635667505ee798f05a964a4e7e88c536a521df3c61b70d68e789e4b679ea612845c6d0ae5e",
+    "activated": true,
+    "activatedAt": "2026-12-26T22:18:38.821Z"
   }
 ]
