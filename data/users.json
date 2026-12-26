@@ -8070,9 +8070,15 @@
         "brandId": "b-netflix",
         "amount": 1750,
         "creditedAt": "2026-12-25T20:35:59.824Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T16:35:33.219Z"
       }
     ],
-    "totalBalance": 8750
+    "totalBalance": 10500
   },
   {
     "id": "7289bf0be1513bfb528b70af3a0ae42da7b2be0ef72f0dc9e5c7870454297332",
