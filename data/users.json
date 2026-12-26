@@ -6953,17 +6953,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T08:35:18.204Z"
+      },
+      {
+        "username": "peace",
+        "email": "goodnewsvictory718@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798281063518-ejo28lhl",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T10:33:37.160Z"
       }
     ],
-    "salesBalance": 59400,
-    "referralEarnings": 59400,
+    "salesBalance": 62425,
+    "referralEarnings": 62425,
     "referralStats": {
-      "activatedFriends": 18,
-      "friendsJoined": 18,
-      "qualified": 18,
+      "activatedFriends": 19,
+      "friendsJoined": 19,
+      "qualified": 19,
       "pending": 0,
-      "totalEarnings": 59400,
-      "todayEarnings": 18425,
+      "totalEarnings": 62425,
+      "todayEarnings": 21450,
       "referrals": [
         {
           "username": "bigfave",
@@ -7180,6 +7192,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T08:35:18.204Z"
+        },
+        {
+          "username": "peace",
+          "email": "goodnewsvictory718@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798281063518-ejo28lhl",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T10:33:37.160Z"
         }
       ]
     },
@@ -9242,5 +9266,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "5553701800afa41dc92e2415559f8f31fb225399782947b83b2dfe783e79f97c",
+    "fullName": "Peace testimony",
+    "email": "goodnewsvictory718@gmail.com",
+    "username": "peace",
+    "phone": "08133456759",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798281063518-ejo28lhl",
+    "passwordSalt": "c7a93ce2a538da59130e58aa51c2c005",
+    "passwordHash": "a384c640031159d0cd3ec3522fccb352bc7ce1ff62218b05da4dee99928d548a75c3f8a89e3415a56ca1b0fff940e58c743a4be4057e7805dc2d871552511939",
+    "activated": true,
+    "activatedAt": "2026-12-26T10:33:37.160Z"
   }
 ]
