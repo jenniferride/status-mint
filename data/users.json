@@ -1762,17 +1762,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T11:01:01.315Z"
+      },
+      {
+        "username": "blvck468",
+        "email": "johnayodele468@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798284471224-9xr66m6h",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T11:31:33.950Z"
       }
     ],
-    "salesBalance": 245850,
-    "referralEarnings": 245850,
+    "salesBalance": 251625,
+    "referralEarnings": 251625,
     "referralStats": {
-      "activatedFriends": 100,
-      "friendsJoined": 100,
-      "qualified": 100,
+      "activatedFriends": 101,
+      "friendsJoined": 101,
+      "qualified": 101,
       "pending": 0,
-      "totalEarnings": 245850,
-      "todayEarnings": 37675,
+      "totalEarnings": 251625,
+      "todayEarnings": 43450,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2973,6 +2985,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T11:01:01.315Z"
+        },
+        {
+          "username": "blvck468",
+          "email": "johnayodele468@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798284471224-9xr66m6h",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T11:31:33.950Z"
         }
       ]
     }
@@ -9612,5 +9636,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "ea8f54042d03e9d423076ffdc413109fb8bd7502529b7dae5464f68a71722efc",
+    "fullName": "Ayodele john",
+    "email": "johnayodele468@gmail.com",
+    "username": "blvck468",
+    "phone": "07063286812",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798284471224-9xr66m6h",
+    "passwordSalt": "d9ce3e8bc116a6becb912d21f849ee5c",
+    "passwordHash": "89dc10a872125c64984ee689dc60d503cdde4937bca6b2750c6418405c49d351ee373bcffb16acc1bbedebebea7f5357b591508ed5775a52448ed8c27cb73be0",
+    "activated": true,
+    "activatedAt": "2026-12-26T11:31:33.950Z"
   }
 ]
