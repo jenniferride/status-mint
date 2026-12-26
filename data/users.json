@@ -6695,17 +6695,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T08:17:58.431Z"
+      },
+      {
+        "username": "andypraiz03",
+        "email": "praizandy@gmail.cone",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798274058827-5jtkbuw8",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T08:35:18.204Z"
       }
     ],
-    "salesBalance": 53625,
-    "referralEarnings": 53625,
+    "salesBalance": 59400,
+    "referralEarnings": 59400,
     "referralStats": {
-      "activatedFriends": 17,
-      "friendsJoined": 17,
-      "qualified": 17,
+      "activatedFriends": 18,
+      "friendsJoined": 18,
+      "qualified": 18,
       "pending": 0,
-      "totalEarnings": 53625,
-      "todayEarnings": 12650,
+      "totalEarnings": 59400,
+      "todayEarnings": 18425,
       "referrals": [
         {
           "username": "bigfave",
@@ -6910,6 +6922,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T08:17:58.431Z"
+        },
+        {
+          "username": "andypraiz03",
+          "email": "praizandy@gmail.cone",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798274058827-5jtkbuw8",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T08:35:18.204Z"
         }
       ]
     },
@@ -8619,5 +8643,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "f9fb9af0a03c5631fbe7801e65d6092b8c75a2b0af2c70033e3c06eb5751c93d",
+    "fullName": "Andrew itunu",
+    "email": "praizandy@gmail.cone",
+    "username": "andypraiz03",
+    "phone": "09124611053",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798274058827-5jtkbuw8",
+    "passwordSalt": "c795346b645d131c8e2e9b31d0624750",
+    "passwordHash": "666c576647d8ddb4653d068bd58e4b5d8fd4579ca7c5c598a42c553000ffddce4f7e4c6640f43a83878b330a29fd069738fdc0548946d5235e45e0e5315397de",
+    "activated": true,
+    "activatedAt": "2026-12-26T08:35:18.204Z"
   }
 ]
