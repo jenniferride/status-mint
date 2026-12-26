@@ -1689,17 +1689,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T09:16:27.432Z"
+      },
+      {
+        "username": "chioma200",
+        "email": "chiomangwoke458@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798277719964-4rzd2y7j",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T09:36:33.547Z"
       }
     ],
-    "salesBalance": 226600,
-    "referralEarnings": 226600,
+    "salesBalance": 228525,
+    "referralEarnings": 228525,
     "referralStats": {
-      "activatedFriends": 94,
-      "friendsJoined": 94,
-      "qualified": 94,
+      "activatedFriends": 95,
+      "friendsJoined": 95,
+      "qualified": 95,
       "pending": 0,
-      "totalEarnings": 226600,
-      "todayEarnings": 18425,
+      "totalEarnings": 228525,
+      "todayEarnings": 20350,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2828,6 +2840,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T09:16:27.432Z"
+        },
+        {
+          "username": "chioma200",
+          "email": "chiomangwoke458@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798277719964-4rzd2y7j",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T09:36:33.547Z"
         }
       ]
     }
@@ -8834,5 +8858,19 @@
     "passwordHash": "5ba5f34f28589435000644ad227848df6fa75d79ba48e2759d4e6d588bda3accff9c1e6ef82e05cd60d972ac53537d676999607f91199331cbf3bf940f46504e",
     "activated": true,
     "activatedAt": "2026-12-26T09:28:52.642Z"
+  },
+  {
+    "id": "21b41b48a70057d34e81200344a1be25c7ed72023914c760750cfd4ca040cb1c",
+    "fullName": "Ngwoke Favour",
+    "email": "chiomangwoke458@gmail.com",
+    "username": "chioma200",
+    "phone": "08167400797",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798277719964-4rzd2y7j",
+    "passwordSalt": "e4eecc9347404da42399ef375e2184dd",
+    "passwordHash": "c4321363a718773e27322aeca791d3c7d6662ccd5e491190b614da519adb4e75f8aebfd44c65c785eb28b4fe3c4ef333ea9cb01e124ab9f48b27925e57dc1c0e",
+    "activated": true,
+    "activatedAt": "2026-12-26T09:36:33.547Z"
   }
 ]
