@@ -6485,17 +6485,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T07:33:22.552Z"
+      },
+      {
+        "username": "kike",
+        "email": "bigbabypolo1@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798271067147-n4ckkahv",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T07:46:20.502Z"
       }
     ],
-    "salesBalance": 48675,
-    "referralEarnings": 48675,
+    "salesBalance": 51700,
+    "referralEarnings": 51700,
     "referralStats": {
-      "activatedFriends": 15,
-      "friendsJoined": 15,
-      "qualified": 15,
+      "activatedFriends": 16,
+      "friendsJoined": 16,
+      "qualified": 16,
       "pending": 0,
-      "totalEarnings": 48675,
-      "todayEarnings": 7700,
+      "totalEarnings": 51700,
+      "todayEarnings": 10725,
       "referrals": [
         {
           "username": "bigfave",
@@ -6676,6 +6688,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T07:33:22.552Z"
+        },
+        {
+          "username": "kike",
+          "email": "bigbabypolo1@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798271067147-n4ckkahv",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T07:46:20.502Z"
         }
       ]
     },
@@ -8044,5 +8068,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "a2083cd454eedbd021034b50cdf6a8644d1b6ee68517d5d12de0b6f7ce955ca6",
+    "fullName": "Gbelela Mary",
+    "email": "bigbabypolo1@gmail.com",
+    "username": "kike",
+    "phone": "09158553942",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798271067147-n4ckkahv",
+    "passwordSalt": "49c1d2e226aec634b0f43a96e764dca3",
+    "passwordHash": "c5cc4395d27fb5e0133a9e97119f624aa11d24fa62e6d3f857e4b0c409d280f55c890e3451b3e239909d250fd62feccd566f6ec86b43043c20810f0d6a984807",
+    "activated": true,
+    "activatedAt": "2026-12-26T07:46:20.502Z"
   }
 ]
