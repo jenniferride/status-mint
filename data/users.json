@@ -7422,17 +7422,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T20:08:35.098Z"
+      },
+      {
+        "username": "yinye001",
+        "email": "aminwa1234@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798321698418-g5k255wv",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T21:49:23.716Z"
       }
     ],
-    "salesBalance": 77825,
-    "referralEarnings": 77825,
+    "salesBalance": 80850,
+    "referralEarnings": 80850,
     "referralStats": {
-      "activatedFriends": 23,
-      "friendsJoined": 23,
-      "qualified": 23,
+      "activatedFriends": 24,
+      "friendsJoined": 24,
+      "qualified": 24,
       "pending": 0,
-      "totalEarnings": 77825,
-      "todayEarnings": 36850,
+      "totalEarnings": 80850,
+      "todayEarnings": 39875,
       "referrals": [
         {
           "username": "bigfave",
@@ -7709,6 +7721,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T20:08:35.098Z"
+        },
+        {
+          "username": "yinye001",
+          "email": "aminwa1234@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798321698418-g5k255wv",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T21:49:23.716Z"
         }
       ]
     },
@@ -10516,5 +10540,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "7a3690b559853832e4c42643b8b155bc524b6b5b7e1e6644edb0f035e6781209",
+    "fullName": "Onyinye ogubuike",
+    "email": "aminwa1234@gmail.com",
+    "username": "yinye001",
+    "phone": "08124899039",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798321698418-g5k255wv",
+    "passwordSalt": "e4b264c9b9c10faa9439b47e71972d7f",
+    "passwordHash": "4864f101c55e3cfbb8b9107559408ef927347ac315003279d9f1282cb5e6293db9d2795162da97eb141ba74cc1b745c6a7a57b6b8da5cee4fa677ed14c58f68f",
+    "activated": true,
+    "activatedAt": "2026-12-26T21:49:23.716Z"
   }
 ]
