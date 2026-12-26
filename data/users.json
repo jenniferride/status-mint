@@ -6965,17 +6965,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T10:33:37.160Z"
+      },
+      {
+        "username": "blessing67",
+        "email": "blessingegbufor7@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798281800145-uirdmakg",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T10:44:46.816Z"
       }
     ],
-    "salesBalance": 62425,
-    "referralEarnings": 62425,
+    "salesBalance": 68200,
+    "referralEarnings": 68200,
     "referralStats": {
-      "activatedFriends": 19,
-      "friendsJoined": 19,
-      "qualified": 19,
+      "activatedFriends": 20,
+      "friendsJoined": 20,
+      "qualified": 20,
       "pending": 0,
-      "totalEarnings": 62425,
-      "todayEarnings": 21450,
+      "totalEarnings": 68200,
+      "todayEarnings": 27225,
       "referrals": [
         {
           "username": "bigfave",
@@ -7204,6 +7216,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T10:33:37.160Z"
+        },
+        {
+          "username": "blessing67",
+          "email": "blessingegbufor7@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798281800145-uirdmakg",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T10:44:46.816Z"
         }
       ]
     },
@@ -9314,5 +9338,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "0f097d23ce7eb6765246a310aec9e97178f06e74d41ab8bf3a9cf318a606414e",
+    "fullName": "Egbufor Blessing Ndidiamaka",
+    "email": "blessingegbufor7@gmail.com",
+    "username": "blessing67",
+    "phone": "09136881707",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798281800145-uirdmakg",
+    "passwordSalt": "53aac6feeb18b6e39f0f03bcd76d0988",
+    "passwordHash": "83b4703366e8b147a7f40af585e0e705185397287da9ca1aae5e3a1c9c97c71e4e844e010c65ca911be6973b69aac70eff5602029008e544ceebe5a9c1cb26cd",
+    "activated": true,
+    "activatedAt": "2026-12-26T10:44:46.816Z"
   }
 ]
