@@ -1737,17 +1737,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T10:30:18.121Z"
+      },
+      {
+        "username": "peter1990",
+        "email": "mbaise.peter@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798282103641-f897ebt0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T10:53:02.978Z"
       }
     ],
-    "salesBalance": 234300,
-    "referralEarnings": 234300,
+    "salesBalance": 240075,
+    "referralEarnings": 240075,
     "referralStats": {
-      "activatedFriends": 98,
-      "friendsJoined": 98,
-      "qualified": 98,
+      "activatedFriends": 99,
+      "friendsJoined": 99,
+      "qualified": 99,
       "pending": 0,
-      "totalEarnings": 234300,
-      "todayEarnings": 26125,
+      "totalEarnings": 240075,
+      "todayEarnings": 31900,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2924,6 +2936,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T10:30:18.121Z"
+        },
+        {
+          "username": "peter1990",
+          "email": "mbaise.peter@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798282103641-f897ebt0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T10:53:02.978Z"
         }
       ]
     }
@@ -9352,5 +9376,19 @@
     "passwordHash": "83b4703366e8b147a7f40af585e0e705185397287da9ca1aae5e3a1c9c97c71e4e844e010c65ca911be6973b69aac70eff5602029008e544ceebe5a9c1cb26cd",
     "activated": true,
     "activatedAt": "2026-12-26T10:44:46.816Z"
+  },
+  {
+    "id": "9216c4eb82cb2321c9fbc2d2d71f2ee9fda6426c0732dae63d5990e963427f52",
+    "fullName": "Aguwa Nnamdi",
+    "email": "mbaise.peter@gmail.com",
+    "username": "peter1990",
+    "phone": "07065642993",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798282103641-f897ebt0",
+    "passwordSalt": "9a01cddb09259bea5b44f4c06ae55a16",
+    "passwordHash": "ceba865b5af325751fa3961d575ae28a443bd19c6e30509a24999ad95fed826c3571dff82e12443eb18591152b004617dabf797d6a99f85ca944114231b1b704",
+    "activated": true,
+    "activatedAt": "2026-12-26T10:53:02.978Z"
   }
 ]
