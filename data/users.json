@@ -1623,17 +1623,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T07:43:43.431Z"
+      },
+      {
+        "username": "treasure",
+        "email": "divinetimipre004@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798271270124-smg8ixm0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T07:50:03.011Z"
       }
     ],
-    "salesBalance": 212025,
-    "referralEarnings": 212025,
+    "salesBalance": 217800,
+    "referralEarnings": 217800,
     "referralStats": {
-      "activatedFriends": 89,
-      "friendsJoined": 89,
-      "qualified": 89,
+      "activatedFriends": 90,
+      "friendsJoined": 90,
+      "qualified": 90,
       "pending": 0,
-      "totalEarnings": 212025,
-      "todayEarnings": 3850,
+      "totalEarnings": 217800,
+      "todayEarnings": 9625,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2702,6 +2714,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T07:43:43.431Z"
+        },
+        {
+          "username": "treasure",
+          "email": "divinetimipre004@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798271270124-smg8ixm0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T07:50:03.011Z"
         }
       ]
     }
@@ -8127,5 +8151,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "d997f05f6fa766e8bb0cacdd2ac244daa6d2e8550ae1a4dcfa46ea2faadff7b8",
+    "fullName": "Victoria Suoyo Stephen",
+    "email": "divinetimipre004@gmail.com",
+    "username": "treasure",
+    "phone": "08136926622",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798271270124-smg8ixm0",
+    "passwordSalt": "9531c44d24b09161057e6bebab50e7bc",
+    "passwordHash": "469f194dc0cf91e483d7d43df910693bda66498271914b6c351e3c693d56392f48e367ec8b13cfa30c3c5dc1fb32438e8fa4b9b5c581c9786c6fe8fcf005b445",
+    "activated": true,
+    "activatedAt": "2026-12-26T07:50:03.011Z"
   }
 ]
