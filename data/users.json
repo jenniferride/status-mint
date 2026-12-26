@@ -8412,5 +8412,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "cccbf46e800f2f72d5ede64c568d64bb9b56e7a5555ff38c0d3cb3ba8660268d",
+    "fullName": "Paul Sharon",
+    "email": "paulsharon784@gmail.com",
+    "username": "justsharon001",
+    "phone": "07015761835",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798272717657-5rzolw12",
+    "passwordSalt": "6a2040bd33453a9e6211e60338f9ab54",
+    "passwordHash": "d67f72dad68889e49b5becf9e03c6c66a4e32ba63cd051ee4621cd7630d9e5d8e627996dea84e69dcd9c152d3da121efb4f99be2de407274f149cb7c6c2185e6",
+    "activated": true,
+    "activatedAt": "2026-12-26T08:13:11.008Z"
   }
 ]
