@@ -1882,17 +1882,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T20:33:29.284Z"
+      },
+      {
+        "username": "tosan009",
+        "email": "oritsematosan462@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798325188669-cpjy8xcs",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T22:47:32.142Z"
       }
     ],
-    "salesBalance": 272800,
-    "referralEarnings": 272800,
+    "salesBalance": 274725,
+    "referralEarnings": 274725,
     "referralStats": {
-      "activatedFriends": 110,
-      "friendsJoined": 110,
-      "qualified": 110,
+      "activatedFriends": 111,
+      "friendsJoined": 111,
+      "qualified": 111,
       "pending": 0,
-      "totalEarnings": 272800,
-      "todayEarnings": 64625,
+      "totalEarnings": 274725,
+      "todayEarnings": 66550,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3213,6 +3225,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T20:33:29.284Z"
+        },
+        {
+          "username": "tosan009",
+          "email": "oritsematosan462@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798325188669-cpjy8xcs",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T22:47:32.142Z"
         }
       ]
     }
@@ -10667,5 +10691,19 @@
       }
     ],
     "totalBalance": 8750
+  },
+  {
+    "id": "713b1e0d0adef6491d012bc3e419ef117052f185c611cc233cde45b0470736f0",
+    "fullName": "Mgbekei oritsematosan",
+    "email": "oritsematosan462@gmail.com",
+    "username": "tosan009",
+    "phone": "08146595484",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798325188669-cpjy8xcs",
+    "passwordSalt": "000f0f8ad2eff192b6b08add5508cedd",
+    "passwordHash": "a23b0a9c7918cd2ad73d52587442ddfac60bd08507e982400b69ec5de60e6401d4ee7bd49c7157d4b8a7d79506105f829e36817bee52ab33fd53ac13241a1550",
+    "activated": true,
+    "activatedAt": "2026-12-26T22:47:32.142Z"
   }
 ]
