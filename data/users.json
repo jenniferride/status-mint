@@ -9406,9 +9406,15 @@
         "brandId": "b-dangote",
         "amount": 1750,
         "creditedAt": "2026-12-26T11:07:07.847Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T11:07:26.625Z"
       }
     ],
-    "totalBalance": 1750
+    "totalBalance": 3500
   },
   {
     "id": "9216c4eb82cb2321c9fbc2d2d71f2ee9fda6426c0732dae63d5990e963427f52",
