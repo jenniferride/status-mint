@@ -6347,17 +6347,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T21:25:31.157Z"
+      },
+      {
+        "username": "suzantosin2",
+        "email": "adiomemunant@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798268297270-riuujkcm",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T07:12:37.463Z"
       }
     ],
-    "salesBalance": 40975,
-    "referralEarnings": 40975,
+    "salesBalance": 46750,
+    "referralEarnings": 46750,
     "referralStats": {
-      "activatedFriends": 13,
-      "friendsJoined": 13,
-      "qualified": 13,
+      "activatedFriends": 14,
+      "friendsJoined": 14,
+      "qualified": 14,
       "pending": 0,
-      "totalEarnings": 40975,
-      "todayEarnings": 40975,
+      "totalEarnings": 46750,
+      "todayEarnings": 5775,
       "referrals": [
         {
           "username": "bigfave",
@@ -6514,6 +6526,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T21:25:31.157Z"
+        },
+        {
+          "username": "suzantosin2",
+          "email": "adiomemunant@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798268297270-riuujkcm",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T07:12:37.463Z"
         }
       ]
     },
@@ -7765,5 +7789,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "a41feff8b6bf707e9233ed4252f035db6ca476277a990ed7929780917839f3e0",
+    "fullName": "Awolusi susan",
+    "email": "adiomemunant@gmail.com",
+    "username": "suzantosin2",
+    "phone": "08102498421",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798268297270-riuujkcm",
+    "passwordSalt": "69425c7409f77ffb81bda586bc291ce5",
+    "passwordHash": "bcf7e6a3a0bddb5e01a8c6b92a2bf340d4b1d160eb80480bbb7d7dccdcb0bbaca07ebe1c2745e085f18ca03992a834b31800ce01bad0e9fe0532a7cf42323192",
+    "activated": true,
+    "activatedAt": "2026-12-26T07:12:37.463Z"
   }
 ]
