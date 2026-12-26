@@ -1774,17 +1774,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T11:31:33.950Z"
+      },
+      {
+        "username": "emmanation",
+        "email": "atidjanpatrick@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798286901846-wl67cvb0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T12:09:47.620Z"
       }
     ],
-    "salesBalance": 251625,
-    "referralEarnings": 251625,
+    "salesBalance": 253550,
+    "referralEarnings": 253550,
     "referralStats": {
-      "activatedFriends": 101,
-      "friendsJoined": 101,
-      "qualified": 101,
+      "activatedFriends": 102,
+      "friendsJoined": 102,
+      "qualified": 102,
       "pending": 0,
-      "totalEarnings": 251625,
-      "todayEarnings": 43450,
+      "totalEarnings": 253550,
+      "todayEarnings": 45375,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2997,6 +3009,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T11:31:33.950Z"
+        },
+        {
+          "username": "emmanation",
+          "email": "atidjanpatrick@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798286901846-wl67cvb0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T12:09:47.620Z"
         }
       ]
     }
@@ -9701,5 +9725,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "f1f90c2a55c77fb6f8c0d1da0fd0bd9c60df9d53a9a2218f0d6923db1dc740fb",
+    "fullName": "Atidjan Emmanuel",
+    "email": "atidjanpatrick@gmail.com",
+    "username": "emmanation",
+    "phone": "09150370800",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798286901846-wl67cvb0",
+    "passwordSalt": "fb6d4c84c8371d79a2a7ae27d8532a75",
+    "passwordHash": "83e63e715f7bd98ab950e591165a215cf41bb35bf2d367e7901246c895a6a4d4aa6bda36d317bdc5a573ad22b1a49ee958bb85a497ab8ab8359050f3cf93ccc1",
+    "activated": true,
+    "activatedAt": "2026-12-26T12:09:47.620Z"
   }
 ]
