@@ -10507,8 +10507,14 @@
         "brandId": "b-dangote",
         "amount": 1750,
         "creditedAt": "2026-12-26T20:33:57.695Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T20:34:05.198Z"
       }
     ],
-    "totalBalance": 1750
+    "totalBalance": 3500
   }
 ]
