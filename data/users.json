@@ -1834,17 +1834,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T16:40:21.642Z"
+      },
+      {
+        "username": "az123eez",
+        "email": "afolabimutiatomolola@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798308221251-3225adl7",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T18:06:53.080Z"
       }
     ],
-    "salesBalance": 265100,
-    "referralEarnings": 265100,
+    "salesBalance": 267025,
+    "referralEarnings": 267025,
     "referralStats": {
-      "activatedFriends": 106,
-      "friendsJoined": 106,
-      "qualified": 106,
+      "activatedFriends": 107,
+      "friendsJoined": 107,
+      "qualified": 107,
       "pending": 0,
-      "totalEarnings": 265100,
-      "todayEarnings": 56925,
+      "totalEarnings": 267025,
+      "todayEarnings": 58850,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3117,6 +3129,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T16:40:21.642Z"
+        },
+        {
+          "username": "az123eez",
+          "email": "afolabimutiatomolola@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798308221251-3225adl7",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T18:06:53.080Z"
         }
       ]
     }
@@ -10183,5 +10207,19 @@
     "passwordHash": "ea19808a8cde8f87dabf9b05305e19f48ff666ddcd96c759ec008e2daafc5a88c630e17f13008b4390f6978592d90dee62ef563f131ecd61dcd6b7b0b9bc438c",
     "activated": true,
     "activatedAt": "2026-12-26T16:56:16.061Z"
+  },
+  {
+    "id": "32b427bf8e893c309583dd33cc913b52bca45e839d0177d3f1f76c648d7bb9fa",
+    "fullName": "Afolabi AzeeZ",
+    "email": "afolabimutiatomolola@gmail.com",
+    "username": "az123eez",
+    "phone": "07076546755",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798308221251-3225adl7",
+    "passwordSalt": "f37b276b7d157d5aedd67056105dff41",
+    "passwordHash": "f9af1da0484b423e5877291ac630e0280f436cbe989ee6aa24a123e0ee4d77157aa174ea8f42ff2f17cf6ddbed90afbb978f1c44f13953db6c671959e2fe44c9",
+    "activated": true,
+    "activatedAt": "2026-12-26T18:06:53.080Z"
   }
 ]
