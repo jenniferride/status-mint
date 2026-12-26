@@ -6425,17 +6425,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T07:12:37.463Z"
+      },
+      {
+        "username": "vickykay234",
+        "email": "melissaokafor511@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798270229703-vjz89i69",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T07:33:22.552Z"
       }
     ],
-    "salesBalance": 46750,
-    "referralEarnings": 46750,
+    "salesBalance": 48675,
+    "referralEarnings": 48675,
     "referralStats": {
-      "activatedFriends": 14,
-      "friendsJoined": 14,
-      "qualified": 14,
+      "activatedFriends": 15,
+      "friendsJoined": 15,
+      "qualified": 15,
       "pending": 0,
-      "totalEarnings": 46750,
-      "todayEarnings": 5775,
+      "totalEarnings": 48675,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "bigfave",
@@ -6604,6 +6616,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T07:12:37.463Z"
+        },
+        {
+          "username": "vickykay234",
+          "email": "melissaokafor511@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798270229703-vjz89i69",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T07:33:22.552Z"
         }
       ]
     },
@@ -7914,5 +7938,19 @@
       }
     ],
     "totalBalance": 12250
+  },
+  {
+    "id": "2f8d9e8c4e59edd18566f08192b66beae36b2fe48c539e87f1d8743960380b10",
+    "fullName": "Victory irabor",
+    "email": "melissaokafor511@gmail.com",
+    "username": "vickykay234",
+    "phone": "06117445640",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798270229703-vjz89i69",
+    "passwordSalt": "258b8ac16cfb638378176c15daffc7e3",
+    "passwordHash": "4dda8ed6f5ffebbeab996cec5cb45c4442e5a1447323e111fb57b1a287d742ba2c688d0a1390fe06f8e56ad08e0ce2f626abd478b1b27d003f3c87cf06625d7f",
+    "activated": true,
+    "activatedAt": "2026-12-26T07:33:22.552Z"
   }
 ]
