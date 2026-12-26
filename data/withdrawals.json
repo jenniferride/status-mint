@@ -7,14 +7,14 @@
     "email": "adiomemunant@gmail.com",
     "amount": 5000,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8103983968",
       "name": "Memunat Adio comfort",
       "bank": "OPay"
     },
     "createdAt": "2026-12-26T10:25:53.622Z",
-    "updatedAt": "2026-12-26T10:25:53.622Z"
+    "updatedAt": "2026-12-26T10:40:13.399Z"
   },
   {
     "id": "SMW-1798238734548-cf1d9b017a",
