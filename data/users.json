@@ -3834,9 +3834,15 @@
         "brandId": "b-google",
         "amount": 1750,
         "creditedAt": "2026-12-25T15:16:16.100Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T00:49:36.760Z"
       }
     ],
-    "totalBalance": 24500
+    "totalBalance": 26250
   },
   {
     "id": "ed0d40e8258a27bc2829e7c435f966ef06560d7d9ca77480f6b375086f46b5f8",
