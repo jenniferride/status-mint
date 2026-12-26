@@ -1725,17 +1725,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T10:03:47.875Z"
+      },
+      {
+        "username": "prayer",
+        "email": "mmarker956@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798280809559-ruzx2sc5",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T10:30:18.121Z"
       }
     ],
-    "salesBalance": 232375,
-    "referralEarnings": 232375,
+    "salesBalance": 234300,
+    "referralEarnings": 234300,
     "referralStats": {
-      "activatedFriends": 97,
-      "friendsJoined": 97,
-      "qualified": 97,
+      "activatedFriends": 98,
+      "friendsJoined": 98,
+      "qualified": 98,
       "pending": 0,
-      "totalEarnings": 232375,
-      "todayEarnings": 24200,
+      "totalEarnings": 234300,
+      "todayEarnings": 26125,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2900,6 +2912,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T10:03:47.875Z"
+        },
+        {
+          "username": "prayer",
+          "email": "mmarker956@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798280809559-ruzx2sc5",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T10:30:18.121Z"
         }
       ]
     }
@@ -9189,5 +9213,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "79af5625466359b5007234ef344d4e70c4beee33a575c1e932663797f47301f3",
+    "fullName": "Endurance Ogagavwodia",
+    "email": "mmarker956@gmail.com",
+    "username": "prayer",
+    "phone": "08142909577",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798280809559-ruzx2sc5",
+    "passwordSalt": "5d0b4ba49fc3b0cdb775903efea8228b",
+    "passwordHash": "050cae0a028c0f6cd6cb16c817c057d34c7701b5f457b2eb5d586d00e6a5e6f80715d0d66defcd99f32c639f586aa11c6b1a1ac1bbe8f84b3f0bc556d7b694f1",
+    "activated": true,
+    "activatedAt": "2026-12-26T10:30:18.121Z"
   }
 ]
