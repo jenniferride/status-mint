@@ -8820,5 +8820,19 @@
     "passwordHash": "8b7ed384610c9a4262c1f71e54f8af19bfe6ed763e0f87337314e01c350e08a9f48da67e4ed928d203302aef6b7ebe045d834878c5ffc0a02c4f1409bc81c86e",
     "activated": true,
     "activatedAt": "2026-12-26T09:28:12.452Z"
+  },
+  {
+    "id": "9acfc0c318676325fae0bccddb8948aad0a7531cb7ee21fc9c2290865e6fe3fc",
+    "fullName": "Danjuma Solomon",
+    "email": "solomondanjuma019@gmail.com",
+    "username": "solomon019",
+    "phone": "07033745046",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798277171080-r0amrpjn",
+    "passwordSalt": "f31e75f8829b9e1c4ea3e5db7572ab87",
+    "passwordHash": "5ba5f34f28589435000644ad227848df6fa75d79ba48e2759d4e6d588bda3accff9c1e6ef82e05cd60d972ac53537d676999607f91199331cbf3bf940f46504e",
+    "activated": true,
+    "activatedAt": "2026-12-26T09:28:52.642Z"
   }
 ]
