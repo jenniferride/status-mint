@@ -1786,17 +1786,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T12:09:47.620Z"
+      },
+      {
+        "username": "anuolwapo",
+        "email": "jimohanuolwapo205@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798289351511-94l9pkdv",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T12:51:34.424Z"
       }
     ],
-    "salesBalance": 253550,
-    "referralEarnings": 253550,
+    "salesBalance": 255475,
+    "referralEarnings": 255475,
     "referralStats": {
-      "activatedFriends": 102,
-      "friendsJoined": 102,
-      "qualified": 102,
+      "activatedFriends": 103,
+      "friendsJoined": 103,
+      "qualified": 103,
       "pending": 0,
-      "totalEarnings": 253550,
-      "todayEarnings": 45375,
+      "totalEarnings": 255475,
+      "todayEarnings": 47300,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3021,6 +3033,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T12:09:47.620Z"
+        },
+        {
+          "username": "anuolwapo",
+          "email": "jimohanuolwapo205@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798289351511-94l9pkdv",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T12:51:34.424Z"
         }
       ]
     }
@@ -9754,5 +9778,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "a9688261fe0b2b48ab7ab4e6b494445e66d3b3ad16e5b05e47aeab9953165874",
+    "fullName": "Jimoh Anuolwapo",
+    "email": "jimohanuolwapo205@gmail.com",
+    "username": "anuolwapo",
+    "phone": "07012800598",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798289351511-94l9pkdv",
+    "passwordSalt": "28199ec5c3eb4aac8c10cec45b03a427",
+    "passwordHash": "2f97f728f71bbf14df13cb6cd493c99584dd6be155c0b7df40c96877ef7eace0e2c61646d73c0c9b43206996b7a99520db0bb78b5fa8f61f5870e3231e4503ad",
+    "activated": true,
+    "activatedAt": "2026-12-26T12:51:34.424Z"
   }
 ]
