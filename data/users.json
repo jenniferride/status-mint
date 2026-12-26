@@ -8465,7 +8465,45 @@
         "creditedAt": "2026-12-26T07:14:27.367Z"
       }
     ],
-    "totalBalance": 12250
+    "totalBalance": 12250,
+    "referrals": [
+      {
+        "username": "raymond",
+        "email": "raymondino14@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798278468891-j9zyidqp",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T09:49:55.678Z"
+      }
+    ],
+    "salesBalance": 5775,
+    "referralEarnings": 5775,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 5775,
+      "todayEarnings": 5775,
+      "referrals": [
+        {
+          "username": "raymond",
+          "email": "raymondino14@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798278468891-j9zyidqp",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T09:49:55.678Z"
+        }
+      ]
+    }
   },
   {
     "id": "2f8d9e8c4e59edd18566f08192b66beae36b2fe48c539e87f1d8743960380b10",
@@ -8961,5 +8999,19 @@
     "passwordHash": "948eb9f37c03f8fb1f2c92cf255b2472ee333d9909030a70536d0454c7ee4b77233c1ae0ce23b4c027ce31ae1794a33c39bd0566da5dd1be2bef21843ca4398f",
     "activated": true,
     "activatedAt": "2026-12-26T09:44:49.442Z"
+  },
+  {
+    "id": "c5919814596c6ee982e281e226d15a9e83341a1083670bfa3dfd5f1054ae2c1e",
+    "fullName": "Adeola Raymond",
+    "email": "raymondino14@gmail.com",
+    "username": "raymond",
+    "phone": "09153796226",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798278468891-j9zyidqp",
+    "passwordSalt": "df65517b9037a72475042028f5fe1294",
+    "passwordHash": "b1b40a19b6fa1106218993ff19369813080117e30c1f61a8a9d01931f6baa27732c4e390ba39e1aa8f5ab8caac0a662015062d807d153baf824308454972b058",
+    "activated": true,
+    "activatedAt": "2026-12-26T09:49:55.678Z"
   }
 ]
