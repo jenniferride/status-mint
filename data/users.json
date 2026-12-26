@@ -1822,17 +1822,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T16:32:45.409Z"
+      },
+      {
+        "username": "victoria90",
+        "email": "giftmo345@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798303064136-f44oa71d",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T16:40:21.642Z"
       }
     ],
-    "salesBalance": 259325,
-    "referralEarnings": 259325,
+    "salesBalance": 265100,
+    "referralEarnings": 265100,
     "referralStats": {
-      "activatedFriends": 105,
-      "friendsJoined": 105,
-      "qualified": 105,
+      "activatedFriends": 106,
+      "friendsJoined": 106,
+      "qualified": 106,
       "pending": 0,
-      "totalEarnings": 259325,
-      "todayEarnings": 51150,
+      "totalEarnings": 265100,
+      "todayEarnings": 56925,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3093,6 +3105,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T16:32:45.409Z"
+        },
+        {
+          "username": "victoria90",
+          "email": "giftmo345@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798303064136-f44oa71d",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T16:40:21.642Z"
         }
       ]
     }
@@ -10026,5 +10050,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "68dcfef33eda75424a8dd34f72e1449ae6ac2c0dad3cf8948c8c569e4eac9859",
+    "fullName": "Gift Bassey",
+    "email": "giftmo345@gmail.com",
+    "username": "victoria90",
+    "phone": "08103320064",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798303064136-f44oa71d",
+    "passwordSalt": "1c2d5a72fe8c55efbddf1622869e8cf3",
+    "passwordHash": "e0e8ae77f45d4b4b39a5058c80be1fcfbb4afabef33eb0ae79628649778d8c3e384ab6933cdb2add48073b25bc255ef9d77e5d217d7234994ad5e434776e1e29",
+    "activated": true,
+    "activatedAt": "2026-12-26T16:40:21.642Z"
   }
 ]
