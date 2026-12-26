@@ -177,13 +177,13 @@
     "email": "victorsuccess@gmail.com",
     "amount": 500,
     "wallet": "Status Wallet",
-    "status": "Pending",
+    "status": "Rejected",
     "bankAccount": {
       "number": "08135563658",
       "name": "Khufu ug",
       "bank": "Access Bank"
     },
     "createdAt": "2026-12-18T18:11:51.602Z",
-    "updatedAt": "2026-12-18T18:11:51.602Z"
+    "updatedAt": "2026-12-26T11:22:50.379Z"
   }
 ]
