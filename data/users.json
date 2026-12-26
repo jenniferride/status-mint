@@ -7122,17 +7122,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T10:44:46.816Z"
+      },
+      {
+        "username": "diva002",
+        "email": "sophiagold698@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798250939462-zyv89g9s",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T14:13:27.677Z"
       }
     ],
-    "salesBalance": 68200,
-    "referralEarnings": 68200,
+    "salesBalance": 70125,
+    "referralEarnings": 70125,
     "referralStats": {
-      "activatedFriends": 20,
-      "friendsJoined": 20,
-      "qualified": 20,
+      "activatedFriends": 21,
+      "friendsJoined": 21,
+      "qualified": 21,
       "pending": 0,
-      "totalEarnings": 68200,
-      "todayEarnings": 27225,
+      "totalEarnings": 70125,
+      "todayEarnings": 29150,
       "referrals": [
         {
           "username": "bigfave",
@@ -7373,6 +7385,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T10:44:46.816Z"
+        },
+        {
+          "username": "diva002",
+          "email": "sophiagold698@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798250939462-zyv89g9s",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T14:13:27.677Z"
         }
       ]
     },
@@ -9825,5 +9849,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "b8642733847a9f21e2c6cddd370347b71aabbe665539863207de7c4bf17be2bf",
+    "fullName": "Mercy Mercy",
+    "email": "sophiagold698@gmail.com",
+    "username": "diva002",
+    "phone": "07025932512",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798250939462-zyv89g9s",
+    "passwordSalt": "9f99480286d289acbe7fa6740cdc3b04",
+    "passwordHash": "1b05d9cbe454300b2ad57aea56919f74d339d5e1985b782c60000fc59748f91a139bd7686bdda1e6a59204fbae7f318ec3d4dc46b0cb376a1f3cefeb76ad2860",
+    "activated": true,
+    "activatedAt": "2026-12-26T14:13:27.677Z"
   }
 ]
