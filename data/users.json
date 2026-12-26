@@ -1846,17 +1846,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T18:06:53.080Z"
+      },
+      {
+        "username": "prettybella24",
+        "email": "mhizb9136@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798310773090-l0hxqxea",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T18:48:36.308Z"
       }
     ],
-    "salesBalance": 267025,
-    "referralEarnings": 267025,
+    "salesBalance": 268950,
+    "referralEarnings": 268950,
     "referralStats": {
-      "activatedFriends": 107,
-      "friendsJoined": 107,
-      "qualified": 107,
+      "activatedFriends": 108,
+      "friendsJoined": 108,
+      "qualified": 108,
       "pending": 0,
-      "totalEarnings": 267025,
-      "todayEarnings": 58850,
+      "totalEarnings": 268950,
+      "todayEarnings": 60775,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3141,6 +3153,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T18:06:53.080Z"
+        },
+        {
+          "username": "prettybella24",
+          "email": "mhizb9136@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798310773090-l0hxqxea",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T18:48:36.308Z"
         }
       ]
     }
@@ -10260,5 +10284,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "d47db8a0a258c3148bbc15546f089d7d5839db66e0389ec91b8104ded1bc1726",
+    "fullName": "Mhiz Bella",
+    "email": "mhizb9136@gmail.com",
+    "username": "prettybella24",
+    "phone": "07077542962",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798310773090-l0hxqxea",
+    "passwordSalt": "17fbe73b2a35691287cd3156fe4174b2",
+    "passwordHash": "e6e3eb1fd9e8abce2e2c6852af32ed1d540da6131d52ce610fb625d04f05287fb3b2c522c750699fdadc42fc060430f9f27bb618639c30c01baff467f9e397d5",
+    "activated": true,
+    "activatedAt": "2026-12-26T18:48:36.308Z"
   }
 ]
