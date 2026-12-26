@@ -5135,9 +5135,15 @@
         "brandId": "b-netflix",
         "amount": 1750,
         "creditedAt": "2026-12-26T07:27:28.484Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T07:27:35.391Z"
       }
     ],
-    "totalBalance": 19250
+    "totalBalance": 21000
   },
   {
     "id": "79302538ac5b25585ec351a12d6034f0bfa2023b72afd74b75996767cda45d28",
