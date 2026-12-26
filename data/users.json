@@ -1647,17 +1647,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T07:56:03.498Z"
+      },
+      {
+        "username": "joshua1900",
+        "email": "promisejoshua1981@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798271637037-fnyrs25o",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-26T07:56:10.007Z"
       }
     ],
-    "salesBalance": 219725,
-    "referralEarnings": 219725,
+    "salesBalance": 222750,
+    "referralEarnings": 222750,
     "referralStats": {
-      "activatedFriends": 91,
-      "friendsJoined": 91,
-      "qualified": 91,
+      "activatedFriends": 92,
+      "friendsJoined": 92,
+      "qualified": 92,
       "pending": 0,
-      "totalEarnings": 219725,
-      "todayEarnings": 11550,
+      "totalEarnings": 222750,
+      "todayEarnings": 14575,
       "referrals": [
         {
           "username": "jennifer001",
@@ -2750,6 +2762,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T07:56:03.498Z"
+        },
+        {
+          "username": "joshua1900",
+          "email": "promisejoshua1981@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798271637037-fnyrs25o",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-26T07:56:10.007Z"
         }
       ]
     }
@@ -8266,5 +8290,19 @@
     "passwordHash": "c513ee906825621fe4f7031b7bac590b83bc03dc083e9a9d0635793c85f255fcc5ffbcc23de85a924ec0ee799034ee23cd560893ea51a5c8ddaf6432a136297a",
     "activated": true,
     "activatedAt": "2026-12-26T07:56:03.498Z"
+  },
+  {
+    "id": "6861010b3d608cc5ba576b82078832b03229c6c3464e75b98af904696c1d431d",
+    "fullName": "Promise Joshua",
+    "email": "promisejoshua1981@gmail.com",
+    "username": "joshua1900",
+    "phone": "09161215937",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798271637037-fnyrs25o",
+    "passwordSalt": "f881bd8e5555ab9e389b36f0317c8eed",
+    "passwordHash": "a47f25f85f1bfcbc7bece92a74abfb1a5474eaa7d04a554b0c19a889587bf8871d15043e0368f477f09bbbc6982b64b192df19b849779790610f0877a9b76541",
+    "activated": true,
+    "activatedAt": "2026-12-26T07:56:10.007Z"
   }
 ]
