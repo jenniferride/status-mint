@@ -7446,9 +7446,15 @@
         "brandId": "b-dangote",
         "amount": 1750,
         "creditedAt": "2026-12-25T21:52:22.527Z"
+      },
+      {
+        "transactionId": "2026-12-26_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 1750,
+        "creditedAt": "2026-12-26T06:30:02.873Z"
       }
     ],
-    "totalBalance": 3500,
+    "totalBalance": 5250,
     "referrals": [
       {
         "username": "joy",
