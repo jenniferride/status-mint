@@ -1978,17 +1978,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T15:48:17.750Z"
+      },
+      {
+        "username": "ewatomi24",
+        "email": "adewunmiqozeemnimotallahi@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798394043587-61640ceb63c0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T17:58:38.510Z"
       }
     ],
-    "salesBalance": 297000,
-    "referralEarnings": 297000,
+    "salesBalance": 300025,
+    "referralEarnings": 300025,
     "referralStats": {
-      "activatedFriends": 118,
-      "friendsJoined": 118,
-      "qualified": 118,
+      "activatedFriends": 119,
+      "friendsJoined": 119,
+      "qualified": 119,
       "pending": 0,
-      "totalEarnings": 297000,
-      "todayEarnings": 22275,
+      "totalEarnings": 300025,
+      "todayEarnings": 25300,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3405,6 +3417,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T15:48:17.750Z"
+        },
+        {
+          "username": "ewatomi24",
+          "email": "adewunmiqozeemnimotallahi@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798394043587-61640ceb63c0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T17:58:38.510Z"
         }
       ]
     }
@@ -13024,5 +13048,19 @@
     "passwordHash": "176e332f7d4d0e111ca6750aae82056c925356fcedc2810bf36b4ab6cc15d57fe3eb781573e6cbbb2a987ef2c9ce1333d42c788cc648c3a3585bade1d2cd66e3",
     "activated": true,
     "activatedAt": "2026-12-27T15:48:17.750Z"
+  },
+  {
+    "id": "ad40abeee7662e07fa651e269b6a9d039ed1bd858147be3fcf1e65f390170c58",
+    "fullName": "Qozeem Nimotallahi Adewunmi",
+    "email": "adewunmiqozeemnimotallahi@gmail.com",
+    "username": "ewatomi24",
+    "phone": "08120706359",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798394043587-61640ceb63c0",
+    "passwordSalt": "8d647e25374cac7c16f5cab1f025711b",
+    "passwordHash": "c56a3735d0dff6cb975526ad1dfa1f13968d8014d7e9c6f0a956ef42a54f508386f824ae40a86ecb551446dfc65b315b294ea42cdac1394baed9109e424cd84b",
+    "activated": true,
+    "activatedAt": "2026-12-27T17:58:38.510Z"
   }
 ]
