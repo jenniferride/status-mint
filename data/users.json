@@ -12618,5 +12618,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "7f390a258659c86f95698ed1de4e97a5212191163706b8b7b72ddb2cb7f74ba2",
+    "fullName": "Kaniru maibonu",
+    "email": "maibonu@gmail.com",
+    "username": "maibonu",
+    "phone": "08134948484",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798375274642-66461593a85e",
+    "passwordSalt": "f15f32f923f20e2cbbc2a8e2bdde49a8",
+    "passwordHash": "3d0f6d04fff71c3423ef38db88df70547950f9f43e3764d81cdde396d0a1a8797f3cde671fb301a8f726fb8a9d8759bdc0ede7ed1ed019c6666daec7a4c7a676",
+    "activated": true,
+    "activatedAt": "2026-12-27T12:41:55.835Z"
   }
 ]
