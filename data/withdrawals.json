@@ -7,14 +7,14 @@
     "email": "marvelouschichi66@gmail.com",
     "amount": 1925,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "7072964096",
       "name": "Uzonicha stalla eze",
       "bank": "OPay"
     },
     "createdAt": "2026-12-27T20:04:46.291Z",
-    "updatedAt": "2026-12-27T20:04:46.291Z"
+    "updatedAt": "2026-12-27T21:09:23.237Z"
   },
   {
     "id": "SMW-1798400720934-397c9fc525",
