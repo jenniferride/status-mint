@@ -12589,5 +12589,19 @@
       }
     ],
     "totalBalance": 3500
+  },
+  {
+    "id": "38c41af30b0119dba22b23091b8eee1ed1fc1a0124ac602cd85259950c14e1a9",
+    "fullName": "Papi pai",
+    "email": "kolode@gmail.com",
+    "username": "kolode",
+    "phone": "08118194646",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798374948623-a193eeca9c6e",
+    "passwordSalt": "95514e701c1d4e850cb8d2d69ccc4812",
+    "passwordHash": "e2c8ed0308ffbb41388cdca9dfed83ef107dff74c64a4114599edbfb8f199515db26b48f18fd650eeeb89389067cd86ac88c38fee27fddc24cad2fb7071320d5",
+    "activated": true,
+    "activatedAt": "2026-12-27T12:39:32.888Z"
   }
 ]
