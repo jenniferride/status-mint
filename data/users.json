@@ -3649,9 +3649,15 @@
         "brandId": "b-jumia",
         "amount": 1750,
         "creditedAt": "2026-12-27T12:03:07.765Z"
+      },
+      {
+        "transactionId": "2026-12-27_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 1750,
+        "creditedAt": "2026-12-27T12:03:17.350Z"
       }
     ],
-    "totalBalance": 8750
+    "totalBalance": 10500
   },
   {
     "id": "7c11c01c5d1a150256a06249a36c34b160c7e055cdf4aa5cf81477739618be8d",
