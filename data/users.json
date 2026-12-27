@@ -13204,5 +13204,19 @@
     "passwordHash": "10aa96022a6adf25b6160b4ae8d759a781bb833df613ca077a6df6e086a6470ae19f780c51d5aa0c85ee5be486c807e194fde7f5fc35b1cdf61f2f6e8bacf99e",
     "activated": true,
     "activatedAt": "2026-12-27T19:35:00.811Z"
+  },
+  {
+    "id": "d5e126f10815aff674bd645c02b6d5b0e3142a6704f082a395d01460108bb332",
+    "fullName": "Samuel Christiana",
+    "email": "jdf.nb123@gmail.com",
+    "username": "tangwart",
+    "phone": "09037439078",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798400502406-e6c4637ccf78",
+    "passwordSalt": "e61a42b2a125c61cabe1b85fa31994b4",
+    "passwordHash": "196cf6cd1d0e40b6b5b832a3744d43b6358211cf2554f0ddd0b9308b7e9951913b42177db7fe0d3434abdb520c1493dc595761ef046624cdee7c4b07f6276d38",
+    "activated": true,
+    "activatedAt": "2026-12-27T19:43:59.548Z"
   }
 ]
