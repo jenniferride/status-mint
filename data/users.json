@@ -6043,7 +6043,16 @@
     "passwordSalt": "5e399b32d034b62ad894bde860648ee4",
     "passwordHash": "a2bcd9bf952576c75d163128919c833e2038f3cd4c6e13a81cc0c023ce439a907ebc89bd673fbbc8edfd02cd95dd5f982ae3ad8aef4988f1579b24cd691c944e",
     "activated": true,
-    "activatedAt": "2026-12-24T23:05:25.986Z"
+    "activatedAt": "2026-12-24T23:05:25.986Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-27_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 1750,
+        "creditedAt": "2026-12-27T13:12:27.596Z"
+      }
+    ],
+    "totalBalance": 1750
   },
   {
     "id": "26e23b07e8df4d7689da9787dddb9865c30fec0727996d00817a4a5512f5d5a0",
