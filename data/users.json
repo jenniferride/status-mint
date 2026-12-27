@@ -2002,17 +2002,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T18:39:08.915Z"
+      },
+      {
+        "username": "smiley",
+        "email": "joybruno552@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1798398805441-7fd6ea04b1f3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T19:16:13.809Z"
       }
     ],
-    "salesBalance": 301950,
-    "referralEarnings": 301950,
+    "salesBalance": 302005,
+    "referralEarnings": 302005,
     "referralStats": {
-      "activatedFriends": 120,
-      "friendsJoined": 120,
-      "qualified": 120,
+      "activatedFriends": 121,
+      "friendsJoined": 121,
+      "qualified": 121,
       "pending": 0,
-      "totalEarnings": 301950,
-      "todayEarnings": 27225,
+      "totalEarnings": 302005,
+      "todayEarnings": 27280,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3453,6 +3465,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T18:39:08.915Z"
+        },
+        {
+          "username": "smiley",
+          "email": "joybruno552@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1798398805441-7fd6ea04b1f3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T19:16:13.809Z"
         }
       ]
     }
@@ -13114,5 +13138,19 @@
     "passwordHash": "4db11124fbe6535da0985757b7f8c608d91a1f46ec5591de85c6e723b250ce51be5e76fca8feb53ef79f2a9970f1d8c4fb7df2ad8024734015fbc3d7db6a6bcc",
     "activated": true,
     "activatedAt": "2026-12-27T19:14:57.134Z"
+  },
+  {
+    "id": "faead749396ca25ed0d75818b57ca5908ebbd4d052819e4e87af03df81cfbf04",
+    "fullName": "Bruno Joy",
+    "email": "joybruno552@gmail.com",
+    "username": "smiley",
+    "phone": "08166860807",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798398805441-7fd6ea04b1f3",
+    "passwordSalt": "0c24cacb92603af0725b0b5890413132",
+    "passwordHash": "88f21ac5172e44c459545ad2a8e3d40affb86e7eb87bef01ea4ffd4c68c94e5191ebf0ccc33d629374bef808bc67bcd9eed1dadfb05efae74aa48a07ddd3f0c5",
+    "activated": true,
+    "activatedAt": "2026-12-27T19:16:13.809Z"
   }
 ]
