@@ -2062,17 +2062,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T21:30:24.352Z"
+      },
+      {
+        "username": "pesh123",
+        "email": "agathakor83@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798415113027-3780a95e7f73",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T23:47:43.754Z"
       }
     ],
-    "salesBalance": 307835,
-    "referralEarnings": 307835,
+    "salesBalance": 310860,
+    "referralEarnings": 310860,
     "referralStats": {
-      "activatedFriends": 125,
-      "friendsJoined": 125,
-      "qualified": 125,
+      "activatedFriends": 126,
+      "friendsJoined": 126,
+      "qualified": 126,
       "pending": 0,
-      "totalEarnings": 307835,
-      "todayEarnings": 33110,
+      "totalEarnings": 310860,
+      "todayEarnings": 3025,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3573,6 +3585,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T21:30:24.352Z"
+        },
+        {
+          "username": "pesh123",
+          "email": "agathakor83@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798415113027-3780a95e7f73",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T23:47:43.754Z"
         }
       ]
     }
@@ -13476,5 +13500,19 @@
     "passwordHash": "38fe160e3dac7bd0f91d4652b58455d7e7bb51b92ff8a6d1d24fa3c8cb78104b8c7759e38824122b2bfb1efa61a9b848e020a94909812fd097f349930ad7fa8e",
     "activated": true,
     "activatedAt": "2026-12-27T21:30:24.352Z"
+  },
+  {
+    "id": "ef6d2bedcb3f290e0e08c6ad7abab35277967cd67c3d9ee5b608ea91c086bd7c",
+    "fullName": "AGATHA NGUEMO KOR",
+    "email": "agathakor83@gmail.com",
+    "username": "pesh123",
+    "phone": "08133054604",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798415113027-3780a95e7f73",
+    "passwordSalt": "74c1fccae3ff37e1f8fab64423a440d4",
+    "passwordHash": "d7cbf146430eeb70414a7c7f0f3a2b41e562bd17810f549a0a53f035593b92cec61580443c66e952dd6663cf32c11ae976bb5eeec0266b7d487b839894db1721",
+    "activated": true,
+    "activatedAt": "2026-12-27T23:47:43.754Z"
   }
 ]
