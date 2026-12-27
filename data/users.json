@@ -8138,6 +8138,13 @@
         "status": "Approved",
         "createdAt": "2026-12-26T20:01:54.886Z",
         "approvedAt": "2026-12-26T20:30:28.154Z"
+      },
+      {
+        "withdrawalId": "SMW-1798355396220-38b3f29dc1",
+        "wallet": "Sales Wallet",
+        "amount": 8000,
+        "status": "Pending",
+        "createdAt": "2026-12-27T07:09:56.340Z"
       }
     ],
     "earningsTransactions": [
