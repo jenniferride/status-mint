@@ -13152,5 +13152,19 @@
     "passwordHash": "88f21ac5172e44c459545ad2a8e3d40affb86e7eb87bef01ea4ffd4c68c94e5191ebf0ccc33d629374bef808bc67bcd9eed1dadfb05efae74aa48a07ddd3f0c5",
     "activated": true,
     "activatedAt": "2026-12-27T19:16:13.809Z"
+  },
+  {
+    "id": "9e9dbd890483be4f6be23481fd22c71e4f4a6a811010284171e4a7429ba9ec66",
+    "fullName": "Oman osks",
+    "email": "oaia@gmail.com",
+    "username": "kaksn",
+    "phone": "09164949484",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798398974265-42eee32dcecb",
+    "passwordSalt": "84ebfa06e64046e332c5b665d8b297af",
+    "passwordHash": "677617103cc53173e7c6774623b1a99d6975c8b19170e68b1330944c91598622e240201fcfbaba9641b78244da32abe5f14342e87514957414466f0704e61aa2",
+    "activated": true,
+    "activatedAt": "2026-12-27T19:17:03.753Z"
   }
 ]
