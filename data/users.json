@@ -1990,17 +1990,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T17:58:38.510Z"
+      },
+      {
+        "username": "odigie14",
+        "email": "miracleodigie714@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798396566581-956ed2b71b3f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T18:39:08.915Z"
       }
     ],
-    "salesBalance": 300025,
-    "referralEarnings": 300025,
+    "salesBalance": 301950,
+    "referralEarnings": 301950,
     "referralStats": {
-      "activatedFriends": 119,
-      "friendsJoined": 119,
-      "qualified": 119,
+      "activatedFriends": 120,
+      "friendsJoined": 120,
+      "qualified": 120,
       "pending": 0,
-      "totalEarnings": 300025,
-      "todayEarnings": 25300,
+      "totalEarnings": 301950,
+      "todayEarnings": 27225,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3429,6 +3441,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T17:58:38.510Z"
+        },
+        {
+          "username": "odigie14",
+          "email": "miracleodigie714@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798396566581-956ed2b71b3f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T18:39:08.915Z"
         }
       ]
     }
@@ -13062,5 +13086,19 @@
     "passwordHash": "c56a3735d0dff6cb975526ad1dfa1f13968d8014d7e9c6f0a956ef42a54f508386f824ae40a86ecb551446dfc65b315b294ea42cdac1394baed9109e424cd84b",
     "activated": true,
     "activatedAt": "2026-12-27T17:58:38.510Z"
+  },
+  {
+    "id": "672467aace23efd26f2b691ba5bc1520ed0816c5642750d6a56c0d9a9b30de80",
+    "fullName": "Odigie miracle",
+    "email": "miracleodigie714@gmail.com",
+    "username": "odigie14",
+    "phone": "09032768767",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798396566581-956ed2b71b3f",
+    "passwordSalt": "c791e043cc0f4273a5bbcb7cffe286e3",
+    "passwordHash": "e64a3087903aabbea5f7bded4af7931b1da3073b08bdb5de2c9b88755f32c47e6c73849f52b0e5352f318c1e3509512f64b194f2f167f935a776edeb9f759b54",
+    "activated": true,
+    "activatedAt": "2026-12-27T18:39:08.915Z"
   }
 ]
