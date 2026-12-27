@@ -382,11 +382,11 @@ function renderBalance(){
   balance.textContent=enabled?money(getBalance()):"Locked";
   balance.classList.toggle("locked",!enabled);
 
-  if(!enabled){
-    $("availabilityNote").textContent=getLockMessage();
+  if(activeWallet==="status"){
+    $("availabilityNote").textContent="The minimum withdrawal is ₦50,000.";
     $("availabilityNote").classList.remove("warning");
-  }else if(activeWallet==="status"){
-    $("availabilityNote").textContent="Minimum withdrawal amount is ₦50,000.";
+  }else if(!enabled){
+    $("availabilityNote").textContent=getLockMessage();
     $("availabilityNote").classList.remove("warning");
   }else{
     $("availabilityNote").textContent="Withdraw any available balance.";
