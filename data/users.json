@@ -8241,17 +8241,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T14:28:26.483Z"
+      },
+      {
+        "username": "migthy02",
+        "email": "martinsosunremi022@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798385411219-dd4249ad332f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T15:32:32.014Z"
       }
     ],
-    "salesBalance": 85800,
-    "referralEarnings": 85800,
+    "salesBalance": 91575,
+    "referralEarnings": 91575,
     "referralStats": {
-      "activatedFriends": 26,
-      "friendsJoined": 26,
-      "qualified": 26,
+      "activatedFriends": 27,
+      "friendsJoined": 27,
+      "qualified": 27,
       "pending": 0,
-      "totalEarnings": 85800,
-      "todayEarnings": 1925,
+      "totalEarnings": 91575,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "bigfave",
@@ -8564,6 +8576,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T14:28:26.483Z"
+        },
+        {
+          "username": "migthy02",
+          "email": "martinsosunremi022@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798385411219-dd4249ad332f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T15:32:32.014Z"
         }
       ]
     },
@@ -12910,5 +12934,19 @@
     "passwordHash": "95afbb936023c2571b86615cd4d256a86655313d3d9a4854107bb6e6682b4b3fe8a3f10a5a6ba528751f8292a6a6f7f339e2632e34b162f26623ca6f8e641426",
     "activated": true,
     "activatedAt": "2026-12-27T15:23:02.664Z"
+  },
+  {
+    "id": "20048a566044240c7145f63762fe726d83d1a43480c18e26f8c9d362615e6455",
+    "fullName": "Martins Osunremi",
+    "email": "martinsosunremi022@gmail.com",
+    "username": "migthy02",
+    "phone": "07055199355",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798385411219-dd4249ad332f",
+    "passwordSalt": "44cb335f8e7dee77abd8963224b0558c",
+    "passwordHash": "f807df48a80597396b7bc9e96c49298137631e5f76864bf9c633f3d805a2e9d37b5be8e146bca51994ea21e504ab54a6f99448043096b99d2140d653ac763093",
+    "activated": true,
+    "activatedAt": "2026-12-27T15:32:32.014Z"
   }
 ]
