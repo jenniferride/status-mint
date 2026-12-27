@@ -9342,9 +9342,15 @@
         "brandId": "b-milo",
         "amount": 1750,
         "creditedAt": "2026-12-26T07:14:27.367Z"
+      },
+      {
+        "transactionId": "2026-12-27_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 1750,
+        "creditedAt": "2026-12-27T00:47:44.384Z"
       }
     ],
-    "totalBalance": 12250,
+    "totalBalance": 14000,
     "referrals": [
       {
         "username": "raymond",
