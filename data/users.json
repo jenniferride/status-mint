@@ -9847,7 +9847,45 @@
         "creditedAt": "2026-12-25T23:19:05.452Z"
       }
     ],
-    "totalBalance": 7000
+    "totalBalance": 7000,
+    "referrals": [
+      {
+        "username": "udedike",
+        "email": "ifechwukwuudedike@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798405170129-d82a7618b13c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T21:01:04.109Z"
+      }
+    ],
+    "salesBalance": 1925,
+    "referralEarnings": 1925,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 1925,
+      "todayEarnings": 1925,
+      "referrals": [
+        {
+          "username": "udedike",
+          "email": "ifechwukwuudedike@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798405170129-d82a7618b13c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T21:01:04.109Z"
+        }
+      ]
+    }
   },
   {
     "id": "73d9c212c9473eeb75947e4ec6874e74c0f5aeeb23736e5c32798e8c2e8f41e0",
@@ -13384,5 +13422,19 @@
     "passwordHash": "2f77240fc9d89351a2571114ce1fcdf76b050c084ac5f512ad79ad85d15d3705d8e5a48c74e8d5a5e01d9cd7b1dd1d9082f09a2124b08ef2b34dbb81237b9303",
     "activated": true,
     "activatedAt": "2026-12-27T20:56:40.749Z"
+  },
+  {
+    "id": "6461f988c04f274c2c6dbb72e7dd420cc8eb47e8d0c067d8eeb4c0b403918349",
+    "fullName": "Ifechwukw prosper udedike",
+    "email": "ifechwukwuudedike@gmail.com",
+    "username": "udedike",
+    "phone": "09065931961",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798405170129-d82a7618b13c",
+    "passwordSalt": "270c75b24e864f163bcc12a6e21ebeea",
+    "passwordHash": "bb4a80cdbcf05c0df7e1b79f6f6897ac34a5d170aaf33a7937def22e26a81c5e735e8ea137ce9a2c4108fe6ce78801ec3e69b98d21f1101d6e9227b1389017c3",
+    "activated": true,
+    "activatedAt": "2026-12-27T21:01:04.109Z"
   }
 ]
