@@ -533,6 +533,7 @@ body.drawer-open{overflow:hidden}
 
 
 
+
 <script>
 (function(){
 "use strict";
@@ -749,7 +750,8 @@ const TOTAL_BALANCE_KEY="statusmint_total_balance_v1";
 const SALES_BALANCE_KEY="statusmint_referral_earnings_v1";
 const REFERRAL_STATS_KEY="statusmint_referral_stats_v1";
 const SESSION_KEY="statusmint_session_v1";
-const PENDING_PAYMENT_KEY="statusmint_pending_bachs_payment_v1";
+const PENDING_PAYMENT_KEY="statusmint_pending_korapay_payment_v1";
+const OLD_PENDING_PAYMENT_KEY="statusmint_pending_bachs_payment_v1";
 const PENDING_REGISTRATION_KEY="statusmint_pending_registration_v1";
 
 const PLAN_ORDER=["lite","pro","creator"];
@@ -1134,11 +1136,11 @@ function getAccountEmail(){
 function setPaymentButtonLoading(loading){
   const button=$("confirmPayment");
   button.disabled=loading;
-  button.textContent=loading?"Connecting to Bachs…":"Continue to Bachs";
+  button.textContent=loading?"Connecting to Korapay…":"Continue to Korapay";
 }
 
-/* BACHS PAYMENT INITIALIZATION */
-async function startBachs(){
+/* KORAPAY PAYMENT INITIALIZATION */
+async function startKorapay(){
   const planKey=selectedPlanKey;
   const chosen=PLANS[planKey];
 
@@ -1196,10 +1198,7 @@ async function startBachs(){
   $("paymentError").classList.remove("show");
 
   try{
-    const reference=
-      "SM-"+Date.now()+"-"+Math.random().toString(36).slice(2,10);
-
-    const response=await fetch("/api/create-payment",{
+    const response=await fetch("/api/korapay",{
       method:"POST",
       credentials:"include",
       headers:{
@@ -1207,9 +1206,8 @@ async function startBachs(){
         "Accept":"application/json"
       },
       body:JSON.stringify({
-        reference,
+        action:"initialize",
         plan:planKey,
-        amount:selectedAmount,
         email,
         name:fullName,
         username,
@@ -1223,16 +1221,14 @@ async function startBachs(){
       !response.ok||
       result.success!==true||
       !result.checkout_url||
-      !result.checkout_id||
       !result.reference
     ){
       throw new Error(
-        result.message||"Bachs could not initialize this payment."
+        result.message||"Korapay could not initialize this payment."
       );
     }
 
     const pending={
-      checkout_id:result.checkout_id,
       reference:result.reference,
       plan:planKey,
       amount:Number(result.amount||selectedAmount),
@@ -1241,6 +1237,8 @@ async function startBachs(){
       referrerUsername,
       createdAt:Date.now()
     };
+
+    sessionStorage.removeItem(OLD_PENDING_PAYMENT_KEY);
 
     sessionStorage.setItem(
       PENDING_PAYMENT_KEY,
@@ -1258,14 +1256,14 @@ async function startBachs(){
   }
 }
 
-/* BACHS PAYMENT VERIFICATION */
-async function verifyBachsReturn(){
+/* KORAPAY PAYMENT VERIFICATION */
+async function verifyKorapayReturn(){
   if(verifyingPayment)return;
 
   const params=new URLSearchParams(window.location.search);
-  const checkoutId=params.get("checkout_id");
+  const reference=params.get("reference");
 
-  if(!checkoutId)return;
+  if(!reference)return;
 
   const pending=readSessionJSON(PENDING_PAYMENT_KEY,null);
 
@@ -1274,7 +1272,7 @@ async function verifyBachsReturn(){
     return;
   }
 
-  if(pending.checkout_id!==checkoutId){
+  if(pending.reference!==reference){
     showToast("Payment session mismatch. Please contact support.");
     return;
   }
@@ -1285,19 +1283,11 @@ async function verifyBachsReturn(){
   const statusText=$("fetchView").querySelector("p");
 
   if(statusText){
-    statusText.textContent="Verifying your Bachs payment…";
+    statusText.textContent="Verifying your Korapay payment…";
   }
 
   try{
     const registration=pendingRegistration();
-
-    const registeredEmail=String(
-      registration.email||pending.email||getAccountEmail()
-    ).trim().toLowerCase();
-
-    const registeredUsername=String(
-      registration.username||pending.username||getRealUsername()
-    ).trim().replace(/^@/,"");
 
     const fullName=String(
       registration.fullName||profile().fullName||""
@@ -1309,13 +1299,13 @@ async function verifyBachsReturn(){
 
     const password=String(registration.password||"");
 
-    if(!registeredEmail||!registeredUsername||!fullName||!phone||!password){
+    if(!fullName||!phone||!password){
       throw new Error(
         "Your registration details are missing. Please contact support."
       );
     }
 
-    const response=await fetch("/api/verify-bachs-payment",{
+    const response=await fetch("/api/korapay",{
       method:"POST",
       credentials:"include",
       headers:{
@@ -1323,15 +1313,11 @@ async function verifyBachsReturn(){
         "Accept":"application/json"
       },
       body:JSON.stringify({
-        checkout_id:checkoutId,
-        reference:pending.reference,
-        email:registeredEmail,
-        username:registeredUsername,
+        action:"verify",
+        reference,
         fullName,
         phone,
-        password,
-        plan:pending.plan,
-        referrerUsername:pending.referrerUsername||""
+        password
       })
     });
 
@@ -1362,8 +1348,8 @@ async function verifyBachsReturn(){
       JSON.stringify({
         id:user.id,
         fullName:user.fullName||fullName,
-        username:user.username||registeredUsername,
-        email:user.email||registeredEmail,
+        username:user.username||pending.username,
+        email:user.email||pending.email,
         phone:user.phone||phone
       })
     );
@@ -1382,13 +1368,14 @@ async function verifyBachsReturn(){
         paymentVerified:true,
         plan:planName,
         amount,
-        paymentReference:pending.reference,
+        paymentReference:reference,
         activatedAt:user.activatedAt||new Date().toISOString()
       })
     );
 
     /* CLEAR TEMPORARY REGISTRATION DATA AFTER SUCCESS */
     sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+    sessionStorage.removeItem(OLD_PENDING_PAYMENT_KEY);
     sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
 
     window.history.replaceState(
@@ -1405,7 +1392,7 @@ async function verifyBachsReturn(){
         detail:{
           plan:planName,
           amount,
-          reference:pending.reference
+          reference
         }
       })
     );
@@ -1496,39 +1483,29 @@ $("needHelpButton").addEventListener("click",()=>{
   openSupport();
 });
 
-
 /* LOGOUT — COMPLETE BROWSER ACCOUNT RESET */
+$("logoutButton").addEventListener("click",()=>{
+  const button=$("logoutButton");
+  button.disabled=true;
 
-$("logoutButton").addEventListener("click", () => {
+  try{
+    const savedTheme=localStorage.getItem(THEME_KEY);
 
-  const button = $("logoutButton");
-  button.disabled = true;
-
-  try {
-
-    // Preserve the user's theme preference.
-    const savedTheme = localStorage.getItem(THEME_KEY);
-
-    // Remove all STATUSMINT browser data.
-    // This clears old account profiles, activation flags,
-    // balances, referral data, sessions and cached flags.
-    Object.keys(localStorage).forEach(key => {
-      if (
-        key.startsWith("statusmint_") &&
-        key !== THEME_KEY
-      ) {
+    Object.keys(localStorage).forEach(key=>{
+      if(
+        key.startsWith("statusmint_")&&
+        key!==THEME_KEY
+      ){
         localStorage.removeItem(key);
       }
     });
 
-    // Clear temporary registration and payment data.
-    Object.keys(sessionStorage).forEach(key => {
-      if (key.startsWith("statusmint_")) {
+    Object.keys(sessionStorage).forEach(key=>{
+      if(key.startsWith("statusmint_")){
         sessionStorage.removeItem(key);
       }
     });
 
-    // Explicitly clear the primary account keys.
     localStorage.removeItem(PROFILE_KEY);
     localStorage.removeItem(ACTIVATION_KEY);
     localStorage.removeItem(SESSION_KEY);
@@ -1536,23 +1513,19 @@ $("logoutButton").addEventListener("click", () => {
 
     sessionStorage.removeItem(PENDING_REGISTRATION_KEY);
     sessionStorage.removeItem(PENDING_PAYMENT_KEY);
+    sessionStorage.removeItem(OLD_PENDING_PAYMENT_KEY);
 
-    // Restore the saved theme preference.
-    if (savedTheme !== null) {
-      localStorage.setItem(THEME_KEY, savedTheme);
+    if(savedTheme!==null){
+      localStorage.setItem(THEME_KEY,savedTheme);
     }
 
-  } catch (error) {
-    console.error("STATUSMINT logout error:", error);
+  }catch(error){
+    console.error("STATUSMINT logout error:",error);
   }
 
   closeDrawer();
-
-  // Start a fresh login/registration flow.
   window.location.replace("/?mode=login");
-
 });
-
 
 /* CHECKOUT */
 document.querySelectorAll("[data-plan]").forEach(btn=>{
@@ -1621,7 +1594,7 @@ document.querySelectorAll("[data-copy]").forEach(btn=>{
   });
 });
 
-$("confirmPayment").addEventListener("click",startBachs);
+$("confirmPayment").addEventListener("click",startKorapay);
 
 /* HOME INTERACTIONS */
 document.querySelectorAll("[data-balance]").forEach(btn=>{
@@ -1722,7 +1695,7 @@ if(isActivated()){
   setView("membershipView");
 }
 
-verifyBachsReturn();
+verifyKorapayReturn();
 
 window.StatusMintNavigate=navigate;
 window.StatusMintRefreshHome=renderHome;
