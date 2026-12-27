@@ -2050,17 +2050,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T20:56:40.749Z"
+      },
+      {
+        "username": "ope",
+        "email": "opeyemibabafemi01@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798406857013-50cb8a8a0aaa",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T21:30:24.352Z"
       }
     ],
-    "salesBalance": 305910,
-    "referralEarnings": 305910,
+    "salesBalance": 307835,
+    "referralEarnings": 307835,
     "referralStats": {
-      "activatedFriends": 124,
-      "friendsJoined": 124,
-      "qualified": 124,
+      "activatedFriends": 125,
+      "friendsJoined": 125,
+      "qualified": 125,
       "pending": 0,
-      "totalEarnings": 305910,
-      "todayEarnings": 31185,
+      "totalEarnings": 307835,
+      "todayEarnings": 33110,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3549,6 +3561,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T20:56:40.749Z"
+        },
+        {
+          "username": "ope",
+          "email": "opeyemibabafemi01@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798406857013-50cb8a8a0aaa",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T21:30:24.352Z"
         }
       ]
     }
@@ -13438,5 +13462,19 @@
     "passwordHash": "bb4a80cdbcf05c0df7e1b79f6f6897ac34a5d170aaf33a7937def22e26a81c5e735e8ea137ce9a2c4108fe6ce78801ec3e69b98d21f1101d6e9227b1389017c3",
     "activated": true,
     "activatedAt": "2026-12-27T21:01:04.109Z"
+  },
+  {
+    "id": "f6480d707720d2a10c873a2ba22217413ebf79cf3577c99a1cf5b4e929990b87",
+    "fullName": "Babafemi Deborah",
+    "email": "opeyemibabafemi01@gmail.com",
+    "username": "ope",
+    "phone": "08132717762",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798406857013-50cb8a8a0aaa",
+    "passwordSalt": "2c3909035680994becef795f181045ee",
+    "passwordHash": "38fe160e3dac7bd0f91d4652b58455d7e7bb51b92ff8a6d1d24fa3c8cb78104b8c7759e38824122b2bfb1efa61a9b848e020a94909812fd097f349930ad7fa8e",
+    "activated": true,
+    "activatedAt": "2026-12-27T21:30:24.352Z"
   }
 ]
