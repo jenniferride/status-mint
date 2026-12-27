@@ -10332,9 +10332,15 @@
         "brandId": "b-paystack",
         "amount": 1750,
         "creditedAt": "2026-12-26T07:44:17.478Z"
+      },
+      {
+        "transactionId": "2026-12-27_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 1750,
+        "creditedAt": "2026-12-27T10:39:11.649Z"
       }
     ],
-    "totalBalance": 3500
+    "totalBalance": 5250
   },
   {
     "id": "a2083cd454eedbd021034b50cdf6a8644d1b6ee68517d5d12de0b6f7ce955ca6",
