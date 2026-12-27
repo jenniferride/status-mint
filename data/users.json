@@ -2014,17 +2014,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T19:16:13.809Z"
+      },
+      {
+        "username": "audu99",
+        "email": "audumohamedsaba@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1798400470151-66086981c5be",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T19:46:18.085Z"
       }
     ],
-    "salesBalance": 302005,
-    "referralEarnings": 302005,
+    "salesBalance": 302060,
+    "referralEarnings": 302060,
     "referralStats": {
-      "activatedFriends": 121,
-      "friendsJoined": 121,
-      "qualified": 121,
+      "activatedFriends": 122,
+      "friendsJoined": 122,
+      "qualified": 122,
       "pending": 0,
-      "totalEarnings": 302005,
-      "todayEarnings": 27280,
+      "totalEarnings": 302060,
+      "todayEarnings": 27335,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3477,6 +3489,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T19:16:13.809Z"
+        },
+        {
+          "username": "audu99",
+          "email": "audumohamedsaba@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1798400470151-66086981c5be",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T19:46:18.085Z"
         }
       ]
     }
@@ -13225,5 +13249,19 @@
     "passwordHash": "196cf6cd1d0e40b6b5b832a3744d43b6358211cf2554f0ddd0b9308b7e9951913b42177db7fe0d3434abdb520c1493dc595761ef046624cdee7c4b07f6276d38",
     "activated": true,
     "activatedAt": "2026-12-27T19:43:59.548Z"
+  },
+  {
+    "id": "5aa4bf09e51e10c3771d5d3453375e973b7ef39054457eaba58ef4ae80266fb1",
+    "fullName": "MOHAMMED SABA AUDU",
+    "email": "audumohamedsaba@gmail.com",
+    "username": "audu99",
+    "phone": "07033777999",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798400470151-66086981c5be",
+    "passwordSalt": "d7d7da4e0b81cc5c9705282c8ff96988",
+    "passwordHash": "06a6350166484c8a94077ed9bbf3df2e10b3abdbb18c539a6f0f46b9311505e6afe91cf7782e0d67778f8adc76fed2276ba4ab4c2e29ae774468e611c7925516",
+    "activated": true,
+    "activatedAt": "2026-12-27T19:46:18.085Z"
   }
 ]
