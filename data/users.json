@@ -1942,17 +1942,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T14:48:52.029Z"
+      },
+      {
+        "username": "merji62",
+        "email": "merjigeo@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798384821530-efb86584e2e3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T15:23:02.664Z"
       }
     ],
-    "salesBalance": 286275,
-    "referralEarnings": 286275,
+    "salesBalance": 292050,
+    "referralEarnings": 292050,
     "referralStats": {
-      "activatedFriends": 115,
-      "friendsJoined": 115,
-      "qualified": 115,
+      "activatedFriends": 116,
+      "friendsJoined": 116,
+      "qualified": 116,
       "pending": 0,
-      "totalEarnings": 286275,
-      "todayEarnings": 11550,
+      "totalEarnings": 292050,
+      "todayEarnings": 17325,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3333,6 +3345,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T14:48:52.029Z"
+        },
+        {
+          "username": "merji62",
+          "email": "merjigeo@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798384821530-efb86584e2e3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T15:23:02.664Z"
         }
       ]
     }
@@ -12872,5 +12896,19 @@
     "passwordHash": "10366c23627480fc63d4ecf5b62fea4d9d18a23d17a23339f07230d6f035c41462acb8aed6cced01b70a88af4046ee0415530ef727325e69519632b61a99d272",
     "activated": true,
     "activatedAt": "2026-12-27T14:48:52.029Z"
+  },
+  {
+    "id": "33b2475ff80bfb35efc2cf564f4901a0c1a8fccdef2f154ce12683019a77ae8f",
+    "fullName": "Geoffrey Gwan Merji",
+    "email": "merjigeo@gmail.com",
+    "username": "merji62",
+    "phone": "08035080319",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798384821530-efb86584e2e3",
+    "passwordSalt": "24688b89faaa3c25be2c25bd57c62594",
+    "passwordHash": "95afbb936023c2571b86615cd4d256a86655313d3d9a4854107bb6e6682b4b3fe8a3f10a5a6ba528751f8292a6a6f7f339e2632e34b162f26623ca6f8e641426",
+    "activated": true,
+    "activatedAt": "2026-12-27T15:23:02.664Z"
   }
 ]
