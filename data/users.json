@@ -10457,17 +10457,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-25T22:18:34.501Z"
+      },
+      {
+        "username": "chizy3",
+        "email": "nj6315189@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798399927839-7d3456eda00e",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T19:35:00.811Z"
       }
     ],
-    "salesBalance": 1925,
-    "referralEarnings": 1925,
+    "salesBalance": 7700,
+    "referralEarnings": 7700,
     "referralStats": {
-      "activatedFriends": 1,
-      "friendsJoined": 1,
-      "qualified": 1,
+      "activatedFriends": 2,
+      "friendsJoined": 2,
+      "qualified": 2,
       "pending": 0,
-      "totalEarnings": 1925,
-      "todayEarnings": 1925,
+      "totalEarnings": 7700,
+      "todayEarnings": 5775,
       "referrals": [
         {
           "username": "joy",
@@ -10480,6 +10492,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-25T22:18:34.501Z"
+        },
+        {
+          "username": "chizy3",
+          "email": "nj6315189@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798399927839-7d3456eda00e",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T19:35:00.811Z"
         }
       ]
     },
@@ -13166,5 +13190,19 @@
     "passwordHash": "677617103cc53173e7c6774623b1a99d6975c8b19170e68b1330944c91598622e240201fcfbaba9641b78244da32abe5f14342e87514957414466f0704e61aa2",
     "activated": true,
     "activatedAt": "2026-12-27T19:17:03.753Z"
+  },
+  {
+    "id": "01af8c352d01cc36a77226215e6f9d0647b48be837607e56c377080ba5a3b0f3",
+    "fullName": "Chiziterem David",
+    "email": "nj6315189@gmail.com",
+    "username": "chizy3",
+    "phone": "07072964096",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798399927839-7d3456eda00e",
+    "passwordSalt": "e8fcfcd84930a9c7784ada3ad2ca32d2",
+    "passwordHash": "10aa96022a6adf25b6160b4ae8d759a781bb833df613ca077a6df6e086a6470ae19f780c51d5aa0c85ee5be486c807e194fde7f5fc35b1cdf61f2f6e8bacf99e",
+    "activated": true,
+    "activatedAt": "2026-12-27T19:35:00.811Z"
   }
 ]
