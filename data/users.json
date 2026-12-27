@@ -1930,17 +1930,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T14:20:57.423Z"
+      },
+      {
+        "username": "dubem",
+        "email": "adubahcollins@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798382740989-5bb1e9aff9a0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T14:48:52.029Z"
       }
     ],
-    "salesBalance": 284350,
-    "referralEarnings": 284350,
+    "salesBalance": 286275,
+    "referralEarnings": 286275,
     "referralStats": {
-      "activatedFriends": 114,
-      "friendsJoined": 114,
-      "qualified": 114,
+      "activatedFriends": 115,
+      "friendsJoined": 115,
+      "qualified": 115,
       "pending": 0,
-      "totalEarnings": 284350,
-      "todayEarnings": 9625,
+      "totalEarnings": 286275,
+      "todayEarnings": 11550,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3309,6 +3321,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T14:20:57.423Z"
+        },
+        {
+          "username": "dubem",
+          "email": "adubahcollins@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798382740989-5bb1e9aff9a0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T14:48:52.029Z"
         }
       ]
     }
@@ -12834,5 +12858,19 @@
     "passwordHash": "9ebb76ccd70e800e9646299e183c28a440a8b4a5a9b37bc939857ed76c4fac0923d8a249fafc2239c73923a49e8d55074e0787e86365edb3906ea89920cfe730",
     "activated": true,
     "activatedAt": "2026-12-27T14:28:26.483Z"
+  },
+  {
+    "id": "8b0ac306f4492b6869e1a6fba772d143180ac5fac2e131cfd4eb5a8b28aa1fe6",
+    "fullName": "Adubah Collins",
+    "email": "adubahcollins@gmail.com",
+    "username": "dubem",
+    "phone": "09123212268",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798382740989-5bb1e9aff9a0",
+    "passwordSalt": "a15d8d7a37b59dddf4c96769e554fb28",
+    "passwordHash": "10366c23627480fc63d4ecf5b62fea4d9d18a23d17a23339f07230d6f035c41462acb8aed6cced01b70a88af4046ee0415530ef727325e69519632b61a99d272",
+    "activated": true,
+    "activatedAt": "2026-12-27T14:48:52.029Z"
   }
 ]
