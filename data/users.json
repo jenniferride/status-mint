@@ -1954,17 +1954,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T15:23:02.664Z"
+      },
+      {
+        "username": "uniquestyles",
+        "email": "samjoycee0@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798386159111-ce010b8b921f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T15:43:52.668Z"
       }
     ],
-    "salesBalance": 292050,
-    "referralEarnings": 292050,
+    "salesBalance": 295075,
+    "referralEarnings": 295075,
     "referralStats": {
-      "activatedFriends": 116,
-      "friendsJoined": 116,
-      "qualified": 116,
+      "activatedFriends": 117,
+      "friendsJoined": 117,
+      "qualified": 117,
       "pending": 0,
-      "totalEarnings": 292050,
-      "todayEarnings": 17325,
+      "totalEarnings": 295075,
+      "todayEarnings": 20350,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3357,6 +3369,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T15:23:02.664Z"
+        },
+        {
+          "username": "uniquestyles",
+          "email": "samjoycee0@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798386159111-ce010b8b921f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T15:43:52.668Z"
         }
       ]
     }
@@ -12948,5 +12972,19 @@
     "passwordHash": "f807df48a80597396b7bc9e96c49298137631e5f76864bf9c633f3d805a2e9d37b5be8e146bca51994ea21e504ab54a6f99448043096b99d2140d653ac763093",
     "activated": true,
     "activatedAt": "2026-12-27T15:32:32.014Z"
+  },
+  {
+    "id": "b4dd6793d15be40a4e231881e578b26db8ecfa03f2335671bd294e487fe49fec",
+    "fullName": "Joy Samuel",
+    "email": "samjoycee0@gmail.com",
+    "username": "uniquestyles",
+    "phone": "09136497983",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798386159111-ce010b8b921f",
+    "passwordSalt": "3d7ac81db24c68cb32175a233e15fe71",
+    "passwordHash": "5de166059ac1aa8c1fe229afd9554596232a2e4d25b8002d3eeb48f02e5e0eddcf50999077c091ca857faffc8751c34dad0e9d0b809d528419b4bd0ac05647d5",
+    "activated": true,
+    "activatedAt": "2026-12-27T15:43:52.668Z"
   }
 ]
