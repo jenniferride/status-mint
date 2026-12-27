@@ -13100,5 +13100,19 @@
     "passwordHash": "e64a3087903aabbea5f7bded4af7931b1da3073b08bdb5de2c9b88755f32c47e6c73849f52b0e5352f318c1e3509512f64b194f2f167f935a776edeb9f759b54",
     "activated": true,
     "activatedAt": "2026-12-27T18:39:08.915Z"
+  },
+  {
+    "id": "c564d25f58702f967f6ac4e3028795843b63132982c0242c6f0df9dbf4065897",
+    "fullName": "Dfg rh",
+    "email": "sty@gmail.com",
+    "username": "rtyu",
+    "phone": "08105555555",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798398750914-f723de3dfa73",
+    "passwordSalt": "c4a82d58120dfea7de9df142eb65eb86",
+    "passwordHash": "4db11124fbe6535da0985757b7f8c608d91a1f46ec5591de85c6e723b250ce51be5e76fca8feb53ef79f2a9970f1d8c4fb7df2ad8024734015fbc3d7db6a6bcc",
+    "activated": true,
+    "activatedAt": "2026-12-27T19:14:57.134Z"
   }
 ]
