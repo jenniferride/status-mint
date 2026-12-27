@@ -1966,17 +1966,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T15:43:52.668Z"
+      },
+      {
+        "username": "blissbabe",
+        "email": "anthonyblessing147@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798386402015-19425a43e323",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T15:48:17.750Z"
       }
     ],
-    "salesBalance": 295075,
-    "referralEarnings": 295075,
+    "salesBalance": 297000,
+    "referralEarnings": 297000,
     "referralStats": {
-      "activatedFriends": 117,
-      "friendsJoined": 117,
-      "qualified": 117,
+      "activatedFriends": 118,
+      "friendsJoined": 118,
+      "qualified": 118,
       "pending": 0,
-      "totalEarnings": 295075,
-      "todayEarnings": 20350,
+      "totalEarnings": 297000,
+      "todayEarnings": 22275,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3381,6 +3393,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T15:43:52.668Z"
+        },
+        {
+          "username": "blissbabe",
+          "email": "anthonyblessing147@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798386402015-19425a43e323",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T15:48:17.750Z"
         }
       ]
     }
@@ -12986,5 +13010,19 @@
     "passwordHash": "5de166059ac1aa8c1fe229afd9554596232a2e4d25b8002d3eeb48f02e5e0eddcf50999077c091ca857faffc8751c34dad0e9d0b809d528419b4bd0ac05647d5",
     "activated": true,
     "activatedAt": "2026-12-27T15:43:52.668Z"
+  },
+  {
+    "id": "da513f72485ec3b7538f2cf3c7406e9a9cac165fb3a1b9e3b095310c87d36d06",
+    "fullName": "BLESSING OMONIGHO OSIANOR",
+    "email": "anthonyblessing147@gmail.com",
+    "username": "blissbabe",
+    "phone": "07033034309",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798386402015-19425a43e323",
+    "passwordSalt": "41e567868e6271fe9cc9394af0b4533a",
+    "passwordHash": "176e332f7d4d0e111ca6750aae82056c925356fcedc2810bf36b4ab6cc15d57fe3eb781573e6cbbb2a987ef2c9ce1333d42c788cc648c3a3585bade1d2cd66e3",
+    "activated": true,
+    "activatedAt": "2026-12-27T15:48:17.750Z"
   }
 ]
