@@ -9674,9 +9674,15 @@
         "brandId": "b-milo",
         "amount": 1750,
         "creditedAt": "2026-12-25T23:01:54.923Z"
+      },
+      {
+        "transactionId": "2026-12-27_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 1750,
+        "creditedAt": "2026-12-27T08:56:02.398Z"
       }
     ],
-    "totalBalance": 17500
+    "totalBalance": 19250
   },
   {
     "id": "e4b0d397f0140fd3d531816a98c37e4cbbea5255461b94f9980339f571c76436",
