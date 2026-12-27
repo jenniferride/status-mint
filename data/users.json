@@ -8181,17 +8181,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-26T22:18:38.821Z"
+      },
+      {
+        "username": "g2ft0106",
+        "email": "dahlianorman6@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798381534156-509285bd8ac6",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T14:28:26.483Z"
       }
     ],
-    "salesBalance": 83875,
-    "referralEarnings": 83875,
+    "salesBalance": 85800,
+    "referralEarnings": 85800,
     "referralStats": {
-      "activatedFriends": 25,
-      "friendsJoined": 25,
-      "qualified": 25,
+      "activatedFriends": 26,
+      "friendsJoined": 26,
+      "qualified": 26,
       "pending": 0,
-      "totalEarnings": 83875,
-      "todayEarnings": 42900,
+      "totalEarnings": 85800,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "bigfave",
@@ -8492,6 +8504,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-26T22:18:38.821Z"
+        },
+        {
+          "username": "g2ft0106",
+          "email": "dahlianorman6@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798381534156-509285bd8ac6",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T14:28:26.483Z"
         }
       ]
     },
@@ -12796,5 +12820,19 @@
     "passwordHash": "46e5fa98e5ba2408efc96eb913f19fdfbdbd334767d8765968e1889bdcb9e9d1edb6bd4105f1fb20a9f28f6e6377c47051461cf6f888fc3a55942d10d46a4550",
     "activated": true,
     "activatedAt": "2026-12-27T14:20:57.423Z"
+  },
+  {
+    "id": "0db44eeaa262483dc4a5f79c3d9916e7cedc01de25cc2efe6464ac290860a998",
+    "fullName": "Sunday gift",
+    "email": "dahlianorman6@gmail.com",
+    "username": "g2ft0106",
+    "phone": "07046683045",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798381534156-509285bd8ac6",
+    "passwordSalt": "853c610f1a1ac3b17216ee1f5b7cd7fe",
+    "passwordHash": "9ebb76ccd70e800e9646299e183c28a440a8b4a5a9b37bc939857ed76c4fac0923d8a249fafc2239c73923a49e8d55074e0787e86365edb3906ea89920cfe730",
+    "activated": true,
+    "activatedAt": "2026-12-27T14:28:26.483Z"
   }
 ]
