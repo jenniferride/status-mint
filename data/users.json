@@ -2026,17 +2026,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T19:46:18.085Z"
+      },
+      {
+        "username": "arit",
+        "email": "aritsylvester23@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798403205410-0614b5167ee7",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T20:30:34.778Z"
       }
     ],
-    "salesBalance": 302060,
-    "referralEarnings": 302060,
+    "salesBalance": 303985,
+    "referralEarnings": 303985,
     "referralStats": {
-      "activatedFriends": 122,
-      "friendsJoined": 122,
-      "qualified": 122,
+      "activatedFriends": 123,
+      "friendsJoined": 123,
+      "qualified": 123,
       "pending": 0,
-      "totalEarnings": 302060,
-      "todayEarnings": 27335,
+      "totalEarnings": 303985,
+      "todayEarnings": 29260,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3501,6 +3513,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T19:46:18.085Z"
+        },
+        {
+          "username": "arit",
+          "email": "aritsylvester23@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798403205410-0614b5167ee7",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T20:30:34.778Z"
         }
       ]
     }
@@ -13308,5 +13332,19 @@
     "passwordHash": "eb27b2f302259ea9663be2bae3d19d93814dd760f3ffc361b5dde2006fa37c2ab08ff33883a82596801ccb53cd6ff0516ec4f5c474e629e79cefd71e8ccce3dd",
     "activated": true,
     "activatedAt": "2026-12-27T20:00:04.953Z"
+  },
+  {
+    "id": "e7e89d614fe3464a585c133bba473e8e973556725ed2a27999cbec4765ed3557",
+    "fullName": "Arit Sylvester",
+    "email": "aritsylvester23@gmail.com",
+    "username": "arit",
+    "phone": "07078568796",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798403205410-0614b5167ee7",
+    "passwordSalt": "b0efb50c613901b9732e475eed9a13b0",
+    "passwordHash": "8670340a5659545c75cef64613c51192dfd2762342432bda0796a774004de2e2010f5b4826b4c952d3ad798e8b5eb1e60f72fc5fed61539f4ca1fa62bc250cab",
+    "activated": true,
+    "activatedAt": "2026-12-27T20:30:34.778Z"
   }
 ]
