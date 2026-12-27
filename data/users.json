@@ -2038,17 +2038,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T20:30:34.778Z"
+      },
+      {
+        "username": "annie23",
+        "email": "annabellaigbinedion275@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798404863608-b8c6cea70cf7",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-27T20:56:40.749Z"
       }
     ],
-    "salesBalance": 303985,
-    "referralEarnings": 303985,
+    "salesBalance": 305910,
+    "referralEarnings": 305910,
     "referralStats": {
-      "activatedFriends": 123,
-      "friendsJoined": 123,
-      "qualified": 123,
+      "activatedFriends": 124,
+      "friendsJoined": 124,
+      "qualified": 124,
       "pending": 0,
-      "totalEarnings": 303985,
-      "todayEarnings": 29260,
+      "totalEarnings": 305910,
+      "todayEarnings": 31185,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3525,6 +3537,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T20:30:34.778Z"
+        },
+        {
+          "username": "annie23",
+          "email": "annabellaigbinedion275@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798404863608-b8c6cea70cf7",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-27T20:56:40.749Z"
         }
       ]
     }
@@ -13346,5 +13370,19 @@
     "passwordHash": "8670340a5659545c75cef64613c51192dfd2762342432bda0796a774004de2e2010f5b4826b4c952d3ad798e8b5eb1e60f72fc5fed61539f4ca1fa62bc250cab",
     "activated": true,
     "activatedAt": "2026-12-27T20:30:34.778Z"
+  },
+  {
+    "id": "4c9d14f26175ac7c1ef99021daaf0af83206d8c293e2f61e191bb40daaacb04b",
+    "fullName": "Annabel Igbinedion",
+    "email": "annabellaigbinedion275@gmail.com",
+    "username": "annie23",
+    "phone": "08129401931",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798404863608-b8c6cea70cf7",
+    "passwordSalt": "3d70a20e4a9f7e43dbeed861e646c6ae",
+    "passwordHash": "2f77240fc9d89351a2571114ce1fcdf76b050c084ac5f512ad79ad85d15d3705d8e5a48c74e8d5a5e01d9cd7b1dd1d9082f09a2124b08ef2b34dbb81237b9303",
+    "activated": true,
+    "activatedAt": "2026-12-27T20:56:40.749Z"
   }
 ]
