@@ -2368,17 +2368,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T20:13:13.549Z"
+      },
+      {
+        "username": "munachi",
+        "email": "chiefechiemeria1@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798491808165-38c24d03eda0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T21:08:03.607Z"
       }
     ],
-    "salesBalance": 366960,
-    "referralEarnings": 366960,
+    "salesBalance": 368885,
+    "referralEarnings": 368885,
     "referralStats": {
-      "activatedFriends": 150,
-      "friendsJoined": 150,
-      "qualified": 150,
+      "activatedFriends": 151,
+      "friendsJoined": 151,
+      "qualified": 151,
       "pending": 0,
-      "totalEarnings": 366960,
-      "todayEarnings": 59125,
+      "totalEarnings": 368885,
+      "todayEarnings": 61050,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4179,6 +4191,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T20:13:13.549Z"
+        },
+        {
+          "username": "munachi",
+          "email": "chiefechiemeria1@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798491808165-38c24d03eda0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T21:08:03.607Z"
         }
       ]
     }
@@ -16461,5 +16485,19 @@
     "passwordHash": "59fc67c01522037572d55ff2ffdb834b15ac79acabaf8ba941da76926b585e739e68699b4d16711a195ccfc757b7538113347e5934b31bdedf3c7616570528f5",
     "activated": true,
     "activatedAt": "2026-12-28T20:32:27.540Z"
+  },
+  {
+    "id": "e46e1a8c7ee152a887957d7e0b2d5f6cfc05a7a9ddaf8ee690a69be0e2ca9137",
+    "fullName": "Chiefe chiemerie victory",
+    "email": "chiefechiemeria1@gmail.com",
+    "username": "munachi",
+    "phone": "08035915907",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798491808165-38c24d03eda0",
+    "passwordSalt": "c388686dc0a42b98208f48050318f115",
+    "passwordHash": "aff93eb012b25ce00dd20f00f7f25f8e0bcb2be199439e5c0dd55bdeb437ba07a7a0319c638f78c85578e2fc102e69de4ad067013baf1ea57b9745bc81566925",
+    "activated": true,
+    "activatedAt": "2026-12-28T21:08:03.607Z"
   }
 ]
