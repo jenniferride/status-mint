@@ -2260,17 +2260,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T17:57:27.632Z"
+      },
+      {
+        "username": "favour2222",
+        "email": "erobofavour37@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798480566272-c791c42a0643",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:58:52.462Z"
       }
     ],
-    "salesBalance": 348535,
-    "referralEarnings": 348535,
+    "salesBalance": 350460,
+    "referralEarnings": 350460,
     "referralStats": {
-      "activatedFriends": 141,
-      "friendsJoined": 141,
-      "qualified": 141,
+      "activatedFriends": 142,
+      "friendsJoined": 142,
+      "qualified": 142,
       "pending": 0,
-      "totalEarnings": 348535,
-      "todayEarnings": 40700,
+      "totalEarnings": 350460,
+      "todayEarnings": 42625,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3963,6 +3975,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T17:57:27.632Z"
+        },
+        {
+          "username": "favour2222",
+          "email": "erobofavour37@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798480566272-c791c42a0643",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:58:52.462Z"
         }
       ]
     }
@@ -15642,5 +15666,19 @@
     "passwordHash": "f9ecc7bcae355f5a3efdf40e4674c22f37259c200328ed3c957e6b392b4500315bbec0c14c80a986935a2464bd85b1e6be1566a17465889fe889fc1c530105d7",
     "activated": true,
     "activatedAt": "2026-12-28T17:57:27.632Z"
+  },
+  {
+    "id": "d1702ea7eb487c2a89f28b79eb6a84c70f1bfacb08d1c0160e339c100b795e23",
+    "fullName": "Eroboghene favour",
+    "email": "erobofavour37@gmail.com",
+    "username": "favour2222",
+    "phone": "07047366962",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798480566272-c791c42a0643",
+    "passwordSalt": "8f08d3ec9fc57f7f2d7fcf7de6cd0c3c",
+    "passwordHash": "6b34eb38d9e8365018ac85dafec36cbe862f4c7325d1e91ff7fc9bc634e95a30b53c4fcbda73bc54301a08a4eb3b04f8e66a2f0ff9c37fb1c8d38c8036998f3b",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:58:52.462Z"
   }
 ]
