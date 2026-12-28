@@ -14829,5 +14829,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "249bd04f28e035d739a04f6bc377ea53fb17d4b67fb08cdf2ec0b64ce74c5e4f",
+    "fullName": "Obazu Yemisi",
+    "email": "obazuyemisi@gmail.com",
+    "username": "doris",
+    "phone": "09135044555",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798468708499-e14b90af0344",
+    "passwordSalt": "8330bbe6ccf2a2c6f9eb49e853a524e6",
+    "passwordHash": "a1d9cacfec3e0451a4c7789dc08fff65d7c9fa8c1d8465dedf3d4d97957a86f7d71042b16cb763e2b48e24aa56df33c02bf3446e7078f9237a97adf64079174f",
+    "activated": true,
+    "activatedAt": "2026-12-28T14:40:55.079Z"
   }
 ]
