@@ -8505,17 +8505,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T05:42:35.156Z"
+      },
+      {
+        "username": "favykinzy79",
+        "email": "nwakaegovictoria220@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798437006721-b5a22a43ecc8",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T05:52:22.729Z"
       }
     ],
-    "salesBalance": 93500,
-    "referralEarnings": 93500,
+    "salesBalance": 96525,
+    "referralEarnings": 96525,
     "referralStats": {
-      "activatedFriends": 28,
-      "friendsJoined": 28,
-      "qualified": 28,
+      "activatedFriends": 29,
+      "friendsJoined": 29,
+      "qualified": 29,
       "pending": 0,
-      "totalEarnings": 93500,
-      "todayEarnings": 1925,
+      "totalEarnings": 96525,
+      "todayEarnings": 4950,
       "referrals": [
         {
           "username": "bigfave",
@@ -8852,6 +8864,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T05:42:35.156Z"
+        },
+        {
+          "username": "favykinzy79",
+          "email": "nwakaegovictoria220@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798437006721-b5a22a43ecc8",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T05:52:22.729Z"
         }
       ]
     },
@@ -13552,5 +13576,19 @@
     "passwordHash": "d0e17ec5120c0639e3d10323f29673ec2d4eb7ee336b98c1b15a4a58923d54f5e3d80a0ad1f0b1ff2a26d7b6e9cbe860da2fd5ed76294b8a943d9fd921b6da27",
     "activated": true,
     "activatedAt": "2026-12-28T05:42:35.156Z"
+  },
+  {
+    "id": "ef83d880efce8297cae12c8d5d6830df63839701c13522e0741cb118dc07444a",
+    "fullName": "Nwakaego Victoria pius",
+    "email": "nwakaegovictoria220@gmail.com",
+    "username": "favykinzy79",
+    "phone": "09064514692",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798437006721-b5a22a43ecc8",
+    "passwordSalt": "035838095097c4f6e4a499ea57f44521",
+    "passwordHash": "b63430adb70c0bedc477cab7d37348c98efe376deff40713886c73af118304f1d5aef94158c3f2d675ab81d13ec777594113fa6829bfc02fc06f822d6ccf435c",
+    "activated": true,
+    "activatedAt": "2026-12-28T05:52:22.729Z"
   }
 ]
