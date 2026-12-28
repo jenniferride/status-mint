@@ -2392,17 +2392,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T21:09:43.712Z"
+      },
+      {
+        "username": "ify_1",
+        "email": "chukwumaezevictoryifeoma@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798494089986-6278d603af2e",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T21:43:03.643Z"
       }
     ],
-    "salesBalance": 370810,
-    "referralEarnings": 370810,
+    "salesBalance": 372735,
+    "referralEarnings": 372735,
     "referralStats": {
-      "activatedFriends": 152,
-      "friendsJoined": 152,
-      "qualified": 152,
+      "activatedFriends": 153,
+      "friendsJoined": 153,
+      "qualified": 153,
       "pending": 0,
-      "totalEarnings": 370810,
-      "todayEarnings": 62975,
+      "totalEarnings": 372735,
+      "todayEarnings": 64900,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4227,6 +4239,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T21:09:43.712Z"
+        },
+        {
+          "username": "ify_1",
+          "email": "chukwumaezevictoryifeoma@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798494089986-6278d603af2e",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T21:43:03.643Z"
         }
       ]
     }
@@ -16713,5 +16737,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "ea22168dab54bf39ed4d74442e74ed3786964614a452d88df91b612b13992cd5",
+    "fullName": "Ifeoma Chukwumaeze victory",
+    "email": "chukwumaezevictoryifeoma@gmail.com",
+    "username": "ify_1",
+    "phone": "09067329852",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798494089986-6278d603af2e",
+    "passwordSalt": "6e601d1080fdd2040633a3aefd219a65",
+    "passwordHash": "d891baac9f2cfad02ba2794b7430f96eab523ce45fc9e99f5dd2b154c47b1eadb3fb35dd70a03733d4bfeca89ebef079bbf7cbc7f5bc23dd6329feb60c3f8335",
+    "activated": true,
+    "activatedAt": "2026-12-28T21:43:03.643Z"
   }
 ]
