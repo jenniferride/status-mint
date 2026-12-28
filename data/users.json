@@ -2176,17 +2176,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T17:15:26.970Z"
+      },
+      {
+        "username": "uig",
+        "email": "godswillusirare@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798478646975-bd6141642d80",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:26:23.411Z"
       }
     ],
-    "salesBalance": 326260,
-    "referralEarnings": 326260,
+    "salesBalance": 332035,
+    "referralEarnings": 332035,
     "referralStats": {
-      "activatedFriends": 134,
-      "friendsJoined": 134,
-      "qualified": 134,
+      "activatedFriends": 135,
+      "friendsJoined": 135,
+      "qualified": 135,
       "pending": 0,
-      "totalEarnings": 326260,
-      "todayEarnings": 18425,
+      "totalEarnings": 332035,
+      "todayEarnings": 24200,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3795,6 +3807,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T17:15:26.970Z"
+        },
+        {
+          "username": "uig",
+          "email": "godswillusirare@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798478646975-bd6141642d80",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:26:23.411Z"
         }
       ]
     }
@@ -15241,5 +15265,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "5c1bf75b7879de1adc41689832f936caf01c7856e4c00c75453d478b9b22f500",
+    "fullName": "Usirare Godswill",
+    "email": "godswillusirare@gmail.com",
+    "username": "uig",
+    "phone": "09017525055",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798478646975-bd6141642d80",
+    "passwordSalt": "a74efa7ce9467fa37124f8795d07a811",
+    "passwordHash": "ab50538f65fad68583a778f3d6c53876fca25ab69a5c7369fa1238282a1ce120fd0c97fb662a8251edca4a94a87332f9ea02391a4e9a3a55c869eb39d53f0335",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:26:23.411Z"
   }
 ]
