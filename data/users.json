@@ -9061,6 +9061,13 @@
         "status": "Approved",
         "createdAt": "2026-12-27T07:09:56.340Z",
         "approvedAt": "2026-12-27T08:52:06.510Z"
+      },
+      {
+        "withdrawalId": "SMW-1798451192546-fcea31e3ad",
+        "wallet": "Sales Wallet",
+        "amount": 19400,
+        "status": "Pending",
+        "createdAt": "2026-12-28T09:46:32.683Z"
       }
     ],
     "earningsTransactions": [
