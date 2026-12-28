@@ -2104,17 +2104,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T11:14:21.118Z"
+      },
+      {
+        "username": "favour",
+        "email": "ugbugbafavour4@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798456863026-7fb597944c1a",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T11:21:56.199Z"
       }
     ],
-    "salesBalance": 314710,
-    "referralEarnings": 314710,
+    "salesBalance": 316635,
+    "referralEarnings": 316635,
     "referralStats": {
-      "activatedFriends": 128,
-      "friendsJoined": 128,
-      "qualified": 128,
+      "activatedFriends": 129,
+      "friendsJoined": 129,
+      "qualified": 129,
       "pending": 0,
-      "totalEarnings": 314710,
-      "todayEarnings": 6875,
+      "totalEarnings": 316635,
+      "todayEarnings": 8800,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3651,6 +3663,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T11:14:21.118Z"
+        },
+        {
+          "username": "favour",
+          "email": "ugbugbafavour4@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798456863026-7fb597944c1a",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T11:21:56.199Z"
         }
       ]
     }
@@ -14345,5 +14369,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "b78e08119ff53b654b1be2581ea1d9db6155c436d2a6352ea1845b59bb75fe30",
+    "fullName": "Ugbugba Favour",
+    "email": "ugbugbafavour4@gmail.com",
+    "username": "favour",
+    "phone": "07017406151",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798456863026-7fb597944c1a",
+    "passwordSalt": "27d08a1f68a8875354eb870ca771af62",
+    "passwordHash": "98d8dba813a2cb426eb6bab5d4b01a83e7af88d4cd741bba501dfd1c203d8e4296a89829de3201d7f16db1dfd11e18a065d31157b28be22ed1485efbab0eda67",
+    "activated": true,
+    "activatedAt": "2026-12-28T11:21:56.199Z"
   }
 ]
