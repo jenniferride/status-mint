@@ -4463,17 +4463,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T20:32:27.540Z"
+      },
+      {
+        "username": "okikiola",
+        "email": "adunniokikiola76@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798495090814-065c27776cd3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T21:59:23.797Z"
       }
     ],
-    "salesBalance": 5775,
-    "referralEarnings": 5775,
+    "salesBalance": 7700,
+    "referralEarnings": 7700,
     "referralStats": {
-      "activatedFriends": 1,
-      "friendsJoined": 1,
-      "qualified": 1,
+      "activatedFriends": 2,
+      "friendsJoined": 2,
+      "qualified": 2,
       "pending": 0,
-      "totalEarnings": 5775,
-      "todayEarnings": 5775,
+      "totalEarnings": 7700,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "rosy",
@@ -4486,6 +4498,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T20:32:27.540Z"
+        },
+        {
+          "username": "okikiola",
+          "email": "adunniokikiola76@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798495090814-065c27776cd3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T21:59:23.797Z"
         }
       ]
     }
@@ -16819,5 +16843,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "422638c055a98da071e4a471d0d746858eeba9fce3c45009ba42c1853da76813",
+    "fullName": "Jinadu rafat okikiola",
+    "email": "adunniokikiola76@gmail.com",
+    "username": "okikiola",
+    "phone": "08167808605",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798495090814-065c27776cd3",
+    "passwordSalt": "a74fa426f2339d7ddd83561200889205",
+    "passwordHash": "4ee4f1b1540c7f2710ad4c5ec7eaee5286f2f03cb071a2927c76e98d6c91a763a56240ff80366d7dc963457263703fb799e0173ad8952311c0df4da611e451f8",
+    "activated": true,
+    "activatedAt": "2026-12-28T21:59:23.797Z"
   }
 ]
