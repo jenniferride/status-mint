@@ -16552,5 +16552,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "94cce4af173514ced46cd6648e1021126f19d05f137019e8e93e7335862fdeb3",
+    "fullName": "Abubakar Sadiq Adam",
+    "email": "adamsadeeqabubakar17@gmail.com",
+    "username": "abubakar",
+    "phone": "07018188006",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798492258853-45d4ab23d03d",
+    "passwordSalt": "3e7a4a8e0a5e893c3540c8120b77eb2d",
+    "passwordHash": "f609c58dc427649749c8e787259098cb9d04ef246eeacddc0a5f26a4e9f99724cb8938e370a3183511fb501de0035db7f062e24bb68362228d9dabb0e85b799f",
+    "activated": true,
+    "activatedAt": "2026-12-28T21:12:06.794Z"
   }
 ]
