@@ -14404,7 +14404,16 @@
     "passwordSalt": "e61a42b2a125c61cabe1b85fa31994b4",
     "passwordHash": "196cf6cd1d0e40b6b5b832a3744d43b6358211cf2554f0ddd0b9308b7e9951913b42177db7fe0d3434abdb520c1493dc595761ef046624cdee7c4b07f6276d38",
     "activated": true,
-    "activatedAt": "2026-12-27T19:43:59.548Z"
+    "activatedAt": "2026-12-27T19:43:59.548Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-28_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 750,
+        "creditedAt": "2026-12-28T14:52:58.722Z"
+      }
+    ],
+    "totalBalance": 750
   },
   {
     "id": "5aa4bf09e51e10c3771d5d3453375e973b7ef39054457eaba58ef4ae80266fb1",
