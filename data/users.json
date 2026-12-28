@@ -2308,17 +2308,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T18:27:00.027Z"
+      },
+      {
+        "username": "micky",
+        "email": "akerelemichael282@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798483491288-451644c62c2b",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T18:51:44.915Z"
       }
     ],
-    "salesBalance": 357335,
-    "referralEarnings": 357335,
+    "salesBalance": 359260,
+    "referralEarnings": 359260,
     "referralStats": {
-      "activatedFriends": 145,
-      "friendsJoined": 145,
-      "qualified": 145,
+      "activatedFriends": 146,
+      "friendsJoined": 146,
+      "qualified": 146,
       "pending": 0,
-      "totalEarnings": 357335,
-      "todayEarnings": 49500,
+      "totalEarnings": 359260,
+      "todayEarnings": 51425,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4059,6 +4071,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T18:27:00.027Z"
+        },
+        {
+          "username": "micky",
+          "email": "akerelemichael282@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798483491288-451644c62c2b",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T18:51:44.915Z"
         }
       ]
     }
@@ -15943,5 +15967,19 @@
     "passwordHash": "cc1d84ec0290042a96b53a6807339e53e1b1c582e05bd14abd96efe939014f66a274e3a1cfcdd4a8d0d462f82259d941c13e028786f74f0d02d0e72eda66fb5e",
     "activated": true,
     "activatedAt": "2026-12-28T18:27:00.027Z"
+  },
+  {
+    "id": "3f2e0b10cda73125dd17fbc3ebc1f3205c8c5e0dd5b9517be03c4b16c9937ca9",
+    "fullName": "Akerele Michael",
+    "email": "akerelemichael282@gmail.com",
+    "username": "micky",
+    "phone": "08166127233",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798483491288-451644c62c2b",
+    "passwordSalt": "96affa05df4d51b72794faa06554c716",
+    "passwordHash": "387bb8bb41f5e573b9bf411ea2542ad808ad8401f9d641a95bb10099a123c6eeaefa7caa3bd9d76c0cb10c044765a0b5cd89fe1c8d3c0799514d825229551a12",
+    "activated": true,
+    "activatedAt": "2026-12-28T18:51:44.915Z"
   }
 ]
