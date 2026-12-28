@@ -2152,17 +2152,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T13:57:55.725Z"
+      },
+      {
+        "username": "abbie123",
+        "email": "abigailsughnen38@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798477537753-ecaaaa8628f8",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:10:25.946Z"
       }
     ],
-    "salesBalance": 322410,
-    "referralEarnings": 322410,
+    "salesBalance": 324335,
+    "referralEarnings": 324335,
     "referralStats": {
-      "activatedFriends": 132,
-      "friendsJoined": 132,
-      "qualified": 132,
+      "activatedFriends": 133,
+      "friendsJoined": 133,
+      "qualified": 133,
       "pending": 0,
-      "totalEarnings": 322410,
-      "todayEarnings": 14575,
+      "totalEarnings": 324335,
+      "todayEarnings": 16500,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3747,6 +3759,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T13:57:55.725Z"
+        },
+        {
+          "username": "abbie123",
+          "email": "abigailsughnen38@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798477537753-ecaaaa8628f8",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:10:25.946Z"
         }
       ]
     }
@@ -15038,5 +15062,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "6cb7c85742a740ff35b7ec78eaf810729703700fc958ab3c2627775e0a7f22ef",
+    "fullName": "Abigail Sughnen",
+    "email": "abigailsughnen38@gmail.com",
+    "username": "abbie123",
+    "phone": "07070977361",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798477537753-ecaaaa8628f8",
+    "passwordSalt": "c06231b3816dd07a6a3b8d3e054ccfcd",
+    "passwordHash": "82d8502286b351a11e4b0d63e0c7ba737489d25fe4a5e2fae1ab3bd2770b4e94d7199904387e0503d4bc305591e7f55d224e9f712fc9400583e3a4f785c87f3f",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:10:25.946Z"
   }
 ]
