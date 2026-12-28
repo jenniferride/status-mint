@@ -2212,17 +2212,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T17:35:34.927Z"
+      },
+      {
+        "username": "morenikeji2009",
+        "email": "ayorindefolake336@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798479291282-544a237d766d",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:36:16.139Z"
       }
     ],
-    "salesBalance": 339735,
-    "referralEarnings": 339735,
+    "salesBalance": 341660,
+    "referralEarnings": 341660,
     "referralStats": {
-      "activatedFriends": 137,
-      "friendsJoined": 137,
-      "qualified": 137,
+      "activatedFriends": 138,
+      "friendsJoined": 138,
+      "qualified": 138,
       "pending": 0,
-      "totalEarnings": 339735,
-      "todayEarnings": 31900,
+      "totalEarnings": 341660,
+      "todayEarnings": 33825,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3867,6 +3879,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T17:35:34.927Z"
+        },
+        {
+          "username": "morenikeji2009",
+          "email": "ayorindefolake336@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798479291282-544a237d766d",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:36:16.139Z"
         }
       ]
     }
@@ -15400,5 +15424,19 @@
     "passwordHash": "50ee528109ad4f6b2539872d03bf43cee53d4b51b207ddfd078e694841a33677f5b9d692cf84e7f77ca3ada1db2367cc387312830accc0e1103c19defe83dade",
     "activated": true,
     "activatedAt": "2026-12-28T17:35:34.927Z"
+  },
+  {
+    "id": "581dfc55cec5f6f8cc890fbabd499120573e1cd8fe7b8173e32c3cc5cbf28993",
+    "fullName": "Morenikeji  ADUNNI",
+    "email": "ayorindefolake336@gmail.com",
+    "username": "morenikeji2009",
+    "phone": "09155055943",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798479291282-544a237d766d",
+    "passwordSalt": "f14c23aab45b3feee6777ecaf1890900",
+    "passwordHash": "5f0e6ef0e5e39e6593a3ee2b140873c29748e474386602f945d236f0fd60703472e4f69b73ff2ff7d1e8abc1c221ef00e40c47fd31e0958696993ad118955595",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:36:16.139Z"
   }
 ]
