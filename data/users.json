@@ -10495,9 +10495,15 @@
         "brandId": "b-paystack",
         "amount": 750,
         "creditedAt": "2026-12-28T14:56:17.434Z"
+      },
+      {
+        "transactionId": "2026-12-28_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 750,
+        "creditedAt": "2026-12-28T14:56:25.941Z"
       }
     ],
-    "totalBalance": 7750,
+    "totalBalance": 8500,
     "referrals": [
       {
         "username": "udedike",
