@@ -2200,17 +2200,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T17:34:41.858Z"
+      },
+      {
+        "username": "uche123",
+        "email": "loveuche65@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798479181965-aaf715db0a6f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:35:34.927Z"
       }
     ],
-    "salesBalance": 333960,
-    "referralEarnings": 333960,
+    "salesBalance": 339735,
+    "referralEarnings": 339735,
     "referralStats": {
-      "activatedFriends": 136,
-      "friendsJoined": 136,
-      "qualified": 136,
+      "activatedFriends": 137,
+      "friendsJoined": 137,
+      "qualified": 137,
       "pending": 0,
-      "totalEarnings": 333960,
-      "todayEarnings": 26125,
+      "totalEarnings": 339735,
+      "todayEarnings": 31900,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3843,6 +3855,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T17:34:41.858Z"
+        },
+        {
+          "username": "uche123",
+          "email": "loveuche65@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798479181965-aaf715db0a6f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:35:34.927Z"
         }
       ]
     }
@@ -15362,5 +15386,19 @@
     "passwordHash": "52b9701cba1fbb1e5b9bb714daadfb11446330c5b2bc45aa2777c70d7a6fd9638dfb75ccbecd70de8768e5e19b56b35d53ecc8b0352eeb88b2d1ffc6bc6b7719",
     "activated": true,
     "activatedAt": "2026-12-28T17:34:41.858Z"
+  },
+  {
+    "id": "d4171306b865984b60e9d48f915b8805d7098571aab90e50b51fb0c7d4bfa5cb",
+    "fullName": "Amarachi uche",
+    "email": "loveuche65@gmail.com",
+    "username": "uche123",
+    "phone": "09130336938",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798479181965-aaf715db0a6f",
+    "passwordSalt": "8172eb29a312eef36b03227214d8f687",
+    "passwordHash": "50ee528109ad4f6b2539872d03bf43cee53d4b51b207ddfd078e694841a33677f5b9d692cf84e7f77ca3ada1db2367cc387312830accc0e1103c19defe83dade",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:35:34.927Z"
   }
 ]
