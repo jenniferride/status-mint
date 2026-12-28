@@ -8541,17 +8541,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T05:52:22.729Z"
+      },
+      {
+        "username": "hameenarty",
+        "email": "whameenarty@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798445558750-e63b8cf240fd",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T08:15:13.037Z"
       }
     ],
-    "salesBalance": 96525,
-    "referralEarnings": 96525,
+    "salesBalance": 98450,
+    "referralEarnings": 98450,
     "referralStats": {
-      "activatedFriends": 29,
-      "friendsJoined": 29,
-      "qualified": 29,
+      "activatedFriends": 30,
+      "friendsJoined": 30,
+      "qualified": 30,
       "pending": 0,
-      "totalEarnings": 96525,
-      "todayEarnings": 4950,
+      "totalEarnings": 98450,
+      "todayEarnings": 6875,
       "referrals": [
         {
           "username": "bigfave",
@@ -8900,6 +8912,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T05:52:22.729Z"
+        },
+        {
+          "username": "hameenarty",
+          "email": "whameenarty@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798445558750-e63b8cf240fd",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T08:15:13.037Z"
         }
       ]
     },
@@ -13628,5 +13652,19 @@
     "passwordHash": "cb7bfdb9c7223463a45e47d7ca54cfaf11900167c3664c7c378f2933f528102d556fadd3406bb7a788d28afd253f1493c486b3dae8cf6701c0f8e8fe4d6f5a11",
     "activated": true,
     "activatedAt": "2026-12-28T06:51:45.985Z"
+  },
+  {
+    "id": "3a5536ac96627282490e3b60b5c4300003066cc8fd9423fa304fc456733f35f4",
+    "fullName": "Abdulwahab Hameenarty",
+    "email": "whameenarty@gmail.com",
+    "username": "hameenarty",
+    "phone": "09045688813",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798445558750-e63b8cf240fd",
+    "passwordSalt": "6a8e5e1b9ac8f06c7e83a462bae3961c",
+    "passwordHash": "83393da5263cd1f0cc93aee6feaaca180ff11da9c5ea722ef4a4d5eb9fb5e9e99abfd605f8a5e020b19f0173b94d32242fb6ddd3086d2951885604b84d9a13b9",
+    "activated": true,
+    "activatedAt": "2026-12-28T08:15:13.037Z"
   }
 ]
