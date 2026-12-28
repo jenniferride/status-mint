@@ -8565,17 +8565,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T08:50:39.473Z"
+      },
+      {
+        "username": "pelumi001",
+        "email": "olawoleemmanuel208@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798448006691-adf8fafac5b2",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T08:55:41.157Z"
       }
     ],
-    "salesBalance": 100375,
-    "referralEarnings": 100375,
+    "salesBalance": 103400,
+    "referralEarnings": 103400,
     "referralStats": {
-      "activatedFriends": 31,
-      "friendsJoined": 31,
-      "qualified": 31,
+      "activatedFriends": 32,
+      "friendsJoined": 32,
+      "qualified": 32,
       "pending": 0,
-      "totalEarnings": 100375,
-      "todayEarnings": 8800,
+      "totalEarnings": 103400,
+      "todayEarnings": 11825,
       "referrals": [
         {
           "username": "bigfave",
@@ -8948,6 +8960,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T08:50:39.473Z"
+        },
+        {
+          "username": "pelumi001",
+          "email": "olawoleemmanuel208@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798448006691-adf8fafac5b2",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T08:55:41.157Z"
         }
       ]
     },
@@ -13704,5 +13728,19 @@
     "passwordHash": "997bbbe464cd723ae0982ab310f66e0b074e2a0d16aee94905179d37c9e62f828a5961bc906c91373e15d404725b4443be927b2e7d9342ca43e4a8f7f525358e",
     "activated": true,
     "activatedAt": "2026-12-28T08:50:39.473Z"
+  },
+  {
+    "id": "568f36d8f3775b2734d9fdabbc099452b5714240592bf681a5dee7a972e53134",
+    "fullName": "Olawole Pelumi David",
+    "email": "olawoleemmanuel208@gmail.com",
+    "username": "pelumi001",
+    "phone": "07038273257",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798448006691-adf8fafac5b2",
+    "passwordSalt": "5cb0ea4f994067ff10b4cdae206b5b43",
+    "passwordHash": "94ff8f7a44b6bd6bc826d9be1fd1f62bd2ef8af436dd8756bb0c9ca8b928b00d095e312a6904d8857dbecc5b18715907f7ab501a2d1b1356c08f0b8599a3065c",
+    "activated": true,
+    "activatedAt": "2026-12-28T08:55:41.157Z"
   }
 ]
