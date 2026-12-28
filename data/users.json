@@ -4750,9 +4750,15 @@
         "brandId": "b-flutterwave",
         "amount": 750,
         "creditedAt": "2026-12-28T19:56:16.691Z"
+      },
+      {
+        "transactionId": "2026-12-28_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 750,
+        "creditedAt": "2026-12-28T19:56:30.100Z"
       }
     ],
-    "totalBalance": 14750
+    "totalBalance": 15500
   },
   {
     "id": "0f28e810a07a54a2cb6052577626c371ce00a94241a2563e5092a6a7e330bbcc",
