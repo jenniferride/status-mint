@@ -2128,17 +2128,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T12:56:00.597Z"
+      },
+      {
+        "username": "mirabel",
+        "email": "mirabelcynthia32@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798464631877-095d30cf2e73",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T13:32:05.988Z"
       }
     ],
-    "salesBalance": 318560,
-    "referralEarnings": 318560,
+    "salesBalance": 320485,
+    "referralEarnings": 320485,
     "referralStats": {
-      "activatedFriends": 130,
-      "friendsJoined": 130,
-      "qualified": 130,
+      "activatedFriends": 131,
+      "friendsJoined": 131,
+      "qualified": 131,
       "pending": 0,
-      "totalEarnings": 318560,
-      "todayEarnings": 10725,
+      "totalEarnings": 320485,
+      "todayEarnings": 12650,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3699,6 +3711,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T12:56:00.597Z"
+        },
+        {
+          "username": "mirabel",
+          "email": "mirabelcynthia32@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798464631877-095d30cf2e73",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T13:32:05.988Z"
         }
       ]
     }
@@ -14625,5 +14649,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "b468da809c45a7fd44b0fc892f11c14586df3d11fbb10f8db60b63da22145f1d",
+    "fullName": "Idumah Cynthia ogechi",
+    "email": "mirabelcynthia32@gmail.com",
+    "username": "mirabel",
+    "phone": "07059481468",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798464631877-095d30cf2e73",
+    "passwordSalt": "07be70299b5223bbcb0e1c9805f3e823",
+    "passwordHash": "2f853dd98191b775475dc55f82e60610e6a0aa03e6434a4d8730f5bc95045352d845c04260a1bf9c1880d4768e978a558534bf6028212ef78dfc2d0a3b9c759f",
+    "activated": true,
+    "activatedAt": "2026-12-28T13:32:05.988Z"
   }
 ]
