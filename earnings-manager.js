@@ -15,7 +15,7 @@
     loginSyncDone: "statusmint_login_balance_sync_done_v1"
   };
 
-  const REWARD = 1750;
+  const REWARD = 750;
 
   const today = () => new Intl.DateTimeFormat("en-CA", {
     timeZone: "Africa/Lagos",
