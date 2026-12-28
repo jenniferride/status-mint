@@ -2320,17 +2320,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T18:51:44.915Z"
+      },
+      {
+        "username": "alimibadira",
+        "email": "alimibadira@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798483793709-e53b3cd3b2e7",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T18:54:21.893Z"
       }
     ],
-    "salesBalance": 359260,
-    "referralEarnings": 359260,
+    "salesBalance": 361185,
+    "referralEarnings": 361185,
     "referralStats": {
-      "activatedFriends": 146,
-      "friendsJoined": 146,
-      "qualified": 146,
+      "activatedFriends": 147,
+      "friendsJoined": 147,
+      "qualified": 147,
       "pending": 0,
-      "totalEarnings": 359260,
-      "todayEarnings": 51425,
+      "totalEarnings": 361185,
+      "todayEarnings": 53350,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4083,6 +4095,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T18:51:44.915Z"
+        },
+        {
+          "username": "alimibadira",
+          "email": "alimibadira@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798483793709-e53b3cd3b2e7",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T18:54:21.893Z"
         }
       ]
     }
@@ -16002,5 +16026,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "39d70adcfe889caf5546b51e2b7dcdd8aff4d5b8dd8e2076c11b540d851c0a1b",
+    "fullName": "Badira Alimi",
+    "email": "alimibadira@gmail.com",
+    "username": "alimibadira",
+    "phone": "08107502312",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798483793709-e53b3cd3b2e7",
+    "passwordSalt": "300cd64483a3c60f1fed5c735789b7c9",
+    "passwordHash": "071a7f4d7aa71394a8c06d79dd9c6c865dc390b5912dfa8a69a0c95a7269c33a5897121b5a2ea7bd9ab4edfaf1c5a1fc2db0005fb5eb7e504600c170367d5641",
+    "activated": true,
+    "activatedAt": "2026-12-28T18:54:21.893Z"
   }
 ]
