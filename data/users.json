@@ -2116,17 +2116,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T11:21:56.199Z"
+      },
+      {
+        "username": "funkky",
+        "email": "hikmaharowosere@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798462406776-68f2909c5ea5",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T12:56:00.597Z"
       }
     ],
-    "salesBalance": 316635,
-    "referralEarnings": 316635,
+    "salesBalance": 318560,
+    "referralEarnings": 318560,
     "referralStats": {
-      "activatedFriends": 129,
-      "friendsJoined": 129,
-      "qualified": 129,
+      "activatedFriends": 130,
+      "friendsJoined": 130,
+      "qualified": 130,
       "pending": 0,
-      "totalEarnings": 316635,
-      "todayEarnings": 8800,
+      "totalEarnings": 318560,
+      "todayEarnings": 10725,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3675,6 +3687,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T11:21:56.199Z"
+        },
+        {
+          "username": "funkky",
+          "email": "hikmaharowosere@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798462406776-68f2909c5ea5",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T12:56:00.597Z"
         }
       ]
     }
@@ -14524,5 +14548,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "de0584c75824e08d6f22922d26db40fa29f660e0240ce5ab6eafaf7063dc0ef7",
+    "fullName": "Arowosere Ikimot Adefunke",
+    "email": "hikmaharowosere@gmail.com",
+    "username": "funkky",
+    "phone": "09129962839",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798462406776-68f2909c5ea5",
+    "passwordSalt": "186585d051d4f00fa7b6c179d5724abb",
+    "passwordHash": "87162b044001281969e3fd63a3969c4f93a779314f9943bfdaa345da2ab93ed551b3989b88bee0756d94c3efaac166a84af3602524885f9b6f98bb818b337411",
+    "activated": true,
+    "activatedAt": "2026-12-28T12:56:00.597Z"
   }
 ]
