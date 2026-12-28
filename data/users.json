@@ -4312,7 +4312,45 @@
         "createdAt": "2026-12-24T10:31:47.205Z",
         "approvedAt": "2026-12-24T13:45:58.536Z"
       }
-    ]
+    ],
+    "referrals": [
+      {
+        "username": "rosy",
+        "email": "rosemaryikpete182@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798489855164-f34f5a4d8096",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T20:32:27.540Z"
+      }
+    ],
+    "salesBalance": 5775,
+    "referralEarnings": 5775,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 5775,
+      "todayEarnings": 5775,
+      "referrals": [
+        {
+          "username": "rosy",
+          "email": "rosemaryikpete182@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798489855164-f34f5a4d8096",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T20:32:27.540Z"
+        }
+      ]
+    }
   },
   {
     "id": "0a39b9c5f368bf232e08a84b16c106770ed68be20569c980ca8a3931da8cef0e",
@@ -16367,5 +16405,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "bc94a78888bd77b5a66b1fc37eeec93ff38a4872a41e966c2a83922c1e1cc3d1",
+    "fullName": "Eni Etta",
+    "email": "rosemaryikpete182@gmail.com",
+    "username": "rosy",
+    "phone": "07066863952",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798489855164-f34f5a4d8096",
+    "passwordSalt": "add780a6d7b9902f2d62a9723175a666",
+    "passwordHash": "59fc67c01522037572d55ff2ffdb834b15ac79acabaf8ba941da76926b585e739e68699b4d16711a195ccfc757b7538113347e5934b31bdedf3c7616570528f5",
+    "activated": true,
+    "activatedAt": "2026-12-28T20:32:27.540Z"
   }
 ]
