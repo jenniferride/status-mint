@@ -2272,17 +2272,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T17:58:52.462Z"
+      },
+      {
+        "username": "princess",
+        "email": "chinasaprincess413@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798480172348-492dbf1aae23",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:59:04.726Z"
       }
     ],
-    "salesBalance": 350460,
-    "referralEarnings": 350460,
+    "salesBalance": 353485,
+    "referralEarnings": 353485,
     "referralStats": {
-      "activatedFriends": 142,
-      "friendsJoined": 142,
-      "qualified": 142,
+      "activatedFriends": 143,
+      "friendsJoined": 143,
+      "qualified": 143,
       "pending": 0,
-      "totalEarnings": 350460,
-      "todayEarnings": 42625,
+      "totalEarnings": 353485,
+      "todayEarnings": 45650,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3987,6 +3999,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T17:58:52.462Z"
+        },
+        {
+          "username": "princess",
+          "email": "chinasaprincess413@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798480172348-492dbf1aae23",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:59:04.726Z"
         }
       ]
     }
@@ -15689,5 +15713,19 @@
     "passwordHash": "6b34eb38d9e8365018ac85dafec36cbe862f4c7325d1e91ff7fc9bc634e95a30b53c4fcbda73bc54301a08a4eb3b04f8e66a2f0ff9c37fb1c8d38c8036998f3b",
     "activated": true,
     "activatedAt": "2026-12-28T17:58:52.462Z"
+  },
+  {
+    "id": "24303ee93e6d4dd92ff8cd09e3df3ab2a7b86ada8f94c4535a8a331a26ac5ce6",
+    "fullName": "Okolie princess",
+    "email": "chinasaprincess413@gmail.com",
+    "username": "princess",
+    "phone": "09075500352",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798480172348-492dbf1aae23",
+    "passwordSalt": "0b4292b873ac339e25914ae662cd54fa",
+    "passwordHash": "c931764ba3fd780a71ad89c70afca0b75792b5542616fec4c47f902c9f3ba6f649aa1c4152efc9bee507930314b7e00aeb55c2c9e26bc94399ec6d9fb3e63110",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:59:04.726Z"
   }
 ]
