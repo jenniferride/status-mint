@@ -2296,17 +2296,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T18:08:28.584Z"
+      },
+      {
+        "username": "gift002",
+        "email": "giftkingsley891@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798482260931-1d323cf380ec",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T18:27:00.027Z"
       }
     ],
-    "salesBalance": 355410,
-    "referralEarnings": 355410,
+    "salesBalance": 357335,
+    "referralEarnings": 357335,
     "referralStats": {
-      "activatedFriends": 144,
-      "friendsJoined": 144,
-      "qualified": 144,
+      "activatedFriends": 145,
+      "friendsJoined": 145,
+      "qualified": 145,
       "pending": 0,
-      "totalEarnings": 355410,
-      "todayEarnings": 47575,
+      "totalEarnings": 357335,
+      "todayEarnings": 49500,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4035,6 +4047,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T18:08:28.584Z"
+        },
+        {
+          "username": "gift002",
+          "email": "giftkingsley891@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798482260931-1d323cf380ec",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T18:27:00.027Z"
         }
       ]
     }
@@ -15893,5 +15917,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "5079b0f1aac3f50810295c9ea935b2974d929a2dae84ad06fe1e48bcd3d48e84",
+    "fullName": "Kingsley gift onyinyechi",
+    "email": "giftkingsley891@gmail.com",
+    "username": "gift002",
+    "phone": "07011669308",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798482260931-1d323cf380ec",
+    "passwordSalt": "c4771357070a1a8155872a26a2366e33",
+    "passwordHash": "cc1d84ec0290042a96b53a6807339e53e1b1c582e05bd14abd96efe939014f66a274e3a1cfcdd4a8d0d462f82259d941c13e028786f74f0d02d0e72eda66fb5e",
+    "activated": true,
+    "activatedAt": "2026-12-28T18:27:00.027Z"
   }
 ]
