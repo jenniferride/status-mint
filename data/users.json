@@ -3919,9 +3919,15 @@
         "brandId": "b-jumia",
         "amount": 1750,
         "creditedAt": "2026-12-25T11:57:10.132Z"
+      },
+      {
+        "transactionId": "2026-12-28_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2026-12-28T14:08:57.016Z"
       }
     ],
-    "totalBalance": 7000
+    "totalBalance": 7750
   },
   {
     "id": "266f2bd5eb80054b4be245fd31d3c9e80e105b3fddd5ee88b26d25fb309fb5cc",
