@@ -11228,7 +11228,45 @@
         "creditedAt": "2026-12-27T05:32:47.076Z"
       }
     ],
-    "totalBalance": 10500
+    "totalBalance": 10500,
+    "referrals": [
+      {
+        "username": "pippppo",
+        "email": "lulubriggs2010@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798477761799-6d5ec2212c64",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:11:18.986Z"
+      }
+    ],
+    "salesBalance": 1925,
+    "referralEarnings": 1925,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 1925,
+      "todayEarnings": 1925,
+      "referrals": [
+        {
+          "username": "pippppo",
+          "email": "lulubriggs2010@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798477761799-6d5ec2212c64",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:11:18.986Z"
+        }
+      ]
+    }
   },
   {
     "id": "2c5fc8f2b009e17e3ff270536aa2fc3f8e7edca99750b5196a986763450c8498",
@@ -15076,5 +15114,19 @@
     "passwordHash": "82d8502286b351a11e4b0d63e0c7ba737489d25fe4a5e2fae1ab3bd2770b4e94d7199904387e0503d4bc305591e7f55d224e9f712fc9400583e3a4f785c87f3f",
     "activated": true,
     "activatedAt": "2026-12-28T17:10:25.946Z"
+  },
+  {
+    "id": "d766a9f03e0eb4baee9e2fba3faa043ba05e23b41a3846b19fa0ea7885cecfbd",
+    "fullName": "Lulubriggs ibilolia",
+    "email": "lulubriggs2010@gmail.com",
+    "username": "pippppo",
+    "phone": "09120244180",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798477761799-6d5ec2212c64",
+    "passwordSalt": "7c3f5d52617fe00e1e5b2de425071512",
+    "passwordHash": "41b35b1158fc9910b2eccce4b6980ad300eb26a16b5410697d54180e4d0b8be7516d3a5df6cead253cc31427d9d9947b8a9e3fd78a4a8c3c168e49b3b0c152c1",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:11:18.986Z"
   }
 ]
