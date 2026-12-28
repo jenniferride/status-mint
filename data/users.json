@@ -8643,17 +8643,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T08:55:41.157Z"
+      },
+      {
+        "username": "vincent01",
+        "email": "vincentbeauty765@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798452515792-b6d6769dde93",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T10:12:02.425Z"
       }
     ],
-    "salesBalance": 103400,
-    "referralEarnings": 103400,
+    "salesBalance": 106425,
+    "referralEarnings": 106425,
     "referralStats": {
-      "activatedFriends": 32,
-      "friendsJoined": 32,
-      "qualified": 32,
+      "activatedFriends": 33,
+      "friendsJoined": 33,
+      "qualified": 33,
       "pending": 0,
-      "totalEarnings": 103400,
-      "todayEarnings": 11825,
+      "totalEarnings": 106425,
+      "todayEarnings": 14850,
       "referrals": [
         {
           "username": "bigfave",
@@ -9038,6 +9050,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T08:55:41.157Z"
+        },
+        {
+          "username": "vincent01",
+          "email": "vincentbeauty765@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798452515792-b6d6769dde93",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T10:12:02.425Z"
         }
       ]
     },
@@ -14019,5 +14043,19 @@
       }
     ],
     "totalBalance": 3750
+  },
+  {
+    "id": "77df414e99f4c222fdb8467184d9a7ec7ffa0fb9545cb0e5eec25b9a7de71383",
+    "fullName": "Vincent beauty",
+    "email": "vincentbeauty765@gmail.com",
+    "username": "vincent01",
+    "phone": "09164028363",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798452515792-b6d6769dde93",
+    "passwordSalt": "b5ea9dd86554a0b76732fd566659e209",
+    "passwordHash": "f0d2fd35460952e5aa31ad1de7b80460ce257c45b7c59ededd8c670313a89377e9cd53ea5793f829f02e69416bae4951b752ae51c02a14ee832e9938ec5415dd",
+    "activated": true,
+    "activatedAt": "2026-12-28T10:12:02.425Z"
   }
 ]
