@@ -2188,17 +2188,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T17:26:23.411Z"
+      },
+      {
+        "username": "gifted",
+        "email": "okotiegift123@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798479125969-15f6db3f6031",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T17:34:41.858Z"
       }
     ],
-    "salesBalance": 332035,
-    "referralEarnings": 332035,
+    "salesBalance": 333960,
+    "referralEarnings": 333960,
     "referralStats": {
-      "activatedFriends": 135,
-      "friendsJoined": 135,
-      "qualified": 135,
+      "activatedFriends": 136,
+      "friendsJoined": 136,
+      "qualified": 136,
       "pending": 0,
-      "totalEarnings": 332035,
-      "todayEarnings": 24200,
+      "totalEarnings": 333960,
+      "todayEarnings": 26125,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3819,6 +3831,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T17:26:23.411Z"
+        },
+        {
+          "username": "gifted",
+          "email": "okotiegift123@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798479125969-15f6db3f6031",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T17:34:41.858Z"
         }
       ]
     }
@@ -15324,5 +15348,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "922bc2792852689d56b304f3a7960472d33def589134d75db5f6e2bb04ab9924",
+    "fullName": "Okotie gift",
+    "email": "okotiegift123@gmail.com",
+    "username": "gifted",
+    "phone": "09018483284",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798479125969-15f6db3f6031",
+    "passwordSalt": "c5b28fa8137b8003bf99938117013ed3",
+    "passwordHash": "52b9701cba1fbb1e5b9bb714daadfb11446330c5b2bc45aa2777c70d7a6fd9638dfb75ccbecd70de8768e5e19b56b35d53ecc8b0352eeb88b2d1ffc6bc6b7719",
+    "activated": true,
+    "activatedAt": "2026-12-28T17:34:41.858Z"
   }
 ]
