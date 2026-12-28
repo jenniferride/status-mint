@@ -16944,9 +16944,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2026-12-28T21:16:01.430Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 750,
+        "creditedAt": "2026-12-28T23:08:33.024Z"
       }
     ],
-    "totalBalance": 5250
+    "totalBalance": 6000
   },
   {
     "id": "ea22168dab54bf39ed4d74442e74ed3786964614a452d88df91b612b13992cd5",
