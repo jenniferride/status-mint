@@ -8997,17 +8997,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T10:12:02.425Z"
+      },
+      {
+        "username": "xenderwrd",
+        "email": "godstimeamadi01@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798470474153-39d9e78566b2",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T15:08:50.819Z"
       }
     ],
-    "salesBalance": 106425,
-    "referralEarnings": 106425,
+    "salesBalance": 108350,
+    "referralEarnings": 108350,
     "referralStats": {
-      "activatedFriends": 33,
-      "friendsJoined": 33,
-      "qualified": 33,
+      "activatedFriends": 34,
+      "friendsJoined": 34,
+      "qualified": 34,
       "pending": 0,
-      "totalEarnings": 106425,
-      "todayEarnings": 14850,
+      "totalEarnings": 108350,
+      "todayEarnings": 16775,
       "referrals": [
         {
           "username": "bigfave",
@@ -9404,6 +9416,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T10:12:02.425Z"
+        },
+        {
+          "username": "xenderwrd",
+          "email": "godstimeamadi01@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798470474153-39d9e78566b2",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T15:08:50.819Z"
         }
       ]
     },
@@ -14930,5 +14954,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "d250fe695c5584595aa8fd5bbb704ce96aa5c36c3962a341234ed037ffc50b11",
+    "fullName": "Alexander Cheakwube Amadi",
+    "email": "godstimeamadi01@gmail.com",
+    "username": "xenderwrd",
+    "phone": "09058603423",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798470474153-39d9e78566b2",
+    "passwordSalt": "e1f08db5e5064a528e9cd1e3104a8774",
+    "passwordHash": "f1ccd8a3690bb3f0a828f02979e2b2e85f9520b6c4608680268d73978347a130d68548116ddf8eae0683d45ab830928223e1486bae2b15e1c40a642cc5370e22",
+    "activated": true,
+    "activatedAt": "2026-12-28T15:08:50.819Z"
   }
 ]
