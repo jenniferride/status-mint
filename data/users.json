@@ -2140,17 +2140,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T13:32:05.988Z"
+      },
+      {
+        "username": "yetty434",
+        "email": "yettybabe434@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798466129546-ec4239de6733",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T13:57:55.725Z"
       }
     ],
-    "salesBalance": 320485,
-    "referralEarnings": 320485,
+    "salesBalance": 322410,
+    "referralEarnings": 322410,
     "referralStats": {
-      "activatedFriends": 131,
-      "friendsJoined": 131,
-      "qualified": 131,
+      "activatedFriends": 132,
+      "friendsJoined": 132,
+      "qualified": 132,
       "pending": 0,
-      "totalEarnings": 320485,
-      "todayEarnings": 12650,
+      "totalEarnings": 322410,
+      "todayEarnings": 14575,
       "referrals": [
         {
           "username": "jennifer001",
@@ -3723,6 +3735,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T13:32:05.988Z"
+        },
+        {
+          "username": "yetty434",
+          "email": "yettybabe434@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798466129546-ec4239de6733",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T13:57:55.725Z"
         }
       ]
     }
@@ -14678,5 +14702,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "fe25d53342e9144c365c11d7d93ebe2cbd1ff9df79caede0b22e213f5cd221cc",
+    "fullName": "Moshood fatiha adepemisire",
+    "email": "yettybabe434@gmail.com",
+    "username": "yetty434",
+    "phone": "08152594186",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798466129546-ec4239de6733",
+    "passwordSalt": "7124a5efdd73fe37db4c618f7fdcb5a7",
+    "passwordHash": "c66972ed6d76cd668b48a95f7062fa3d44298bdbd3225bdc66b436e9a83e668167a37b71028a03effc8bd088f9180e4eedf60aa5a6921e90f31fd348b3fc9913",
+    "activated": true,
+    "activatedAt": "2026-12-28T13:57:55.725Z"
   }
 ]
