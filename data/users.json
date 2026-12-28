@@ -15766,5 +15766,19 @@
     "passwordHash": "c931764ba3fd780a71ad89c70afca0b75792b5542616fec4c47f902c9f3ba6f649aa1c4152efc9bee507930314b7e00aeb55c2c9e26bc94399ec6d9fb3e63110",
     "activated": true,
     "activatedAt": "2026-12-28T17:59:04.726Z"
+  },
+  {
+    "id": "b65dedafe3b52515c17ebff6284aa0f9c57468e542101581888b3ecb7f5d568f",
+    "fullName": "Rejoice Vincent",
+    "email": "rejoicev396@gmail.com",
+    "username": "rejoice003",
+    "phone": "08127253660",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798480900713-7e06a4525016",
+    "passwordSalt": "1a310725365e4b717dc25813a7c30eb7",
+    "passwordHash": "4337071f7a93e0ff14d451853ad0fba2a5616549fedc46082f4939555ac86772c8e5c703b22d6eae5184b1876e089afb6db57ea52059667b02766e8c203bfc7f",
+    "activated": true,
+    "activatedAt": "2026-12-28T18:03:55.839Z"
   }
 ]
