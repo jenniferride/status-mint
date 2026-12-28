@@ -6529,9 +6529,15 @@
         "brandId": "b-flutterwave",
         "amount": 1750,
         "creditedAt": "2026-12-27T10:38:42.527Z"
+      },
+      {
+        "transactionId": "2026-12-28_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2026-12-28T11:00:08.452Z"
       }
     ],
-    "totalBalance": 7000
+    "totalBalance": 7750
   },
   {
     "id": "63c34bd296c76563ddab6d9acee2761da5905f9bc82a61d3d2c453d535355bc6",
