@@ -2284,17 +2284,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T17:59:04.726Z"
+      },
+      {
+        "username": "est20094",
+        "email": "onojahesther053@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798481191502-e8a818f67776",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T18:08:28.584Z"
       }
     ],
-    "salesBalance": 353485,
-    "referralEarnings": 353485,
+    "salesBalance": 355410,
+    "referralEarnings": 355410,
     "referralStats": {
-      "activatedFriends": 143,
-      "friendsJoined": 143,
-      "qualified": 143,
+      "activatedFriends": 144,
+      "friendsJoined": 144,
+      "qualified": 144,
       "pending": 0,
-      "totalEarnings": 353485,
-      "todayEarnings": 45650,
+      "totalEarnings": 355410,
+      "todayEarnings": 47575,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4011,6 +4023,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T17:59:04.726Z"
+        },
+        {
+          "username": "est20094",
+          "email": "onojahesther053@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798481191502-e8a818f67776",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T18:08:28.584Z"
         }
       ]
     }
@@ -15813,5 +15837,19 @@
     "passwordHash": "4337071f7a93e0ff14d451853ad0fba2a5616549fedc46082f4939555ac86772c8e5c703b22d6eae5184b1876e089afb6db57ea52059667b02766e8c203bfc7f",
     "activated": true,
     "activatedAt": "2026-12-28T18:03:55.839Z"
+  },
+  {
+    "id": "77e9c5278b916efe4439dfe84f84d55837fb01e487ff011c4665dd5e55c937ae",
+    "fullName": "Esther Onojah",
+    "email": "onojahesther053@gmail.com",
+    "username": "est20094",
+    "phone": "09072556957",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798481191502-e8a818f67776",
+    "passwordSalt": "e0d054ea6becc0dc8a3847439091e11f",
+    "passwordHash": "f0d6d69377412fc5adea97b1bdb0d90c31650dbe91655eda5e3ffaf4837ed7e1ed9519dc4ae3ef12b9682839a712adf09c0ec935b299e58dd28bf76f4fb7df83",
+    "activated": true,
+    "activatedAt": "2026-12-28T18:08:28.584Z"
   }
 ]
