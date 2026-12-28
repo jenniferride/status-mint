@@ -5177,9 +5177,15 @@
         "brandId": "b-sunking",
         "amount": 750,
         "creditedAt": "2026-12-28T15:55:04.931Z"
+      },
+      {
+        "transactionId": "2026-12-28_b-google",
+        "brandId": "b-google",
+        "amount": 750,
+        "creditedAt": "2026-12-28T18:07:16.442Z"
       }
     ],
-    "totalBalance": 20500
+    "totalBalance": 21250
   },
   {
     "id": "ce0d77f82cbebb09c384e28989e55f76b14c1e2faeaf1203d644202a8beaa2fb",
