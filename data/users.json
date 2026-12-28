@@ -2356,17 +2356,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T19:09:31.659Z"
+      },
+      {
+        "username": "jennet",
+        "email": "nelsonjennet7@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798488625247-8efb05bb4f79",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T20:13:13.549Z"
       }
     ],
-    "salesBalance": 365035,
-    "referralEarnings": 365035,
+    "salesBalance": 366960,
+    "referralEarnings": 366960,
     "referralStats": {
-      "activatedFriends": 149,
-      "friendsJoined": 149,
-      "qualified": 149,
+      "activatedFriends": 150,
+      "friendsJoined": 150,
+      "qualified": 150,
       "pending": 0,
-      "totalEarnings": 365035,
-      "todayEarnings": 57200,
+      "totalEarnings": 366960,
+      "todayEarnings": 59125,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4155,6 +4167,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T19:09:31.659Z"
+        },
+        {
+          "username": "jennet",
+          "email": "nelsonjennet7@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798488625247-8efb05bb4f79",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T20:13:13.549Z"
         }
       ]
     }
@@ -16281,5 +16305,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "f5a7f59d545bfe6b85b73f4dac8bc925fe893cfe697eba0fb0f65a195b79e98b",
+    "fullName": "Jennet nelson Charles",
+    "email": "nelsonjennet7@gmail.com",
+    "username": "jennet",
+    "phone": "09019639148",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798488625247-8efb05bb4f79",
+    "passwordSalt": "b89be42eee2fc98552ea091094bd246d",
+    "passwordHash": "e14f5be6b710deb1c3f445c229d2d955b525294843488baa6eb51c586540486d0e2b88f6458415720f3dd74bd0c784c1f4040d12ba6c6d6c43e2bc1ce47d4ed6",
+    "activated": true,
+    "activatedAt": "2026-12-28T20:13:13.549Z"
   }
 ]
