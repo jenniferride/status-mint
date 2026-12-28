@@ -2344,17 +2344,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T19:06:23.160Z"
+      },
+      {
+        "username": "chikamso001",
+        "email": "chigodwin485@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798483944528-01005a593eda",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T19:09:31.659Z"
       }
     ],
-    "salesBalance": 363110,
-    "referralEarnings": 363110,
+    "salesBalance": 365035,
+    "referralEarnings": 365035,
     "referralStats": {
-      "activatedFriends": 148,
-      "friendsJoined": 148,
-      "qualified": 148,
+      "activatedFriends": 149,
+      "friendsJoined": 149,
+      "qualified": 149,
       "pending": 0,
-      "totalEarnings": 363110,
-      "todayEarnings": 55275,
+      "totalEarnings": 365035,
+      "todayEarnings": 57200,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4131,6 +4143,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T19:06:23.160Z"
+        },
+        {
+          "username": "chikamso001",
+          "email": "chigodwin485@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798483944528-01005a593eda",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T19:09:31.659Z"
         }
       ]
     }
@@ -16126,5 +16150,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "815be176a5e69565d607a38602834262044fc5deb31176cf324751e75b12f285",
+    "fullName": "Chikamso precious Godwin",
+    "email": "chigodwin485@gmail.com",
+    "username": "chikamso001",
+    "phone": "07077740151",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798483944528-01005a593eda",
+    "passwordSalt": "e8b195594954671589872f56a799befb",
+    "passwordHash": "a7b888b92bdacbc52e6bcaef4d430ac15b772ede3637f1dab4caeb71452456da4d190465d303288efd3626a4b861a840c5887fa06cedcbec9d1a074a4bcf6b05",
+    "activated": true,
+    "activatedAt": "2026-12-28T19:09:31.659Z"
   }
 ]
