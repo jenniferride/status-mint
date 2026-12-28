@@ -7,14 +7,14 @@
     "email": "chideraezeudo720@gmail.com",
     "amount": 1900,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8154360339",
       "name": "Chidera Francis Mba",
       "bank": "OPay"
     },
     "createdAt": "2026-12-28T14:57:59.172Z",
-    "updatedAt": "2026-12-28T14:57:59.172Z"
+    "updatedAt": "2026-12-28T15:09:22.340Z"
   },
   {
     "id": "SMW-1798451192546-fcea31e3ad",
