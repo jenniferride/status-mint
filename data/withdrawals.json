@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798469879020-6fbb66769b",
+    "userId": "b9f746d2476a0cadf76a7ff03a650465228785a3399b412685e8808530f7a90d",
+    "username": "ezeudo",
+    "fullName": "Chidera Francis Mba",
+    "email": "chideraezeudo720@gmail.com",
+    "amount": 1900,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8154360339",
+      "name": "Chidera Francis Mba",
+      "bank": "OPay"
+    },
+    "createdAt": "2026-12-28T14:57:59.172Z",
+    "updatedAt": "2026-12-28T14:57:59.172Z"
+  },
+  {
     "id": "SMW-1798451192546-fcea31e3ad",
     "userId": "bc40ddc23534e8a9cfdda42cda391fe58a60030e893f10d316182a4dbd9cc781",
     "username": "coachswendy",
