@@ -10489,9 +10489,15 @@
         "brandId": "b-paystack",
         "amount": 1750,
         "creditedAt": "2026-12-25T23:19:05.452Z"
+      },
+      {
+        "transactionId": "2026-12-28_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2026-12-28T14:56:17.434Z"
       }
     ],
-    "totalBalance": 7000,
+    "totalBalance": 7750,
     "referrals": [
       {
         "username": "udedike",
