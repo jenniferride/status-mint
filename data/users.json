@@ -2332,17 +2332,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T18:54:21.893Z"
+      },
+      {
+        "username": "chioma15",
+        "email": "chiomanwaoriseh@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798484624395-451286c6ab6c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T19:06:23.160Z"
       }
     ],
-    "salesBalance": 361185,
-    "referralEarnings": 361185,
+    "salesBalance": 363110,
+    "referralEarnings": 363110,
     "referralStats": {
-      "activatedFriends": 147,
-      "friendsJoined": 147,
-      "qualified": 147,
+      "activatedFriends": 148,
+      "friendsJoined": 148,
+      "qualified": 148,
       "pending": 0,
-      "totalEarnings": 361185,
-      "todayEarnings": 53350,
+      "totalEarnings": 363110,
+      "todayEarnings": 55275,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4107,6 +4119,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T18:54:21.893Z"
+        },
+        {
+          "username": "chioma15",
+          "email": "chiomanwaoriseh@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798484624395-451286c6ab6c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T19:06:23.160Z"
         }
       ]
     }
@@ -16073,5 +16097,19 @@
     "passwordHash": "071a7f4d7aa71394a8c06d79dd9c6c865dc390b5912dfa8a69a0c95a7269c33a5897121b5a2ea7bd9ab4edfaf1c5a1fc2db0005fb5eb7e504600c170367d5641",
     "activated": true,
     "activatedAt": "2026-12-28T18:54:21.893Z"
+  },
+  {
+    "id": "b000696772629ac70ec150bd13644bbddcdddf4216c935be0bc635458b811623",
+    "fullName": "Chioma Nwaoriseh",
+    "email": "chiomanwaoriseh@gmail.com",
+    "username": "chioma15",
+    "phone": "07030196239",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798484624395-451286c6ab6c",
+    "passwordSalt": "303a28f958ef29a21f334401830ae5ad",
+    "passwordHash": "1765a54cd1d46b59b42460d73d430ae7092332e6419866f6260d5e19fbef7846dbe433d8f281121d1a76d112ef137d64e4595181ece26669285d13cb4a9c34f8",
+    "activated": true,
+    "activatedAt": "2026-12-28T19:06:23.160Z"
   }
 ]
