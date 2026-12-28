@@ -8493,17 +8493,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-27T15:32:32.014Z"
+      },
+      {
+        "username": "ephraim001",
+        "email": "monitoringcamp0@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798436418123-ca3b496b2ac4",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-28T05:42:35.156Z"
       }
     ],
-    "salesBalance": 91575,
-    "referralEarnings": 91575,
+    "salesBalance": 93500,
+    "referralEarnings": 93500,
     "referralStats": {
-      "activatedFriends": 27,
-      "friendsJoined": 27,
-      "qualified": 27,
+      "activatedFriends": 28,
+      "friendsJoined": 28,
+      "qualified": 28,
       "pending": 0,
-      "totalEarnings": 91575,
-      "todayEarnings": 7700,
+      "totalEarnings": 93500,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "bigfave",
@@ -8828,6 +8840,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-27T15:32:32.014Z"
+        },
+        {
+          "username": "ephraim001",
+          "email": "monitoringcamp0@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798436418123-ca3b496b2ac4",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-28T05:42:35.156Z"
         }
       ]
     },
@@ -13514,5 +13538,19 @@
     "passwordHash": "d7cbf146430eeb70414a7c7f0f3a2b41e562bd17810f549a0a53f035593b92cec61580443c66e952dd6663cf32c11ae976bb5eeec0266b7d487b839894db1721",
     "activated": true,
     "activatedAt": "2026-12-27T23:47:43.754Z"
+  },
+  {
+    "id": "018f50b9d20619253de1233330e7e198833881f55d55780263a1a87f48a53055",
+    "fullName": "Ephraim Emilia Etete",
+    "email": "monitoringcamp0@gmail.com",
+    "username": "ephraim001",
+    "phone": "09138786004",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798436418123-ca3b496b2ac4",
+    "passwordSalt": "b2eeacbfaad8afc3ad8214a18f2007ef",
+    "passwordHash": "d0e17ec5120c0639e3d10323f29673ec2d4eb7ee336b98c1b15a4a58923d54f5e3d80a0ad1f0b1ff2a26d7b6e9cbe860da2fd5ed76294b8a943d9fd921b6da27",
+    "activated": true,
+    "activatedAt": "2026-12-28T05:42:35.156Z"
   }
 ]
