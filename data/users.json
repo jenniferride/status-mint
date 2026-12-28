@@ -15444,8 +15444,14 @@
         "brandId": "b-flutterwave",
         "amount": 750,
         "creditedAt": "2026-12-28T17:36:28.922Z"
+      },
+      {
+        "transactionId": "2026-12-28_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 750,
+        "creditedAt": "2026-12-28T17:36:40.162Z"
       }
     ],
-    "totalBalance": 750
+    "totalBalance": 1500
   }
 ]
