@@ -15210,7 +15210,16 @@
     "passwordSalt": "3d70a20e4a9f7e43dbeed861e646c6ae",
     "passwordHash": "2f77240fc9d89351a2571114ce1fcdf76b050c084ac5f512ad79ad85d15d3705d8e5a48c74e8d5a5e01d9cd7b1dd1d9082f09a2124b08ef2b34dbb81237b9303",
     "activated": true,
-    "activatedAt": "2026-12-27T20:56:40.749Z"
+    "activatedAt": "2026-12-27T20:56:40.749Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-28_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2026-12-28T20:11:24.686Z"
+      }
+    ],
+    "totalBalance": 750
   },
   {
     "id": "6461f988c04f274c2c6dbb72e7dd420cc8eb47e8d0c067d8eeb4c0b403918349",
