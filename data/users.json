@@ -16902,7 +16902,16 @@
     "passwordSalt": "2c3909035680994becef795f181045ee",
     "passwordHash": "38fe160e3dac7bd0f91d4652b58455d7e7bb51b92ff8a6d1d24fa3c8cb78104b8c7759e38824122b2bfb1efa61a9b848e020a94909812fd097f349930ad7fa8e",
     "activated": true,
-    "activatedAt": "2026-12-27T21:30:24.352Z"
+    "activatedAt": "2026-12-27T21:30:24.352Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-29_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2026-12-29T07:59:43.922Z"
+      }
+    ],
+    "totalBalance": 750
   },
   {
     "id": "ef6d2bedcb3f290e0e08c6ad7abab35277967cd67c3d9ee5b608ea91c086bd7c",
