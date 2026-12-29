@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798543805574-3c1b5770f1",
+    "userId": "bc40ddc23534e8a9cfdda42cda391fe58a60030e893f10d316182a4dbd9cc781",
+    "username": "coachswendy",
+    "fullName": "Temitope queen",
+    "email": "temitopequeen53@gmail.com",
+    "amount": 5150,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8140858605",
+      "name": "Adesuyan Temitope Queen",
+      "bank": "Moniepoint MFB"
+    },
+    "createdAt": "2026-12-29T11:30:05.740Z",
+    "updatedAt": "2026-12-29T11:30:05.740Z"
+  },
+  {
     "id": "SMW-1798534950767-41a1a0a9a9",
     "userId": "d5e126f10815aff674bd645c02b6d5b0e3142a6704f082a395d01460108bb332",
     "username": "tangwart",
