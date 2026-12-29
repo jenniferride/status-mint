@@ -5305,9 +5305,15 @@
         "brandId": "b-milo",
         "amount": 750,
         "creditedAt": "2026-12-29T02:11:53.789Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 750,
+        "creditedAt": "2026-12-29T02:12:05.276Z"
       }
     ],
-    "totalBalance": 38000
+    "totalBalance": 38750
   },
   {
     "id": "3ace13504bb2857ecb5d0a01abd6f4683fa73ab3dc4a68779aea45c102670e7e",
