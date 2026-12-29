@@ -16704,9 +16704,15 @@
         "brandId": "b-netflix",
         "amount": 750,
         "creditedAt": "2026-12-28T17:59:14.665Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2026-12-29T00:24:19.892Z"
       }
     ],
-    "totalBalance": 1500
+    "totalBalance": 2250
   },
   {
     "id": "2df2cf70daa31708cfd6823cebfa02749d18a9928f8443e248aa0cdacc1848de",
