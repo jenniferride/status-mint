@@ -4655,17 +4655,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T08:56:54.423Z"
+      },
+      {
+        "username": "victory",
+        "email": "vickyfran460@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798542051096-fade15ccfca3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T11:02:18.443Z"
       }
     ],
-    "salesBalance": 9625,
-    "referralEarnings": 9625,
+    "salesBalance": 15400,
+    "referralEarnings": 15400,
     "referralStats": {
-      "activatedFriends": 3,
-      "friendsJoined": 3,
-      "qualified": 3,
+      "activatedFriends": 4,
+      "friendsJoined": 4,
+      "qualified": 4,
       "pending": 0,
-      "totalEarnings": 9625,
-      "todayEarnings": 1925,
+      "totalEarnings": 15400,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "rosy",
@@ -4702,6 +4714,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T08:56:54.423Z"
+        },
+        {
+          "username": "victory",
+          "email": "vickyfran460@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798542051096-fade15ccfca3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T11:02:18.443Z"
         }
       ]
     }
@@ -19882,5 +19906,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "2b7fb6b79627351f93f4d42465c04e542ba4ec18faa715cf8526e56a1c329864",
+    "fullName": "Victory Francis",
+    "email": "vickyfran460@gmail.com",
+    "username": "victory",
+    "phone": "09024736106",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798542051096-fade15ccfca3",
+    "passwordSalt": "f98664e3c282bbe216216816f67c37e2",
+    "passwordHash": "d456db0772b00bd1da996c70e6a4b2f890da4b3174bf15d68cec12f49ffc1b23554f70ba5ca471afd4469343d355056e3ec8e8ffd27fa6f6ff448e212270df8b",
+    "activated": true,
+    "activatedAt": "2026-12-29T11:02:18.443Z"
   }
 ]
