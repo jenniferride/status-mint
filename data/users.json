@@ -17238,9 +17238,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-28T13:32:43.088Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2026-12-29T07:29:09.982Z"
       }
     ],
-    "totalBalance": 1500
+    "totalBalance": 2250
   },
   {
     "id": "fe25d53342e9144c365c11d7d93ebe2cbd1ff9df79caede0b22e213f5cd221cc",
