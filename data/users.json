@@ -2530,17 +2530,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T12:32:48.831Z"
+      },
+      {
+        "username": "esther001",
+        "email": "samueltemito1010@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798564045704-9d9e377df972",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T17:08:29.102Z"
       }
     ],
-    "salesBalance": 399685,
-    "referralEarnings": 399685,
+    "salesBalance": 401610,
+    "referralEarnings": 401610,
     "referralStats": {
-      "activatedFriends": 163,
-      "friendsJoined": 163,
-      "qualified": 163,
+      "activatedFriends": 164,
+      "friendsJoined": 164,
+      "qualified": 164,
       "pending": 0,
-      "totalEarnings": 399685,
-      "todayEarnings": 25025,
+      "totalEarnings": 401610,
+      "todayEarnings": 26950,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4497,6 +4509,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T12:32:48.831Z"
+        },
+        {
+          "username": "esther001",
+          "email": "samueltemito1010@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798564045704-9d9e377df972",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T17:08:29.102Z"
         }
       ]
     }
@@ -20326,5 +20350,19 @@
     "passwordHash": "8777b9cec0c539495317473d7cb66d0a6667f2c118826fddd317289589466e7d58f8a2b570f1768c9c42a745ae44859cab1f0021589b59c573dbee74cf6eb170",
     "activated": true,
     "activatedAt": "2026-12-29T17:03:58.349Z"
+  },
+  {
+    "id": "1523334914fd4d00b73dd7f66aa1908b72d65d82b284268d07d23355545a85f0",
+    "fullName": "John john",
+    "email": "samueltemito1010@gmail.com",
+    "username": "esther001",
+    "phone": "08055940461",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798564045704-9d9e377df972",
+    "passwordSalt": "39afe5550b0ff25fbd82ee6d5a2bbfcc",
+    "passwordHash": "d0484dcf48e0c70696a578673ca91d3dfed4dd2a0e1a6ad0b0ff27835dc29fca6f5eb9e3876f7dd4a064a822e2720efcd5121537fcdca21f8ea7c4786bda8aca",
+    "activated": true,
+    "activatedAt": "2026-12-29T17:08:29.102Z"
   }
 ]
