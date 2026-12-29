@@ -17052,9 +17052,15 @@
         "brandId": "b-milo",
         "amount": 750,
         "creditedAt": "2026-12-29T12:21:08.068Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 750,
+        "creditedAt": "2026-12-29T12:21:14.412Z"
       }
     ],
-    "totalBalance": 750
+    "totalBalance": 1500
   },
   {
     "id": "8b0ac306f4492b6869e1a6fba772d143180ac5fac2e131cfd4eb5a8b28aa1fe6",
