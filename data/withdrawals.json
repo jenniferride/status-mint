@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798527933763-b4b44db3f0",
+    "userId": "e4b0d397f0140fd3d531816a98c37e4cbbea5255461b94f9980339f571c76436",
+    "username": "lawrence",
+    "fullName": "David Lawrence",
+    "email": "aftersixdavid625@gmail.com",
+    "amount": 1925,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8124558131",
+      "name": "David Lawrence",
+      "bank": "OPay"
+    },
+    "createdAt": "2026-12-29T07:05:34.002Z",
+    "updatedAt": "2026-12-29T07:05:34.002Z"
+  },
+  {
     "id": "SMW-1798469879020-6fbb66769b",
     "userId": "b9f746d2476a0cadf76a7ff03a650465228785a3399b412685e8808530f7a90d",
     "username": "ezeudo",
