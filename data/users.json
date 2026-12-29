@@ -17370,8 +17370,14 @@
         "brandId": "b-jumia",
         "amount": 750,
         "creditedAt": "2026-12-29T00:19:17.647Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 750,
+        "creditedAt": "2026-12-29T00:19:25.136Z"
       }
     ],
-    "totalBalance": 4500
+    "totalBalance": 5250
   }
 ]
