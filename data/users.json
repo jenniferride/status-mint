@@ -20379,5 +20379,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "58fdef88c1c933f57f72f4db7b0e069850063a2555acf0f6b2b9b44e09912742",
+    "fullName": "Alaskan full",
+    "email": "alaskan@gmail.com",
+    "username": "alaskan",
+    "phone": "08103164948",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798564842112-d1dc6b19500a",
+    "passwordSalt": "a771004a5137a8c93ce413b9dec8fad4",
+    "passwordHash": "85ece7b60694feb6da5377addfe3f0df8caec1c320a534a20cd6cd76940ca6817f7ee2b81f891fd3eab414b92ae86fd79818c7ae2ed095ad029835ffd501dd83",
+    "activated": true,
+    "activatedAt": "2026-12-29T17:22:08.468Z"
   }
 ]
