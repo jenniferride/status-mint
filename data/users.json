@@ -20963,8 +20963,14 @@
         "brandId": "b-chowdeck",
         "amount": 750,
         "creditedAt": "2026-12-29T22:56:35.854Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 750,
+        "creditedAt": "2026-12-29T23:01:39.103Z"
       }
     ],
-    "totalBalance": 3750
+    "totalBalance": 4500
   }
 ]
