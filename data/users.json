@@ -2542,17 +2542,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T17:08:29.102Z"
+      },
+      {
+        "username": "arynuc20",
+        "email": "obelengoo@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798579561671-0272dcce0c95",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T21:27:22.403Z"
       }
     ],
-    "salesBalance": 401610,
-    "referralEarnings": 401610,
+    "salesBalance": 403535,
+    "referralEarnings": 403535,
     "referralStats": {
-      "activatedFriends": 164,
-      "friendsJoined": 164,
-      "qualified": 164,
+      "activatedFriends": 165,
+      "friendsJoined": 165,
+      "qualified": 165,
       "pending": 0,
-      "totalEarnings": 401610,
-      "todayEarnings": 26950,
+      "totalEarnings": 403535,
+      "todayEarnings": 28875,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4521,6 +4533,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T17:08:29.102Z"
+        },
+        {
+          "username": "arynuc20",
+          "email": "obelengoo@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798579561671-0272dcce0c95",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T21:27:22.403Z"
         }
       ]
     }
@@ -20687,5 +20711,19 @@
     "passwordHash": "b0390abeb8e2557587cacb63b6e571c6dab8d3f527fbacc0913c5e1e18b8cf272310d8cb99f333765da5bc297cfec0f4a601c7d2c75f2e194ffa2aaabac6b417",
     "activated": true,
     "activatedAt": "2026-12-29T19:10:27.948Z"
+  },
+  {
+    "id": "5289e548b47a30e34fc9d5da08ee6a195ea63111e0b49051ea7a8181dd8738c3",
+    "fullName": "Ngozi maryjane",
+    "email": "obelengoo@gmail.com",
+    "username": "arynuc20",
+    "phone": "07083625185",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798579561671-0272dcce0c95",
+    "passwordSalt": "8a7ffbc9df5a160093bf23bd0b07fa08",
+    "passwordHash": "eff88a2d2dad51f5682bfb1df62942c199b520ec9782f44763c00a698f969a0abf9643106bcd3584a215eac56a6cff68c71c58ba84297b4284f51fb4ccf8f235",
+    "activated": true,
+    "activatedAt": "2026-12-29T21:27:22.403Z"
   }
 ]
