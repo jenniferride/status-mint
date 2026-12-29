@@ -2416,17 +2416,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T21:53:22.856Z"
+      },
+      {
+        "username": "liman40",
+        "email": "limanmeenatuh@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798520553475-0ed7009f0826",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T05:05:48.629Z"
       }
     ],
-    "salesBalance": 374660,
-    "referralEarnings": 374660,
+    "salesBalance": 376585,
+    "referralEarnings": 376585,
     "referralStats": {
-      "activatedFriends": 154,
-      "friendsJoined": 154,
-      "qualified": 154,
+      "activatedFriends": 155,
+      "friendsJoined": 155,
+      "qualified": 155,
       "pending": 0,
-      "totalEarnings": 374660,
-      "todayEarnings": 66825,
+      "totalEarnings": 376585,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4275,6 +4287,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T21:53:22.856Z"
+        },
+        {
+          "username": "liman40",
+          "email": "limanmeenatuh@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798520553475-0ed7009f0826",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T05:05:48.629Z"
         }
       ]
     }
@@ -17661,5 +17685,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "59dde4ac84275d7702b2e666bf27409ff2adeaea0e9c3b234a1bcf1aa1f25b91",
+    "fullName": "Amina Muntaka Liman",
+    "email": "limanmeenatuh@gmail.com",
+    "username": "liman40",
+    "phone": "07033335540",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798520553475-0ed7009f0826",
+    "passwordSalt": "6dd600f5f6356094823c6b2586e9a236",
+    "passwordHash": "401c1f26f539c40076328ac4aa87d0664eceb090696f860aefec897e5446233e6bdb34231522cbbf2d75df0bedc7f566267b3b38c11f6985a2884b9410b0c7fd",
+    "activated": true,
+    "activatedAt": "2026-12-29T05:05:48.629Z"
   }
 ]
