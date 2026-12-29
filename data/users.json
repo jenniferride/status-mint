@@ -4745,17 +4745,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T11:02:18.443Z"
+      },
+      {
+        "username": "folorunsho",
+        "email": "busayomiadesola79@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798571368906-6d11a1f92c05",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T19:10:27.948Z"
       }
     ],
-    "salesBalance": 15400,
-    "referralEarnings": 15400,
+    "salesBalance": 21175,
+    "referralEarnings": 21175,
     "referralStats": {
-      "activatedFriends": 4,
-      "friendsJoined": 4,
-      "qualified": 4,
+      "activatedFriends": 5,
+      "friendsJoined": 5,
+      "qualified": 5,
       "pending": 0,
-      "totalEarnings": 15400,
-      "todayEarnings": 7700,
+      "totalEarnings": 21175,
+      "todayEarnings": 13475,
       "referrals": [
         {
           "username": "rosy",
@@ -4804,6 +4816,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T11:02:18.443Z"
+        },
+        {
+          "username": "folorunsho",
+          "email": "busayomiadesola79@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798571368906-6d11a1f92c05",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T19:10:27.948Z"
         }
       ]
     }
@@ -20538,5 +20562,19 @@
     "passwordHash": "85ece7b60694feb6da5377addfe3f0df8caec1c320a534a20cd6cd76940ca6817f7ee2b81f891fd3eab414b92ae86fd79818c7ae2ed095ad029835ffd501dd83",
     "activated": true,
     "activatedAt": "2026-12-29T17:22:08.468Z"
+  },
+  {
+    "id": "ab0a3d370d11f19da57912670bcfd1cfdbc9cc2825fabdcd81c3967a42ac3c0b",
+    "fullName": "Folorunsho Bolanle",
+    "email": "busayomiadesola79@gmail.com",
+    "username": "folorunsho",
+    "phone": "08065411451",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798571368906-6d11a1f92c05",
+    "passwordSalt": "59fabb5761249898d27c95012a15ff94",
+    "passwordHash": "b0390abeb8e2557587cacb63b6e571c6dab8d3f527fbacc0913c5e1e18b8cf272310d8cb99f333765da5bc297cfec0f4a601c7d2c75f2e194ffa2aaabac6b417",
+    "activated": true,
+    "activatedAt": "2026-12-29T19:10:27.948Z"
   }
 ]
