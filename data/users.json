@@ -20312,5 +20312,19 @@
     "passwordHash": "5be7c955f76708524b1ddda24976e596820666d936ff744e91cf2313424fb0ed653472bd85704642fd4286303914286a5ae8e25966db6db827a3b886a0d870cf",
     "activated": true,
     "activatedAt": "2026-12-29T12:32:48.831Z"
+  },
+  {
+    "id": "c5c3e479d725931d7166b09b7633ea664b4fb14a73cd4c22a97b1090ac95acb0",
+    "fullName": "Tochukwuogu Augustine",
+    "email": "tochukwuogu234@gmail.com",
+    "username": "augustine",
+    "phone": "09161280679",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798563791382-8753108abe97",
+    "passwordSalt": "c74350c74fdb4271cba0fe73453d320a",
+    "passwordHash": "8777b9cec0c539495317473d7cb66d0a6667f2c118826fddd317289589466e7d58f8a2b570f1768c9c42a745ae44859cab1f0021589b59c573dbee74cf6eb170",
+    "activated": true,
+    "activatedAt": "2026-12-29T17:03:58.349Z"
   }
 ]
