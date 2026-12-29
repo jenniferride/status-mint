@@ -19024,9 +19024,15 @@
         "brandId": "b-netflix",
         "amount": 750,
         "creditedAt": "2026-12-28T21:56:53.214Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 750,
+        "creditedAt": "2026-12-29T08:59:50.991Z"
       }
     ],
-    "totalBalance": 1500
+    "totalBalance": 2250
   },
   {
     "id": "422638c055a98da071e4a471d0d746858eeba9fce3c45009ba42c1853da76813",
