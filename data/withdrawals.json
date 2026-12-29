@@ -7,14 +7,14 @@
     "email": "aftersixdavid625@gmail.com",
     "amount": 1925,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8124558131",
       "name": "David Lawrence",
       "bank": "OPay"
     },
     "createdAt": "2026-12-29T07:05:34.002Z",
-    "updatedAt": "2026-12-29T07:05:34.002Z"
+    "updatedAt": "2026-12-29T07:58:48.703Z"
   },
   {
     "id": "SMW-1798469879020-6fbb66769b",
