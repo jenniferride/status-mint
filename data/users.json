@@ -2476,17 +2476,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T08:03:08.000Z"
+      },
+      {
+        "username": "diva",
+        "email": "egembachinwendu@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798537533331-d95e662574d5",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T09:48:33.871Z"
       }
     ],
-    "salesBalance": 391985,
-    "referralEarnings": 391985,
+    "salesBalance": 393910,
+    "referralEarnings": 393910,
     "referralStats": {
-      "activatedFriends": 159,
-      "friendsJoined": 159,
-      "qualified": 159,
+      "activatedFriends": 160,
+      "friendsJoined": 160,
+      "qualified": 160,
       "pending": 0,
-      "totalEarnings": 391985,
-      "todayEarnings": 17325,
+      "totalEarnings": 393910,
+      "todayEarnings": 19250,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4395,6 +4407,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T08:03:08.000Z"
+        },
+        {
+          "username": "diva",
+          "email": "egembachinwendu@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798537533331-d95e662574d5",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T09:48:33.871Z"
         }
       ]
     }
@@ -19625,5 +19649,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "20b98a106a702bda1dce2ae82ba95c336f19928900f9c2cc733f4401289325f2",
+    "fullName": "Egemba benedicta chinwendu",
+    "email": "egembachinwendu@gmail.com",
+    "username": "diva",
+    "phone": "09122765040",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798537533331-d95e662574d5",
+    "passwordSalt": "38df07b7e822915d3760d776a3adc1a6",
+    "passwordHash": "805a445355d8ae125f9c486e4fdfe08c88de3ff39d402ca452526e873b86ee265e41dc8a335fd2a1d79714262d587a4a1c37a30c366a086553cad244278d186a",
+    "activated": true,
+    "activatedAt": "2026-12-29T09:48:33.871Z"
   }
 ]
