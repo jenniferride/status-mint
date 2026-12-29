@@ -6169,9 +6169,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-29T10:45:39.816Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2026-12-29T23:50:29.191Z"
       }
     ],
-    "totalBalance": 25000
+    "totalBalance": 25750
   },
   {
     "id": "ce0d77f82cbebb09c384e28989e55f76b14c1e2faeaf1203d644202a8beaa2fb",
