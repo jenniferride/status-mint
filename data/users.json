@@ -13796,9 +13796,15 @@
         "brandId": "b-cocacola",
         "amount": 750,
         "creditedAt": "2026-12-29T10:02:52.036Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 750,
+        "creditedAt": "2026-12-29T23:26:23.748Z"
       }
     ],
-    "totalBalance": 14250,
+    "totalBalance": 15000,
     "referrals": [
       {
         "username": "joy",
