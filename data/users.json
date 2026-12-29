@@ -2428,17 +2428,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T05:05:48.629Z"
+      },
+      {
+        "username": "samibrown333",
+        "email": "samibrown6770@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798520875319-d7e43b4debb0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T05:10:13.951Z"
       }
     ],
-    "salesBalance": 376585,
-    "referralEarnings": 376585,
+    "salesBalance": 382360,
+    "referralEarnings": 382360,
     "referralStats": {
-      "activatedFriends": 155,
-      "friendsJoined": 155,
-      "qualified": 155,
+      "activatedFriends": 156,
+      "friendsJoined": 156,
+      "qualified": 156,
       "pending": 0,
-      "totalEarnings": 376585,
-      "todayEarnings": 1925,
+      "totalEarnings": 382360,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4299,6 +4311,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T05:05:48.629Z"
+        },
+        {
+          "username": "samibrown333",
+          "email": "samibrown6770@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798520875319-d7e43b4debb0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T05:10:13.951Z"
         }
       ]
     }
@@ -17714,5 +17738,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "6b4f3bee9c773953d6951e1e475adcece81ac74e1e50b30887aa6cc45ab9eadd",
+    "fullName": "Samuel Sampson",
+    "email": "samibrown6770@gmail.com",
+    "username": "samibrown333",
+    "phone": "08130938981",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798520875319-d7e43b4debb0",
+    "passwordSalt": "e5f4d0302f77aadfc8f62e38584498e2",
+    "passwordHash": "de05ab467c7aaaaa57abb9aaf295dfa19f6338e5f7535c383b2e60a3cb0ac1a5a949b69b3a4d4549af379bebabc6f92894192a53410784d61ec5baaea2008a88",
+    "activated": true,
+    "activatedAt": "2026-12-29T05:10:13.951Z"
   }
 ]
