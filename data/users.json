@@ -4595,17 +4595,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T21:59:23.797Z"
+      },
+      {
+        "username": "unique001",
+        "email": "uniqueudeh0@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798534561325-f237e9e40c3a",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T08:56:54.423Z"
       }
     ],
-    "salesBalance": 7700,
-    "referralEarnings": 7700,
+    "salesBalance": 9625,
+    "referralEarnings": 9625,
     "referralStats": {
-      "activatedFriends": 2,
-      "friendsJoined": 2,
-      "qualified": 2,
+      "activatedFriends": 3,
+      "friendsJoined": 3,
+      "qualified": 3,
       "pending": 0,
-      "totalEarnings": 7700,
-      "todayEarnings": 7700,
+      "totalEarnings": 9625,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "rosy",
@@ -4630,6 +4642,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T21:59:23.797Z"
+        },
+        {
+          "username": "unique001",
+          "email": "uniqueudeh0@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798534561325-f237e9e40c3a",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T08:56:54.423Z"
         }
       ]
     }
@@ -19326,5 +19350,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "d794e4fa7abdde88d3897cb72dcffc126e2ef8c777384feaec4bae074622f678",
+    "fullName": "Unique Udeh",
+    "email": "uniqueudeh0@gmail.com",
+    "username": "unique001",
+    "phone": "09169312012",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798534561325-f237e9e40c3a",
+    "passwordSalt": "6dc548273ada35964817033227465d0b",
+    "passwordHash": "83e948577e90e03050a5ddad2d134344f10e79c2b94409f1435f9fea9ffe759c4acf1f4ab960dcc5c7e44a532de14d1378fdab08dea82b21bb794b183fa1fc28",
+    "activated": true,
+    "activatedAt": "2026-12-29T08:56:54.423Z"
   }
 ]
