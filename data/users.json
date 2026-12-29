@@ -13661,9 +13661,15 @@
         "brandId": "b-flutterwave",
         "amount": 1750,
         "creditedAt": "2026-12-27T10:39:18.644Z"
+      },
+      {
+        "transactionId": "2026-12-29_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 750,
+        "creditedAt": "2026-12-29T09:40:30.158Z"
       }
     ],
-    "totalBalance": 7000
+    "totalBalance": 7750
   },
   {
     "id": "a2083cd454eedbd021034b50cdf6a8644d1b6ee68517d5d12de0b6f7ce955ca6",
