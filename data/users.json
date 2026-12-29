@@ -10817,17 +10817,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-28T15:08:50.819Z"
+      },
+      {
+        "username": "morenikeji001",
+        "email": "lateefatmorenikejiabdulwahab@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798584334377-684b7811d119",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-29T22:49:50.926Z"
       }
     ],
-    "salesBalance": 108350,
-    "referralEarnings": 108350,
+    "salesBalance": 111375,
+    "referralEarnings": 111375,
     "referralStats": {
-      "activatedFriends": 34,
-      "friendsJoined": 34,
-      "qualified": 34,
+      "activatedFriends": 35,
+      "friendsJoined": 35,
+      "qualified": 35,
       "pending": 0,
-      "totalEarnings": 108350,
-      "todayEarnings": 16775,
+      "totalEarnings": 111375,
+      "todayEarnings": 3025,
       "referrals": [
         {
           "username": "bigfave",
@@ -11236,6 +11248,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-28T15:08:50.819Z"
+        },
+        {
+          "username": "morenikeji001",
+          "email": "lateefatmorenikejiabdulwahab@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798584334377-684b7811d119",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-29T22:49:50.926Z"
         }
       ]
     },
@@ -20883,5 +20907,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "a3700ba0dde6b9425947c15cab653af3991f9e97500b1c46c78a0e29a6173e2c",
+    "fullName": "Abdulwahab lateefat Morenikeji",
+    "email": "lateefatmorenikejiabdulwahab@gmail.com",
+    "username": "morenikeji001",
+    "phone": "08148187333",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798584334377-684b7811d119",
+    "passwordSalt": "848f2ce3c0763ec6d8817b57291783ce",
+    "passwordHash": "13c614e8a48f91f617ae7ae54e56ab874479ba6ad9e45b524a177c0c478471621acf7445ddc0eb6e8fe5945bb374e3ccf9fa0150e7e474622f801c806eaf1d08",
+    "activated": true,
+    "activatedAt": "2026-12-29T22:49:50.926Z"
   }
 ]
