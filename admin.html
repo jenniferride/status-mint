@@ -1,4 +1,5 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -45,7 +46,7 @@ main{padding:20px}
 .price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
 .field label{display:block;font-size:10px;color:var(--muted);margin-bottom:6px}
 .field input{width:100%;height:40px;border:1px solid var(--line);border-radius:9px;padding:0 9px;outline:none;font-size:12px;background:#fff}
-.field input:focus{border-color:var(--coral)}
+.field input:focus,.search-input:focus{border-color:var(--coral)}
 .save-btn{height:36px;padding:0 16px;border:0;border-radius:9px;background:var(--black);color:#fff;font-size:11px;font-weight:600;margin-top:12px}
 .save-btn:disabled{opacity:.5}
 .inline-field{display:flex;align-items:center;gap:8px}
@@ -90,47 +91,36 @@ main{padding:20px}
 .status.rejected{background:#fff0ef;color:var(--red)}
 .toast{position:fixed;left:50%;bottom:85px;transform:translate(-50%,15px);background:#111;color:#fff;padding:10px 15px;border-radius:10px;font-size:11px;opacity:0;pointer-events:none;transition:.2s;z-index:50;max-width:90%;text-align:center}
 .toast.show{opacity:1;transform:translate(-50%,0)}
-
+.search-row{display:flex;gap:8px}
+.search-input{height:42px;min-width:0;flex:1;border:1px solid var(--line);border-radius:10px;padding:0 12px;font-size:11px;outline:none}
+.search-btn{height:42px;padding:0 16px;border:0;border-radius:10px;background:var(--black);color:#fff;font-size:11px;font-weight:600}
+.search-btn:disabled{opacity:.5}
+.user-card{border:1px solid var(--line);border-radius:13px;padding:13px;margin-bottom:10px}
+.user-top{display:flex;align-items:center;gap:10px}
+.user-avatar{width:37px;height:37px;border-radius:50%;background:var(--stone);display:grid;place-items:center;flex-shrink:0;font-size:13px;font-weight:700}
+.user-main{min-width:0;flex:1}
+.user-name{font-size:12px;font-weight:700;overflow-wrap:anywhere}
+.user-email{font-size:10px;color:var(--muted);overflow-wrap:anywhere}
+.user-date{font-size:9px;color:var(--muted);margin-top:3px}
+.user-info{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.user-info-label{font-size:9px;color:var(--muted)}
+.user-info-value{font-size:10px;font-weight:600;overflow-wrap:anywhere;margin-top:3px}
+.user-count{background:var(--paper);border-radius:8px;padding:5px 8px;font-size:9px;font-weight:600;white-space:nowrap}
+.users-hint{font-size:10px;color:var(--muted);margin:9px 0 13px}
 footer{
-  position:fixed;
-  bottom:0;
-  left:50%;
-  transform:translateX(-50%);
-  width:min(520px,100%);
-  height:70px;
-  background:#fff;
-  border-top:1px solid var(--line);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:12px;
-  padding:0 20px;
-  z-index:9;
+  position:fixed;bottom:0;left:50%;transform:translateX(-50%);
+  width:min(520px,100%);height:70px;background:#fff;border-top:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;z-index:9
 }
 .footer-btn{
-  height:44px;
-  min-width:125px;
-  padding:0 22px;
-  border:1px solid var(--line);
-  border-radius:13px;
-  background:#fff;
-  color:var(--black);
-  font-size:12px;
-  font-weight:600;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  transition:background .2s,color .2s,border-color .2s;
+  height:44px;flex:1;min-width:0;padding:0 8px;border:1px solid var(--line);
+  border-radius:13px;background:#fff;color:var(--black);font-size:11px;font-weight:600;
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  transition:background .2s,color .2s,border-color .2s
 }
-.footer-btn svg{width:17px;height:17px}
-.footer-btn.active{
-  background:var(--black);
-  color:#fff;
-  border-color:var(--black);
-}
+.footer-btn svg{width:16px;height:16px;flex-shrink:0}
+.footer-btn.active{background:var(--black);color:#fff;border-color:var(--black)}
 .hidden{display:none!important}
-
 @media(max-width:380px){
  main{padding:17px}
  header{padding:0 17px}
@@ -138,13 +128,11 @@ footer{
  .field input{padding:0 6px;font-size:11px}
  .request-actions{gap:4px}
  .pill{padding:7px 9px}
- footer{gap:8px;padding:0 17px}
- .footer-btn{flex:1;min-width:0;padding:0 12px}
+ footer{gap:6px;padding:0 10px}
+ .footer-btn{padding:0 5px;font-size:10px;gap:4px}
+ .footer-btn svg{width:15px;height:15px}
 }
 </style>
-<!-- CSS_ADSBLOCK_START -->
-<link rel="stylesheet" href="https://adblockers.opera-mini.net/css_block/default-domainless.css" type="text/css" />
-<!-- CSS_ADSBLOCK_END -->
 </head>
 <body>
 <div class="app">
@@ -255,6 +243,21 @@ footer{
       <div id="requestsList"><div class="empty">Loading requests...</div></div>
     </div>
   </section>
+
+  <section id="usersView" class="hidden">
+    <h1 class="page-title">Users</h1>
+    <p class="page-subtitle">Recently activated accounts and user records.</p>
+
+    <div class="panel">
+      <div class="search-row">
+        <input class="search-input" id="userEmailSearch" type="email" placeholder="Search by email address">
+        <button class="search-btn" id="searchUsers">Search</button>
+      </div>
+      <p class="users-hint" id="usersHint">Showing the 15 most recently activated users.</p>
+    </div>
+
+    <div id="usersList"><div class="empty">Open Users to load records.</div></div>
+  </section>
 </main>
 
 <footer>
@@ -272,6 +275,15 @@ footer{
     </svg>
     Payouts
   </button>
+
+  <button class="footer-btn" id="usersButton" type="button">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="9" cy="8" r="3.5"/>
+      <path d="M2.5 20c.5-3.5 2.7-5.5 6.5-5.5s6 2 6.5 5.5"/>
+      <path d="M16 5.2a3.5 3.5 0 0 1 0 6.7M17 14.5c2.8.5 4.2 2.3 4.5 5.5"/>
+    </svg>
+    Users
+  </button>
 </footer>
 
 <div class="toast" id="toast"></div>
@@ -282,6 +294,7 @@ footer{
   const $ = id => document.getElementById(id);
   const SETTINGS_API = "/api/admin-settings";
   const WITHDRAWALS_API = "/api/withdrawals";
+  const USERS_API = "/api/users";
 
   let settings = {
     litePrice:3500, proPrice:5500, creatorPrice:10500,
@@ -291,6 +304,9 @@ footer{
 
   let requests = [];
   let activeFilter = "all";
+  let currentPage = "home";
+  let usersLoaded = false;
+  let userSearchMode = false;
 
   function toast(message){
     const el=$("toast");
@@ -389,29 +405,24 @@ footer{
               <path d="M5 20c.5-3.5 3-5.5 7-5.5s6.5 2 7 5.5"/>
             </svg>
           </div>
-
           <div class="request-user">
             <div class="request-name">${escapeHtml(r.username||r.fullName||"User")}</div>
             <div class="request-email">${escapeHtml(r.email||"")}</div>
             <div class="request-time">${escapeHtml(r.createdAt?new Date(r.createdAt).toLocaleString():"")}</div>
           </div>
-
           <div>
             <div class="request-amount">${formatMoney(r.amount)}</div>
             <div class="request-wallet">${escapeHtml(r.wallet||"Status Wallet")}</div>
           </div>
         </div>
-
         <div class="request-actions">
           <span class="status ${statusClass}">${escapeHtml(status)}</span>
           <button class="pill open-btn" data-open="${id}">Open</button>
-
           ${status.toLowerCase()==="pending"?`
             <button class="pill approve-btn" data-approve="${id}">Approve</button>
             <button class="pill reject-btn" data-reject="${id}">Reject</button>
           `:""}
         </div>
-
         <div class="details" id="details-${id}">
           <div class="detail-line"><strong>Bank:</strong> ${escapeHtml(bank.bank||"—")}</div>
           <div class="detail-line"><strong>Account name:</strong> ${escapeHtml(bank.name||"—")}</div>
@@ -447,9 +458,93 @@ footer{
     }
   }
 
+  function formatDate(value){
+    if(!value)return "—";
+    const date=new Date(value);
+    if(Number.isNaN(date.getTime()))return "—";
+    return date.toLocaleString("en-NG",{
+      dateStyle:"medium",
+      timeStyle:"short",
+      timeZone:"Africa/Lagos"
+    });
+  }
+
+  function renderUsers(users){
+    const list=$("usersList");
+
+    if(!Array.isArray(users)||!users.length){
+      list.innerHTML='<div class="empty">No activated users found.</div>';
+      return;
+    }
+
+    list.innerHTML=users.map(user=>{
+      const username=String(user.username||"User");
+      const initial=escapeHtml(username.charAt(0).toUpperCase());
+      const referrals=Number(user.referralCount||0);
+
+      return `
+        <article class="user-card">
+          <div class="user-top">
+            <div class="user-avatar">${initial}</div>
+            <div class="user-main">
+              <div class="user-name">${escapeHtml(username)}</div>
+              <div class="user-email">${escapeHtml(user.email||"—")}</div>
+              <div class="user-date">Activated: ${escapeHtml(formatDate(user.activatedAt))}</div>
+            </div>
+            <span class="user-count">${referrals} ${referrals===1?"ref":"refs"}</span>
+          </div>
+          <div class="user-info">
+            <div>
+              <div class="user-info-label">Referrer username</div>
+              <div class="user-info-value">${escapeHtml(user.referrerUsername||"—")}</div>
+            </div>
+            <div>
+              <div class="user-info-label">Total referrals</div>
+              <div class="user-info-value">${referrals.toLocaleString()}</div>
+            </div>
+          </div>
+        </article>`;
+    }).join("");
+  }
+
+  async function loadUsers(email=""){
+    const button=$("searchUsers");
+    const list=$("usersList");
+
+    button.disabled=true;
+    button.textContent="Loading...";
+    list.innerHTML='<div class="empty">Loading user records...</div>';
+
+    try{
+      const url=email
+        ? `${USERS_API}?email=${encodeURIComponent(email)}`
+        : USERS_API;
+
+      const data=await api(url);
+      renderUsers(data.users||[]);
+      usersLoaded=true;
+      userSearchMode=!!email;
+
+      $("usersHint").textContent=email
+        ? `Search results for: ${email}`
+        : "Showing the 15 most recently activated users.";
+    }catch(error){
+      list.innerHTML='<div class="empty">Unable to load users. Please try again.</div>';
+      toast(error.message||"Unable to load users");
+    }finally{
+      button.disabled=false;
+      button.textContent="Search";
+    }
+  }
+
   async function refresh(){
     try{
-      await Promise.all([loadSettings(),loadRequests()]);
+      const tasks=[loadSettings(),loadRequests()];
+      await Promise.all(tasks);
+
+      if(currentPage==="users"){
+        await loadUsers(userSearchMode?$("userEmailSearch").value.trim():"");
+      }
     }catch(error){
       toast(error.message||"Unable to load admin data");
       $("requestsList").innerHTML='<div class="empty">Unable to load requests. Try refreshing.</div>';
@@ -457,25 +552,61 @@ footer{
   }
 
   function showPage(page){
-    const isHome=page==="home";
+    currentPage=page;
 
-    $("dashboardView").classList.toggle("hidden",!isHome);
-    $("payoutsView").classList.toggle("hidden",isHome);
+    $("dashboardView").classList.toggle("hidden",page!=="home");
+    $("payoutsView").classList.toggle("hidden",page!=="payouts");
+    $("usersView").classList.toggle("hidden",page!=="users");
 
-    $("homeButton").classList.toggle("active",isHome);
-    $("payoutsButton").classList.toggle("active",!isHome);
+    $("homeButton").classList.toggle("active",page==="home");
+    $("payoutsButton").classList.toggle("active",page==="payouts");
+    $("usersButton").classList.toggle("active",page==="users");
 
-    if(isHome){
-      $("homeButton").setAttribute("aria-current","page");
-      $("payoutsButton").removeAttribute("aria-current");
-    }else{
-      $("payoutsButton").setAttribute("aria-current","page");
-      $("homeButton").removeAttribute("aria-current");
+    ["homeButton","payoutsButton","usersButton"].forEach(id=>{
+      if(id===`${page}Button`){
+        $(id).setAttribute("aria-current","page");
+      }else{
+        $(id).removeAttribute("aria-current");
+      }
+    });
+
+    if(page==="users"&&!usersLoaded){
+      loadUsers();
     }
   }
 
   $("homeButton").addEventListener("click",()=>showPage("home"));
   $("payoutsButton").addEventListener("click",()=>showPage("payouts"));
+  $("usersButton").addEventListener("click",()=>showPage("users"));
+
+  $("searchUsers").addEventListener("click",()=>{
+    const email=$("userEmailSearch").value.trim();
+
+    if(!email){
+      loadUsers();
+      return;
+    }
+
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      toast("Enter a valid email address");
+      return;
+    }
+
+    loadUsers(email);
+  });
+
+  $("userEmailSearch").addEventListener("keydown",event=>{
+    if(event.key==="Enter"){
+      event.preventDefault();
+      $("searchUsers").click();
+    }
+  });
+
+  $("userEmailSearch").addEventListener("input",()=>{
+    if(!$("userEmailSearch").value.trim()&&userSearchMode){
+      loadUsers();
+    }
+  });
 
   $("savePrices").addEventListener("click",async()=>{
     const values={
