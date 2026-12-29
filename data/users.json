@@ -17045,7 +17045,16 @@
     "passwordSalt": "853c610f1a1ac3b17216ee1f5b7cd7fe",
     "passwordHash": "9ebb76ccd70e800e9646299e183c28a440a8b4a5a9b37bc939857ed76c4fac0923d8a249fafc2239c73923a49e8d55074e0787e86365edb3906ea89920cfe730",
     "activated": true,
-    "activatedAt": "2026-12-27T14:28:26.483Z"
+    "activatedAt": "2026-12-27T14:28:26.483Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-29_b-milo",
+        "brandId": "b-milo",
+        "amount": 750,
+        "creditedAt": "2026-12-29T12:21:08.068Z"
+      }
+    ],
+    "totalBalance": 750
   },
   {
     "id": "8b0ac306f4492b6869e1a6fba772d143180ac5fac2e131cfd4eb5a8b28aa1fe6",
