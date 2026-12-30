@@ -13648,9 +13648,15 @@
         "brandId": "b-cocacola",
         "amount": 750,
         "creditedAt": "2026-12-30T01:30:48.611Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-google",
+        "brandId": "b-google",
+        "amount": 750,
+        "creditedAt": "2026-12-30T01:30:55.110Z"
       }
     ],
-    "totalBalance": 12750,
+    "totalBalance": 13500,
     "referrals": [
       {
         "username": "pippppo",
