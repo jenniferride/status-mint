@@ -2566,17 +2566,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T22:26:14.938Z"
+      },
+      {
+        "username": "semilore234",
+        "email": "semiloretaopede@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798613394177-88eddd26cc8c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T06:52:50.112Z"
       }
     ],
-    "salesBalance": 405460,
-    "referralEarnings": 405460,
+    "salesBalance": 407385,
+    "referralEarnings": 407385,
     "referralStats": {
-      "activatedFriends": 166,
-      "friendsJoined": 166,
-      "qualified": 166,
+      "activatedFriends": 167,
+      "friendsJoined": 167,
+      "qualified": 167,
       "pending": 0,
-      "totalEarnings": 405460,
-      "todayEarnings": 30800,
+      "totalEarnings": 407385,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4569,6 +4581,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T22:26:14.938Z"
+        },
+        {
+          "username": "semilore234",
+          "email": "semiloretaopede@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798613394177-88eddd26cc8c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T06:52:50.112Z"
         }
       ]
     }
@@ -22316,5 +22340,19 @@
       }
     ],
     "totalBalance": 7500
+  },
+  {
+    "id": "0cda42cb942642e12d85e0b0b52e8f37a855fcbbe56ce2b73806c0c4e4bd9b9f",
+    "fullName": "Taopede Semilore",
+    "email": "semiloretaopede@gmail.com",
+    "username": "semilore234",
+    "phone": "08102811252",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798613394177-88eddd26cc8c",
+    "passwordSalt": "76525de95e50b7dce33dd5edb0d1272f",
+    "passwordHash": "bb766b96a72f51a80233eaefe8ddfe3443503148b66ea361e013fb833215e84e51c42a9aa394c693ded543e7a9973e3fbe2b2769dbe3e3a38a30b45b47cf36f4",
+    "activated": true,
+    "activatedAt": "2026-12-30T06:52:50.112Z"
   }
 ]
