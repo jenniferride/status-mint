@@ -7758,9 +7758,15 @@
         "brandId": "b-chowdeck",
         "amount": 750,
         "creditedAt": "2026-12-30T08:16:41.353Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 750,
+        "creditedAt": "2026-12-30T08:17:01.691Z"
       }
     ],
-    "totalBalance": 40250
+    "totalBalance": 41000
   },
   {
     "id": "26cec70ce952b61efcc0233989f092fa2dfc6f5f7685a068fda5e6f156c78421",
