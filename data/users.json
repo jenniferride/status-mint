@@ -2578,17 +2578,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T06:52:50.112Z"
+      },
+      {
+        "username": "precious",
+        "email": "oluwafunmikeoluwashindaraa@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798622477366-d2731ddcf106",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T09:24:22.885Z"
       }
     ],
-    "salesBalance": 407385,
-    "referralEarnings": 407385,
+    "salesBalance": 409310,
+    "referralEarnings": 409310,
     "referralStats": {
-      "activatedFriends": 167,
-      "friendsJoined": 167,
-      "qualified": 167,
+      "activatedFriends": 168,
+      "friendsJoined": 168,
+      "qualified": 168,
       "pending": 0,
-      "totalEarnings": 407385,
-      "todayEarnings": 1925,
+      "totalEarnings": 409310,
+      "todayEarnings": 3850,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4593,6 +4605,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T06:52:50.112Z"
+        },
+        {
+          "username": "precious",
+          "email": "oluwafunmikeoluwashindaraa@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798622477366-d2731ddcf106",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T09:24:22.885Z"
         }
       ]
     }
@@ -23061,5 +23085,19 @@
     "passwordHash": "123d065fdaedbd999c4da9599f01bb453b921f153946cc01586b900ae53017bee8c78cf986100730b2b220fb99339c33220669a957d1d032407ba15263723b27",
     "activated": true,
     "activatedAt": "2026-12-30T09:19:56.871Z"
+  },
+  {
+    "id": "22c3efc44736bca4a4e6b65bf87bb530968563d051f20914a5eb797bb5622194",
+    "fullName": "Akinosi oluwafunmike oluwashindara",
+    "email": "oluwafunmikeoluwashindaraa@gmail.com",
+    "username": "precious",
+    "phone": "08056462551",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798622477366-d2731ddcf106",
+    "passwordSalt": "5851e9a4e80a33b14b4df3c23791a4e4",
+    "passwordHash": "1740797891b4f66e35397d52a011e11541f131727ddf2492a6adf21e522d7d2aac74339b0fd2d715c219a4b112abd696c54513d19790e1ab4db3e262e84c3cf8",
+    "activated": true,
+    "activatedAt": "2026-12-30T09:24:22.885Z"
   }
 ]
