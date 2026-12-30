@@ -20121,9 +20121,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-29T10:11:32.528Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 750,
+        "creditedAt": "2026-12-30T07:22:53.382Z"
       }
     ],
-    "totalBalance": 3000
+    "totalBalance": 3750
   },
   {
     "id": "5c1bf75b7879de1adc41689832f936caf01c7856e4c00c75453d478b9b22f500",
