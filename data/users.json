@@ -23224,6 +23224,15 @@
     "passwordSalt": "8ff835f1e93868ea99a09e790831bf9c",
     "passwordHash": "1488a5827a622d018660ea0753d6f7776895ad0b81929f88707014bec285ac5a2df1cdf1a33ae7c8f3b82204402f552867560d92aaa72b551479fb6331a33bd3",
     "activated": true,
-    "activatedAt": "2026-12-30T09:31:16.550Z"
+    "activatedAt": "2026-12-30T09:31:16.550Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-30_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 750,
+        "creditedAt": "2026-12-30T09:31:40.677Z"
+      }
+    ],
+    "totalBalance": 750
   }
 ]
