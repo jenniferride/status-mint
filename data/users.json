@@ -21303,9 +21303,15 @@
         "brandId": "b-jumia",
         "amount": 750,
         "creditedAt": "2026-12-30T07:48:23.483Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2026-12-30T07:48:30.845Z"
       }
     ],
-    "totalBalance": 15000
+    "totalBalance": 15750
   },
   {
     "id": "e46e1a8c7ee152a887957d7e0b2d5f6cfc05a7a9ddaf8ee690a69be0e2ca9137",
