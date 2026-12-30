@@ -20217,9 +20217,15 @@
         "brandId": "b-paystack",
         "amount": 750,
         "creditedAt": "2026-12-29T00:24:26.638Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 750,
+        "creditedAt": "2026-12-30T05:58:01.173Z"
       }
     ],
-    "totalBalance": 3000
+    "totalBalance": 3750
   },
   {
     "id": "2df2cf70daa31708cfd6823cebfa02749d18a9928f8443e248aa0cdacc1848de",
