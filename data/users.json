@@ -5779,9 +5779,15 @@
         "brandId": "b-netflix",
         "amount": 750,
         "creditedAt": "2026-12-30T00:44:36.427Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 750,
+        "creditedAt": "2026-12-30T00:44:54.500Z"
       }
     ],
-    "totalBalance": 41000
+    "totalBalance": 41750
   },
   {
     "id": "3ace13504bb2857ecb5d0a01abd6f4683fa73ab3dc4a68779aea45c102670e7e",
