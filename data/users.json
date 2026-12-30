@@ -20535,17 +20535,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T06:35:30.125Z"
+      },
+      {
+        "username": "emma",
+        "email": "emmanuelgabrielfelix001@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798658991050-08fc958c1fdf",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T19:33:39.610Z"
       }
     ],
-    "salesBalance": 3025,
-    "referralEarnings": 3025,
+    "salesBalance": 4950,
+    "referralEarnings": 4950,
     "referralStats": {
-      "activatedFriends": 1,
-      "friendsJoined": 1,
-      "qualified": 1,
+      "activatedFriends": 2,
+      "friendsJoined": 2,
+      "qualified": 2,
       "pending": 0,
-      "totalEarnings": 3025,
-      "todayEarnings": 3025,
+      "totalEarnings": 4950,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "msuur",
@@ -20558,6 +20570,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T06:35:30.125Z"
+        },
+        {
+          "username": "emma",
+          "email": "emmanuelgabrielfelix001@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798658991050-08fc958c1fdf",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T19:33:39.610Z"
         }
       ]
     },
@@ -25072,5 +25096,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "d946b1379793e8533a69aff4a41c3376fce4a0b8df37f9645493cc7744a6f79c",
+    "fullName": "Emmanuel Alex Gabriel",
+    "email": "emmanuelgabrielfelix001@gmail.com",
+    "username": "emma",
+    "phone": "09078260313",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798658991050-08fc958c1fdf",
+    "passwordSalt": "9058e28051ea27b7612d0b0bc0cb5172",
+    "passwordHash": "5761724f05c0d138c5ce25485238b0c4a0d7416816a3e47540e874a51ef349960060a24bef024ec5e6608ded3ba939057c5839f9634b36a3d9893974b734346a",
+    "activated": true,
+    "activatedAt": "2026-12-30T19:33:39.610Z"
   }
 ]
