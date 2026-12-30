@@ -24407,17 +24407,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T15:34:25.479Z"
+      },
+      {
+        "username": "exboy",
+        "email": "oyewalekorede32@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798645140839-2641e2364ee3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T15:41:19.651Z"
       }
     ],
-    "salesBalance": 4950,
-    "referralEarnings": 4950,
+    "salesBalance": 6875,
+    "referralEarnings": 6875,
     "referralStats": {
-      "activatedFriends": 2,
-      "friendsJoined": 2,
-      "qualified": 2,
+      "activatedFriends": 3,
+      "friendsJoined": 3,
+      "qualified": 3,
       "pending": 0,
-      "totalEarnings": 4950,
-      "todayEarnings": 4950,
+      "totalEarnings": 6875,
+      "todayEarnings": 6875,
       "referrals": [
         {
           "username": "coco_",
@@ -24442,6 +24454,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T15:34:25.479Z"
+        },
+        {
+          "username": "exboy",
+          "email": "oyewalekorede32@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798645140839-2641e2364ee3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T15:41:19.651Z"
         }
       ]
     }
@@ -24517,5 +24541,19 @@
     "passwordHash": "caf508febce5a78ed0a9d59fcd1ec3f93f5bed35daae46a929966db96a431bef61c91cd8cd5d5fe175553e62956020f9cc95390ab0f35e2349db3b0b1be55c09",
     "activated": true,
     "activatedAt": "2026-12-30T15:34:25.479Z"
+  },
+  {
+    "id": "73f08b93987b6d2a81770f0539287b13b6a8c002f22c0c40f8e4a301f1bd6db3",
+    "fullName": "exboy exboy",
+    "email": "oyewalekorede32@gmail.com",
+    "username": "exboy",
+    "phone": "09158016634",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798645140839-2641e2364ee3",
+    "passwordSalt": "1b85baffe939daeda6b3f930d61b3d6c",
+    "passwordHash": "446a669332fdfeb73e5d369ce42bc2eca5a1ada45536acabbe4896163c5ec1fe43467151fad3b2775e8eff3b2bc50d364ca1ea864d0c030ddafc1790605a0d61",
+    "activated": true,
+    "activatedAt": "2026-12-30T15:41:19.651Z"
   }
 ]
