@@ -11483,17 +11483,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-29T22:49:50.926Z"
+      },
+      {
+        "username": "amarachivera",
+        "email": "amarachivera188@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798634749341-1756099c896d",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T12:49:20.170Z"
       }
     ],
-    "salesBalance": 111375,
-    "referralEarnings": 111375,
+    "salesBalance": 113300,
+    "referralEarnings": 113300,
     "referralStats": {
-      "activatedFriends": 35,
-      "friendsJoined": 35,
-      "qualified": 35,
+      "activatedFriends": 36,
+      "friendsJoined": 36,
+      "qualified": 36,
       "pending": 0,
-      "totalEarnings": 111375,
-      "todayEarnings": 3025,
+      "totalEarnings": 113300,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "bigfave",
@@ -11914,6 +11926,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-29T22:49:50.926Z"
+        },
+        {
+          "username": "amarachivera",
+          "email": "amarachivera188@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798634749341-1756099c896d",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T12:49:20.170Z"
         }
       ]
     },
@@ -23901,5 +23925,19 @@
       }
     ],
     "totalBalance": 3750
+  },
+  {
+    "id": "abf946122ec0b8528f45470c59761cae0427b260a9f6f4d670bdf433f465b721",
+    "fullName": "Amarachi Vera",
+    "email": "amarachivera188@gmail.com",
+    "username": "amarachivera",
+    "phone": "09159310642",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798634749341-1756099c896d",
+    "passwordSalt": "450dfb8e54009c57b9c453a60fd409a1",
+    "passwordHash": "92572c368206d0c9cdac4050d2d69ddc40bfbbf6046827ea3ca440b6cda653fc3132ad1bf3cbdaf4ba976b274a40256628e6d21aa6ea8f15d804ccdeb80d3cc1",
+    "activated": true,
+    "activatedAt": "2026-12-30T12:49:20.170Z"
   }
 ]
