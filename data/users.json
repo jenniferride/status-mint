@@ -2602,17 +2602,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T09:31:16.550Z"
+      },
+      {
+        "username": "onyinyechi",
+        "email": "fonyinyechi713@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798624447376-5206ec3d1c78",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T09:58:26.357Z"
       }
     ],
-    "salesBalance": 411235,
-    "referralEarnings": 411235,
+    "salesBalance": 414260,
+    "referralEarnings": 414260,
     "referralStats": {
-      "activatedFriends": 169,
-      "friendsJoined": 169,
-      "qualified": 169,
+      "activatedFriends": 170,
+      "friendsJoined": 170,
+      "qualified": 170,
       "pending": 0,
-      "totalEarnings": 411235,
-      "todayEarnings": 5775,
+      "totalEarnings": 414260,
+      "todayEarnings": 8800,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4641,6 +4653,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T09:31:16.550Z"
+        },
+        {
+          "username": "onyinyechi",
+          "email": "fonyinyechi713@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798624447376-5206ec3d1c78",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T09:58:26.357Z"
         }
       ]
     }
@@ -23432,5 +23456,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "db363cc975be53611e26631935fb8a87856a6b5c6b5b3e64a88dba2f5996ff5f",
+    "fullName": "Onyinyechi favour",
+    "email": "fonyinyechi713@gmail.com",
+    "username": "onyinyechi",
+    "phone": "08033438293",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798624447376-5206ec3d1c78",
+    "passwordSalt": "3e0fe6388b56eab4c4f223778903a910",
+    "passwordHash": "fa9dcc74cd8b80480f64c050750f43f61d002eaade245053f3dd22e7d6901d38ddeb5b805cb5122c813a588c9204b4339ec9c55fa009484ac96cdf78e82404aa",
+    "activated": true,
+    "activatedAt": "2026-12-30T09:58:26.357Z"
   }
 ]
