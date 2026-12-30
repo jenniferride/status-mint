@@ -2614,17 +2614,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T09:58:26.357Z"
+      },
+      {
+        "username": "topafo",
+        "email": "olutopeolajide@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798631867372-109b7065bf7f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T12:00:10.536Z"
       }
     ],
-    "salesBalance": 414260,
-    "referralEarnings": 414260,
+    "salesBalance": 417285,
+    "referralEarnings": 417285,
     "referralStats": {
-      "activatedFriends": 170,
-      "friendsJoined": 170,
-      "qualified": 170,
+      "activatedFriends": 171,
+      "friendsJoined": 171,
+      "qualified": 171,
       "pending": 0,
-      "totalEarnings": 414260,
-      "todayEarnings": 8800,
+      "totalEarnings": 417285,
+      "todayEarnings": 11825,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4665,6 +4677,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T09:58:26.357Z"
+        },
+        {
+          "username": "topafo",
+          "email": "olutopeolajide@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798631867372-109b7065bf7f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T12:00:10.536Z"
         }
       ]
     }
@@ -23746,5 +23770,19 @@
       }
     ],
     "totalBalance": 3750
+  },
+  {
+    "id": "139a32e0caf36c29b5af2129e19f90842fa02cf47d9c7abc2662580b04ba532e",
+    "fullName": "Olutope Afolayan",
+    "email": "olutopeolajide@gmail.com",
+    "username": "topafo",
+    "phone": "08065825949",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798631867372-109b7065bf7f",
+    "passwordSalt": "5720a8946a850c50bd27d6ac7cfea0bf",
+    "passwordHash": "0594aa9b61b2925e48f526ba6b7e1a855ca4da57ad234a9706b19ef0b0ae8b19e0147b8830f6c198e2e6a9824e2a4b3848a7598bd67482166011869a8d2ab172",
+    "activated": true,
+    "activatedAt": "2026-12-30T12:00:10.536Z"
   }
 ]
