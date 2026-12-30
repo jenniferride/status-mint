@@ -24327,7 +24327,45 @@
     "passwordSalt": "e8c7c9e5b60412045bf6a3f19aeb18ee",
     "passwordHash": "a96350b7c70af6044fbad6b3857fb0b3db3f8770720e74b0906c72befacae7196cc772db327e5cf9e1938b1dd2fdc31237c5bfc571e5b5935fe3f5a167c23595",
     "activated": true,
-    "activatedAt": "2026-12-30T13:42:07.074Z"
+    "activatedAt": "2026-12-30T13:42:07.074Z",
+    "referrals": [
+      {
+        "username": "coco_",
+        "email": "maryigoche760@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798642057216-7030a5c51619",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T14:50:25.204Z"
+      }
+    ],
+    "salesBalance": 1925,
+    "referralEarnings": 1925,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 1925,
+      "todayEarnings": 1925,
+      "referrals": [
+        {
+          "username": "coco_",
+          "email": "maryigoche760@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798642057216-7030a5c51619",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T14:50:25.204Z"
+        }
+      ]
+    }
   },
   {
     "id": "3f13f90df040dbda60c292ed8d25af16aadf7c54b3d8d4bcab4864b4b96c698b",
@@ -24357,5 +24395,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "06ff889a6fac080f863693dd313e0623c0f29972eae80a83642dd0665e8aacbe",
+    "fullName": "Mary enuwa igoche",
+    "email": "maryigoche760@gmail.com",
+    "username": "coco_",
+    "phone": "07031279801",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798642057216-7030a5c51619",
+    "passwordSalt": "b5b336d4c889d9b6131f656c180ef1f1",
+    "passwordHash": "f6b131922e30870041ea2ac6b014ec74a54592b07dfeeb7f2cc7018262b5729813e15f6ef78c5f30318ff3c6a079f300a9c443372a9ba1931ab6b0735326cf8d",
+    "activated": true,
+    "activatedAt": "2026-12-30T14:50:25.204Z"
   }
 ]
