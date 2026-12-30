@@ -2662,17 +2662,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T18:12:44.392Z"
+      },
+      {
+        "username": "nikkyola",
+        "email": "taiwomotunrayo4real@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798655750569-ff0bfdfdf098",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T18:40:21.379Z"
       }
     ],
-    "salesBalance": 423060,
-    "referralEarnings": 423060,
+    "salesBalance": 424985,
+    "referralEarnings": 424985,
     "referralStats": {
-      "activatedFriends": 174,
-      "friendsJoined": 174,
-      "qualified": 174,
+      "activatedFriends": 175,
+      "friendsJoined": 175,
+      "qualified": 175,
       "pending": 0,
-      "totalEarnings": 423060,
-      "todayEarnings": 17600,
+      "totalEarnings": 424985,
+      "todayEarnings": 19525,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4761,6 +4773,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T18:12:44.392Z"
+        },
+        {
+          "username": "nikkyola",
+          "email": "taiwomotunrayo4real@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798655750569-ff0bfdfdf098",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T18:40:21.379Z"
         }
       ]
     }
@@ -24876,5 +24900,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "e762fe4f7a677e73f4c3e4bcb63b3c5d115a17241b465351de0b112adfac5426",
+    "fullName": "Taiwo motunrayo Deborah",
+    "email": "taiwomotunrayo4real@gmail.com",
+    "username": "nikkyola",
+    "phone": "09031555916",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798655750569-ff0bfdfdf098",
+    "passwordSalt": "08462bf7ab31aa3d5093fd4751bb9ab4",
+    "passwordHash": "beb68775d1718bf51adaeabf243ac699d178cdc01dad7f42c82d449e5dadff58770427b4c7a16eb26e8cdcb60c68f18e96105f0a8206860c39e782a1cc203ec2",
+    "activated": true,
+    "activatedAt": "2026-12-30T18:40:21.379Z"
   }
 ]
