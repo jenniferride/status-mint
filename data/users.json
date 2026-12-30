@@ -23005,5 +23005,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "130e7197e983e40cd815bbfe3ac63b2c65deddcf8069c45fd41e4691bdfac710",
+    "fullName": "Gift Musa",
+    "email": "giftmusa333@gmail.com",
+    "username": "gifted001",
+    "phone": "08075337654",
+    "plan": "creator",
+    "amount": 100,
+    "paymentReference": "SM-1798622347788-a4dd82e8e7b7",
+    "passwordSalt": "f2b17622494b3431aef9c1af4093a1b6",
+    "passwordHash": "123d065fdaedbd999c4da9599f01bb453b921f153946cc01586b900ae53017bee8c78cf986100730b2b220fb99339c33220669a957d1d032407ba15263723b27",
+    "activated": true,
+    "activatedAt": "2026-12-30T09:19:56.871Z"
   }
 ]
