@@ -18892,9 +18892,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-29T03:18:39.024Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-milo",
+        "brandId": "b-milo",
+        "amount": 750,
+        "creditedAt": "2026-12-30T06:25:25.343Z"
       }
     ],
-    "totalBalance": 3000,
+    "totalBalance": 3750,
     "referrals": [
       {
         "username": "msuur",
