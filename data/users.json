@@ -2626,17 +2626,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T12:00:10.536Z"
+      },
+      {
+        "username": "coachnetife",
+        "email": "bajoke055@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798638062599-146afb94f173",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T13:42:07.074Z"
       }
     ],
-    "salesBalance": 417285,
-    "referralEarnings": 417285,
+    "salesBalance": 419210,
+    "referralEarnings": 419210,
     "referralStats": {
-      "activatedFriends": 171,
-      "friendsJoined": 171,
-      "qualified": 171,
+      "activatedFriends": 172,
+      "friendsJoined": 172,
+      "qualified": 172,
       "pending": 0,
-      "totalEarnings": 417285,
-      "todayEarnings": 11825,
+      "totalEarnings": 419210,
+      "todayEarnings": 13750,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4689,6 +4701,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T12:00:10.536Z"
+        },
+        {
+          "username": "coachnetife",
+          "email": "bajoke055@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798638062599-146afb94f173",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T13:42:07.074Z"
         }
       ]
     }
@@ -24122,5 +24146,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "0b37d0f1e9007378b9ea7a3f00fb843b0a783d8d562c34d8a979b6593b94e45b",
+    "fullName": "Boluwatife ajoke",
+    "email": "bajoke055@gmail.com",
+    "username": "coachnetife",
+    "phone": "09012312337",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798638062599-146afb94f173",
+    "passwordSalt": "e8c7c9e5b60412045bf6a3f19aeb18ee",
+    "passwordHash": "a96350b7c70af6044fbad6b3857fb0b3db3f8770720e74b0906c72befacae7196cc772db327e5cf9e1938b1dd2fdc31237c5bfc571e5b5935fe3f5a167c23595",
+    "activated": true,
+    "activatedAt": "2026-12-30T13:42:07.074Z"
   }
 ]
