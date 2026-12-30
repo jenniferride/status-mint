@@ -2674,17 +2674,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T18:40:21.379Z"
+      },
+      {
+        "username": "katarina",
+        "email": "pokon4195@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798655961768-e5980c073c24",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T18:42:24.388Z"
       }
     ],
-    "salesBalance": 424985,
-    "referralEarnings": 424985,
+    "salesBalance": 426910,
+    "referralEarnings": 426910,
     "referralStats": {
-      "activatedFriends": 175,
-      "friendsJoined": 175,
-      "qualified": 175,
+      "activatedFriends": 176,
+      "friendsJoined": 176,
+      "qualified": 176,
       "pending": 0,
-      "totalEarnings": 424985,
-      "todayEarnings": 19525,
+      "totalEarnings": 426910,
+      "todayEarnings": 21450,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4785,6 +4797,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T18:40:21.379Z"
+        },
+        {
+          "username": "katarina",
+          "email": "pokon4195@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798655961768-e5980c073c24",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T18:42:24.388Z"
         }
       ]
     }
@@ -24923,5 +24947,19 @@
       }
     ],
     "totalBalance": 750
+  },
+  {
+    "id": "0f159cd3e4dbfefd39f8123199aaf6941f20c83fc9d9e60447f93ce4aebd853b",
+    "fullName": "Peace Okon",
+    "email": "pokon4195@gmail.com",
+    "username": "katarina",
+    "phone": "09032341158",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798655961768-e5980c073c24",
+    "passwordSalt": "936affb8b6f32b09740e0e3137d82855",
+    "passwordHash": "da70e4be50ef5c91a1b57ffcc53f96d9936d664c966570fbcc7a966388a7af0cc1d54e1eaff6ba54e5d592361c48bae57271553ce3def78ba7eb77681227af46",
+    "activated": true,
+    "activatedAt": "2026-12-30T18:42:24.388Z"
   }
 ]
