@@ -2638,17 +2638,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T13:42:07.074Z"
+      },
+      {
+        "username": "vikky_ria1",
+        "email": "ezechistephanieifeoma@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798639479079-ba9d9695f079",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T14:07:42.828Z"
       }
     ],
-    "salesBalance": 419210,
-    "referralEarnings": 419210,
+    "salesBalance": 421135,
+    "referralEarnings": 421135,
     "referralStats": {
-      "activatedFriends": 172,
-      "friendsJoined": 172,
-      "qualified": 172,
+      "activatedFriends": 173,
+      "friendsJoined": 173,
+      "qualified": 173,
       "pending": 0,
-      "totalEarnings": 419210,
-      "todayEarnings": 13750,
+      "totalEarnings": 421135,
+      "todayEarnings": 15675,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4713,6 +4725,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T13:42:07.074Z"
+        },
+        {
+          "username": "vikky_ria1",
+          "email": "ezechistephanieifeoma@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798639479079-ba9d9695f079",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T14:07:42.828Z"
         }
       ]
     }
@@ -24196,5 +24220,19 @@
     "passwordHash": "a96350b7c70af6044fbad6b3857fb0b3db3f8770720e74b0906c72befacae7196cc772db327e5cf9e1938b1dd2fdc31237c5bfc571e5b5935fe3f5a167c23595",
     "activated": true,
     "activatedAt": "2026-12-30T13:42:07.074Z"
+  },
+  {
+    "id": "3f13f90df040dbda60c292ed8d25af16aadf7c54b3d8d4bcab4864b4b96c698b",
+    "fullName": "Stephanie Victoria",
+    "email": "ezechistephanieifeoma@gmail.com",
+    "username": "vikky_ria1",
+    "phone": "09013439208",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798639479079-ba9d9695f079",
+    "passwordSalt": "15ae139c112f3ea0a7d5c95951a811d5",
+    "passwordHash": "bd0f4e5a831c2d2c4feca04f9f0111b368f75462a29df4d4165f84f86bacdbae756c6807efd520bb140d7b98303bbcc0895a247a80532f8a9f3ae67bbfbeda24",
+    "activated": true,
+    "activatedAt": "2026-12-30T14:07:42.828Z"
   }
 ]
