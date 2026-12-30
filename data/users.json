@@ -2686,17 +2686,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T18:42:24.388Z"
+      },
+      {
+        "username": "shaby",
+        "email": "wasilatadenuga336@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798662837584-8a696db98065",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T20:37:25.012Z"
       }
     ],
-    "salesBalance": 426910,
-    "referralEarnings": 426910,
+    "salesBalance": 428835,
+    "referralEarnings": 428835,
     "referralStats": {
-      "activatedFriends": 176,
-      "friendsJoined": 176,
-      "qualified": 176,
+      "activatedFriends": 177,
+      "friendsJoined": 177,
+      "qualified": 177,
       "pending": 0,
-      "totalEarnings": 426910,
-      "todayEarnings": 21450,
+      "totalEarnings": 428835,
+      "todayEarnings": 23375,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4809,6 +4821,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T18:42:24.388Z"
+        },
+        {
+          "username": "shaby",
+          "email": "wasilatadenuga336@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798662837584-8a696db98065",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T20:37:25.012Z"
         }
       ]
     }
@@ -25144,5 +25168,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "5fd4d0a70ba5a8980efcc604caafcc7570e2ed4a066cb0db7873c78687b8b1b4",
+    "fullName": "Shabi shabi",
+    "email": "wasilatadenuga336@gmail.com",
+    "username": "shaby",
+    "phone": "08139379547",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798662837584-8a696db98065",
+    "passwordSalt": "abddc36209c96b5dfcfd7c2c4231c9b7",
+    "passwordHash": "d61ad4aae18b433f4282b28bddb371593f4635b13a8ad19ab0e65ad6f50d2b32d9f536a27f846bc350780f55b87d9242cdca12a163507b4b53e2b7f7642719a4",
+    "activated": true,
+    "activatedAt": "2026-12-30T20:37:25.012Z"
   }
 ]
