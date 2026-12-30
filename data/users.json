@@ -15317,9 +15317,15 @@
         "brandId": "b-milo",
         "amount": 750,
         "creditedAt": "2026-12-30T16:11:27.940Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2026-12-30T16:11:34.484Z"
       }
     ],
-    "totalBalance": 32750,
+    "totalBalance": 33500,
     "referrals": [
       {
         "username": "raymond",
