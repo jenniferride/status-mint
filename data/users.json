@@ -14607,9 +14607,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-29T23:26:30.498Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2026-12-30T10:22:11.263Z"
       }
     ],
-    "totalBalance": 15750,
+    "totalBalance": 16500,
     "referrals": [
       {
         "username": "joy",
