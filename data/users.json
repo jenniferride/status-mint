@@ -2590,17 +2590,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T09:24:22.885Z"
+      },
+      {
+        "username": "prosperity",
+        "email": "prosperernest009@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798622912568-fef5f79fab5c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T09:31:16.550Z"
       }
     ],
-    "salesBalance": 409310,
-    "referralEarnings": 409310,
+    "salesBalance": 411235,
+    "referralEarnings": 411235,
     "referralStats": {
-      "activatedFriends": 168,
-      "friendsJoined": 168,
-      "qualified": 168,
+      "activatedFriends": 169,
+      "friendsJoined": 169,
+      "qualified": 169,
       "pending": 0,
-      "totalEarnings": 409310,
-      "todayEarnings": 3850,
+      "totalEarnings": 411235,
+      "todayEarnings": 5775,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4617,6 +4629,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T09:24:22.885Z"
+        },
+        {
+          "username": "prosperity",
+          "email": "prosperernest009@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798622912568-fef5f79fab5c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T09:31:16.550Z"
         }
       ]
     }
@@ -23187,5 +23211,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "80ee1d32c063a047afeb7f76dcaea3d3b5569a124c22bc3e68895f17c9942bd3",
+    "fullName": "Prosper Ernest",
+    "email": "prosperernest009@gmail.com",
+    "username": "prosperity",
+    "phone": "07012335096",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798622912568-fef5f79fab5c",
+    "passwordSalt": "8ff835f1e93868ea99a09e790831bf9c",
+    "passwordHash": "1488a5827a622d018660ea0753d6f7776895ad0b81929f88707014bec285ac5a2df1cdf1a33ae7c8f3b82204402f552867560d92aaa72b551479fb6331a33bd3",
+    "activated": true,
+    "activatedAt": "2026-12-30T09:31:16.550Z"
   }
 ]
