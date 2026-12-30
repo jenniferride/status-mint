@@ -6360,9 +6360,15 @@
         "brandId": "b-cocacola",
         "amount": 750,
         "creditedAt": "2026-12-29T06:28:25.366Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-google",
+        "brandId": "b-google",
+        "amount": 750,
+        "creditedAt": "2026-12-30T07:58:00.807Z"
       }
     ],
-    "totalBalance": 18750
+    "totalBalance": 19500
   },
   {
     "id": "6d1b894d78ae33ecdaba68d0ad0acc9403e0ea029b70dee88a47c62b21c18a63",
