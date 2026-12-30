@@ -15305,9 +15305,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-30T16:11:15.822Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2026-12-30T16:11:21.774Z"
       }
     ],
-    "totalBalance": 31250,
+    "totalBalance": 32000,
     "referrals": [
       {
         "username": "raymond",
