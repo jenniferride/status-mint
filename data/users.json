@@ -14717,9 +14717,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 750,
         "creditedAt": "2026-12-29T05:52:20.732Z"
+      },
+      {
+        "transactionId": "2026-12-30_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 750,
+        "creditedAt": "2026-12-30T02:22:42.856Z"
       }
     ],
-    "totalBalance": 49000
+    "totalBalance": 49750
   },
   {
     "id": "65f6631dc5e9e87167c4f1947987835cc14d964a09f00b76d7d7943bd8c4f211",
