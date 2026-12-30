@@ -24353,17 +24353,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T14:50:25.204Z"
+      },
+      {
+        "username": "hormololay0",
+        "email": "bomolola738@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798644732097-5f8cec2494d8",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-30T15:34:25.479Z"
       }
     ],
-    "salesBalance": 1925,
-    "referralEarnings": 1925,
+    "salesBalance": 4950,
+    "referralEarnings": 4950,
     "referralStats": {
-      "activatedFriends": 1,
-      "friendsJoined": 1,
-      "qualified": 1,
+      "activatedFriends": 2,
+      "friendsJoined": 2,
+      "qualified": 2,
       "pending": 0,
-      "totalEarnings": 1925,
-      "todayEarnings": 1925,
+      "totalEarnings": 4950,
+      "todayEarnings": 4950,
       "referrals": [
         {
           "username": "coco_",
@@ -24376,6 +24388,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T14:50:25.204Z"
+        },
+        {
+          "username": "hormololay0",
+          "email": "bomolola738@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798644732097-5f8cec2494d8",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-30T15:34:25.479Z"
         }
       ]
     }
@@ -24437,5 +24461,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "f3d3902f3ebcf7faa2317c4e757a4c06790e6730ea426474c3f73e804ade9de3",
+    "fullName": "Barakat Omolola",
+    "email": "bomolola738@gmail.com",
+    "username": "hormololay0",
+    "phone": "08107970211",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798644732097-5f8cec2494d8",
+    "passwordSalt": "e212cdacd349042e9de57966ca75df67",
+    "passwordHash": "caf508febce5a78ed0a9d59fcd1ec3f93f5bed35daae46a929966db96a431bef61c91cd8cd5d5fe175553e62956020f9cc95390ab0f35e2349db3b0b1be55c09",
+    "activated": true,
+    "activatedAt": "2026-12-30T15:34:25.479Z"
   }
 ]
