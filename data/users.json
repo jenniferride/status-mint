@@ -23579,9 +23579,15 @@
         "brandId": "b-milo",
         "amount": 750,
         "creditedAt": "2026-12-30T00:57:04.101Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2026-12-31T01:52:07.168Z"
       }
     ],
-    "totalBalance": 4500
+    "totalBalance": 5250
   },
   {
     "id": "762dbefb1681442eceab922d983fbe03c8c7a868603352398c87bd9c6333999d",
