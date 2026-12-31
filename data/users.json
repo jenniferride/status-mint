@@ -6332,9 +6332,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-31T03:49:20.096Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-milo",
+        "brandId": "b-milo",
+        "amount": 750,
+        "creditedAt": "2026-12-31T03:49:27.282Z"
       }
     ],
-    "totalBalance": 30750
+    "totalBalance": 31500
   },
   {
     "id": "93e6ed75a315037145aa11536d2dbedcaf441581454d3d1507ea7b2af9a76b68",
