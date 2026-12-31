@@ -2806,17 +2806,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T16:38:38.096Z"
+      },
+      {
+        "username": "sunshine",
+        "email": "favour02390@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798735161978-caea1965a2a2",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T16:41:39.579Z"
       }
     ],
-    "salesBalance": 452210,
-    "referralEarnings": 452210,
+    "salesBalance": 454135,
+    "referralEarnings": 454135,
     "referralStats": {
-      "activatedFriends": 186,
-      "friendsJoined": 186,
-      "qualified": 186,
+      "activatedFriends": 187,
+      "friendsJoined": 187,
+      "qualified": 187,
       "pending": 0,
-      "totalEarnings": 452210,
-      "todayEarnings": 23375,
+      "totalEarnings": 454135,
+      "todayEarnings": 25300,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5049,6 +5061,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T16:38:38.096Z"
+        },
+        {
+          "username": "sunshine",
+          "email": "favour02390@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798735161978-caea1965a2a2",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T16:41:39.579Z"
         }
       ]
     }
@@ -29385,5 +29409,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "dd069629396bca7327b3aaef6b44e95efc572c22d8739ac67b5ccce49c6111e1",
+    "fullName": "Ehiorobo iriowen favour",
+    "email": "favour02390@gmail.com",
+    "username": "sunshine",
+    "phone": "09072907940",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798735161978-caea1965a2a2",
+    "passwordSalt": "6f1fb7df8bc319900d22494ec54cab48",
+    "passwordHash": "b5ae838e485048d7069084cf9ddaf1fbd0f8fb2df5b5a5975fe5366b45509de96d6e851218ce4e5088e86861ea10d6aafcab0090c88a3d18d00f74abd40cc08d",
+    "activated": true,
+    "activatedAt": "2026-12-31T16:41:39.579Z"
   }
 ]
