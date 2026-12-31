@@ -29626,5 +29626,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "ed542ca0e00f06048192502a09951f2bc2192e0ffd7baac370967de0342447ec",
+    "fullName": "Victoria Inioluwa",
+    "email": "victoriainioluwa6@gmail.com",
+    "username": "sholale_8",
+    "phone": "09165719801",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798736354038-a3eee64ffb1d",
+    "passwordSalt": "31d73971a0ef74534629f05015d3d2a1",
+    "passwordHash": "eedcec0f50c8a84c35f68697db8c18f7bc30e76ef5f633297c03406aee541ba2f67a4516bad2628d22f16662b955ba89d702ab342aea7fedc6a024828108256e",
+    "activated": true,
+    "activatedAt": "2026-12-31T17:01:26.657Z"
   }
 ]
