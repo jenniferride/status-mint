@@ -18219,7 +18219,45 @@
         "creditedAt": "2026-12-31T08:41:01.970Z"
       }
     ],
-    "totalBalance": 35000
+    "totalBalance": 35000,
+    "referrals": [
+      {
+        "username": "mamamide",
+        "email": "oluwanifemia51@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798718788804-8f812cc63aa1",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T12:07:41.967Z"
+      }
+    ],
+    "salesBalance": 5775,
+    "referralEarnings": 5775,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 5775,
+      "todayEarnings": 5775,
+      "referrals": [
+        {
+          "username": "mamamide",
+          "email": "oluwanifemia51@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798718788804-8f812cc63aa1",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T12:07:41.967Z"
+        }
+      ]
+    }
   },
   {
     "id": "70faea6bda8580a47c32f1ba795dcd41acb4a620cd6fef161edc8791d7a80974",
@@ -28618,5 +28656,19 @@
       }
     ],
     "totalBalance": 3750
+  },
+  {
+    "id": "a446350b9d0e476831f29d142d8a1bbd87b8a967d03b8880ff4e4bfca98c2ea0",
+    "fullName": "Adebayo oluwanifemi olamide",
+    "email": "oluwanifemia51@gmail.com",
+    "username": "mamamide",
+    "phone": "07049767488",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798718788804-8f812cc63aa1",
+    "passwordSalt": "64aaec971fe630014fde0d93e543f96c",
+    "passwordHash": "bf9f12d25f43cc4958b4886430bdc6fcbb9d30833e63cb1452a91ec9627b6242e1f8250e3793dab7947b7fbe12f55524f65fcf00d6646f9dfbd4b2b7adb49c28",
+    "activated": true,
+    "activatedAt": "2026-12-31T12:07:41.967Z"
   }
 ]
