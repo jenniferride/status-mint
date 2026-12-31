@@ -15983,9 +15983,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-31T05:53:45.105Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-milo",
+        "brandId": "b-milo",
+        "amount": 750,
+        "creditedAt": "2026-12-31T05:53:51.118Z"
       }
     ],
-    "totalBalance": 38750,
+    "totalBalance": 39500,
     "referrals": [
       {
         "username": "raymond",
