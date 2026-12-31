@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798750529360-79e856829c",
+    "userId": "d997f05f6fa766e8bb0cacdd2ac244daa6d2e8550ae1a4dcfa46ea2faadff7b8",
+    "username": "treasure",
+    "fullName": "Victoria Suoyo Stephen",
+    "email": "divinetimipre004@gmail.com",
+    "amount": 60000,
+    "wallet": "Status Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8136926622",
+      "name": "Victoria Suoyo Stephen",
+      "bank": "OPay"
+    },
+    "createdAt": "2026-12-31T20:55:29.498Z",
+    "updatedAt": "2026-12-31T20:55:29.498Z"
+  },
+  {
     "id": "SMW-1798750187286-9c08fa6fe7",
     "userId": "122224c32abd1aefb0e958446859e351f85ba5b373409546df1d4f892a51297b",
     "username": "kingstarfx",
