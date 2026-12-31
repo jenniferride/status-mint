@@ -30811,8 +30811,14 @@
         "brandId": "b-flutterwave",
         "amount": 750,
         "creditedAt": "2026-12-31T21:39:46.256Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2026-12-31T21:49:24.232Z"
       }
     ],
-    "totalBalance": 6750
+    "totalBalance": 7500
   }
 ]
