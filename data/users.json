@@ -30056,7 +30056,45 @@
         "creditedAt": "2026-12-31T16:31:38.139Z"
       }
     ],
-    "totalBalance": 1500
+    "totalBalance": 1500,
+    "referrals": [
+      {
+        "username": "chisom",
+        "email": "israelchisom539@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798749851953-f25e5dfda086",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T20:46:29.549Z"
+      }
+    ],
+    "salesBalance": 5775,
+    "referralEarnings": 5775,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 5775,
+      "todayEarnings": 5775,
+      "referrals": [
+        {
+          "username": "chisom",
+          "email": "israelchisom539@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798749851953-f25e5dfda086",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T20:46:29.549Z"
+        }
+      ]
+    }
   },
   {
     "id": "6ab019f6386b5cfed2432ace839f0aa1055e3204cace14c56bc1c49782bf26d4",
@@ -30551,5 +30589,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "bb54f2a8f0bb734bda6307514fc2ff3a7883b2182e269d283ab4609c48fba1df",
+    "fullName": "Chisom israel",
+    "email": "israelchisom539@gmail.com",
+    "username": "chisom",
+    "phone": "09157536615",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798749851953-f25e5dfda086",
+    "passwordSalt": "5086a78aa67e631bebf152fa9adee6e7",
+    "passwordHash": "43ce6b07a9aa449677d3fb04df2f62cd7db1052d13f2d75d2c9b80746e9deb667ec6b17ae0700034ad263f316a59e3e5c3772e20c5e215b78297505872c5a651",
+    "activated": true,
+    "activatedAt": "2026-12-31T20:46:29.549Z"
   }
 ]
