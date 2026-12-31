@@ -25848,17 +25848,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T15:41:19.651Z"
+      },
+      {
+        "username": "tifeh",
+        "email": "ezekielboluwatife181@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798691152728-063c0cb4e15f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T04:29:03.562Z"
       }
     ],
-    "salesBalance": 6875,
-    "referralEarnings": 6875,
+    "salesBalance": 9900,
+    "referralEarnings": 9900,
     "referralStats": {
-      "activatedFriends": 3,
-      "friendsJoined": 3,
-      "qualified": 3,
+      "activatedFriends": 4,
+      "friendsJoined": 4,
+      "qualified": 4,
       "pending": 0,
-      "totalEarnings": 6875,
-      "todayEarnings": 6875,
+      "totalEarnings": 9900,
+      "todayEarnings": 3025,
       "referrals": [
         {
           "username": "coco_",
@@ -25895,6 +25907,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T15:41:19.651Z"
+        },
+        {
+          "username": "tifeh",
+          "email": "ezekielboluwatife181@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798691152728-063c0cb4e15f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T04:29:03.562Z"
         }
       ]
     },
@@ -26228,5 +26252,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "8fc4f758336d3561c15569c02a4ce040edde1fdfc3e2086a413d24b9561d5377",
+    "fullName": "Ezekie Boluwatife Florence",
+    "email": "ezekielboluwatife181@gmail.com",
+    "username": "tifeh",
+    "phone": "07073612899",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798691152728-063c0cb4e15f",
+    "passwordSalt": "8f5f06836b1d3d1ed140d5c561438f0b",
+    "passwordHash": "2f2b92df807ce0e6bc20c7de0db99182b470851ff4dbe98851738b164361f12b3159e2a1bbdcdc26b8e1aa4e4486cd287cdd2fb7c74ea735c8d045c2ee4e4d6e",
+    "activated": true,
+    "activatedAt": "2026-12-31T04:29:03.562Z"
   }
 ]
