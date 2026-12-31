@@ -5561,17 +5561,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T17:27:02.923Z"
+      },
+      {
+        "username": "roadman",
+        "email": "mohammedayodeji0211@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798751980002-21c3fe0a0ca0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T21:21:11.318Z"
       }
     ],
-    "salesBalance": 23100,
-    "referralEarnings": 23100,
+    "salesBalance": 25025,
+    "referralEarnings": 25025,
     "referralStats": {
-      "activatedFriends": 6,
-      "friendsJoined": 6,
-      "qualified": 6,
+      "activatedFriends": 7,
+      "friendsJoined": 7,
+      "qualified": 7,
       "pending": 0,
-      "totalEarnings": 23100,
-      "todayEarnings": 1925,
+      "totalEarnings": 25025,
+      "todayEarnings": 3850,
       "referrals": [
         {
           "username": "rosy",
@@ -5644,6 +5656,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T17:27:02.923Z"
+        },
+        {
+          "username": "roadman",
+          "email": "mohammedayodeji0211@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798751980002-21c3fe0a0ca0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T21:21:11.318Z"
         }
       ]
     }
@@ -30695,5 +30719,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "045702e3512f884885418d3778166829c2faeaa00ef23808510a4f3f76724497",
+    "fullName": "Ayodeji Mohammed",
+    "email": "mohammedayodeji0211@gmail.com",
+    "username": "roadman",
+    "phone": "08140053131",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798751980002-21c3fe0a0ca0",
+    "passwordSalt": "57c4576499c1964459c248a32e56297c",
+    "passwordHash": "f026728ea256109b5fe4812698bf792be9c280630cd9166d29bac00b77ceef0f953e556348568251259d3641a43278474b26e68c053c0f60b6688e1522d9f8e6",
+    "activated": true,
+    "activatedAt": "2026-12-31T21:21:11.318Z"
   }
 ]
