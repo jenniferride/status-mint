@@ -16645,7 +16645,45 @@
         "creditedAt": "2026-12-31T03:29:43.364Z"
       }
     ],
-    "totalBalance": 15000
+    "totalBalance": 15000,
+    "referrals": [
+      {
+        "username": "ogochukwu001",
+        "email": "o35693200@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798747920031-7d4eca4ba8c0",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T20:13:31.157Z"
+      }
+    ],
+    "salesBalance": 5775,
+    "referralEarnings": 5775,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 5775,
+      "todayEarnings": 5775,
+      "referrals": [
+        {
+          "username": "ogochukwu001",
+          "email": "o35693200@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798747920031-7d4eca4ba8c0",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T20:13:31.157Z"
+        }
+      ]
+    }
   },
   {
     "id": "cbcb92b73374ab6e6b6761f5cc817a2b752dc01dd022e6e9ba64acc5bb4a6011",
@@ -30415,5 +30453,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "952dc6295f82adde2b25ab36be5c2c8c82e191598ddeba58266bf0c7d7039adb",
+    "fullName": "Nwankwo ogochukwu chinwe",
+    "email": "o35693200@gmail.com",
+    "username": "ogochukwu001",
+    "phone": "08030585101",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798747920031-7d4eca4ba8c0",
+    "passwordSalt": "1b1a91e146711fba93498f59cb77590f",
+    "passwordHash": "1f00cf75a41bfed0c71d1c6ee0ec44aead81a0e988f04015cfd62d48bc4ba514ed0feb39cd218a07b2b4c9d37cdbf2da93ffe9ccfd388e4ad0522cecec6aa3c4",
+    "activated": true,
+    "activatedAt": "2026-12-31T20:13:31.157Z"
   }
 ]
