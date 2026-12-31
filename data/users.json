@@ -2734,17 +2734,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T08:04:45.298Z"
+      },
+      {
+        "username": "bati",
+        "email": "chuksconfamifesi@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798705611104-91ff7657e315",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T08:29:25.471Z"
       }
     ],
-    "salesBalance": 439560,
-    "referralEarnings": 439560,
+    "salesBalance": 441485,
+    "referralEarnings": 441485,
     "referralStats": {
-      "activatedFriends": 180,
-      "friendsJoined": 180,
-      "qualified": 180,
+      "activatedFriends": 181,
+      "friendsJoined": 181,
+      "qualified": 181,
       "pending": 0,
-      "totalEarnings": 439560,
-      "todayEarnings": 10725,
+      "totalEarnings": 441485,
+      "todayEarnings": 12650,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4905,6 +4917,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T08:04:45.298Z"
+        },
+        {
+          "username": "bati",
+          "email": "chuksconfamifesi@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798705611104-91ff7657e315",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T08:29:25.471Z"
         }
       ]
     }
@@ -27754,5 +27778,19 @@
       }
     ],
     "totalBalance": 3750
+  },
+  {
+    "id": "d031027d4f7110edce0c5a809e2b1bffcb18f0e96a842c247eb60f9654092911",
+    "fullName": "Chuks confam",
+    "email": "chuksconfamifesi@gmail.com",
+    "username": "bati",
+    "phone": "09028269078",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798705611104-91ff7657e315",
+    "passwordSalt": "e17802fa9f1fd7d0f645b7784b1c3427",
+    "passwordHash": "abbe510f12940db62b40e3ccaf5c7ad06960189f0a27f7408a607bf4e6b7f0bafebab9a0da80024278175ff01918e9440e588cbf85cb8fdc5b6362720b82c4cd",
+    "activated": true,
+    "activatedAt": "2026-12-31T08:29:25.471Z"
   }
 ]
