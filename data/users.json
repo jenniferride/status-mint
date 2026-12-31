@@ -2770,17 +2770,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T11:05:32.758Z"
+      },
+      {
+        "username": "bliss",
+        "email": "asanyagloria25@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798721989233-ede925cf8428",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T13:05:16.594Z"
       }
     ],
-    "salesBalance": 446435,
-    "referralEarnings": 446435,
+    "salesBalance": 448360,
+    "referralEarnings": 448360,
     "referralStats": {
-      "activatedFriends": 183,
-      "friendsJoined": 183,
-      "qualified": 183,
+      "activatedFriends": 184,
+      "friendsJoined": 184,
+      "qualified": 184,
       "pending": 0,
-      "totalEarnings": 446435,
-      "todayEarnings": 17600,
+      "totalEarnings": 448360,
+      "todayEarnings": 19525,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4977,6 +4989,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T11:05:32.758Z"
+        },
+        {
+          "username": "bliss",
+          "email": "asanyagloria25@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798721989233-ede925cf8428",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T13:05:16.594Z"
         }
       ]
     }
@@ -28808,5 +28832,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "812bedb3c69f21b2e0442453bfa7ae13c4f4bc45e17b216f20206541e594e3e5",
+    "fullName": "Ifeanacho gloria chialuka",
+    "email": "asanyagloria25@gmail.com",
+    "username": "bliss",
+    "phone": "09161749877",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798721989233-ede925cf8428",
+    "passwordSalt": "0fc4e56fbeb851eaf4184ae2113e874b",
+    "passwordHash": "72979c540b1e3a535ee211e6c2f1fe42cf85bc61840f93a4ab2a1ce8e6eca78e02d95cd3f11935c43a4c99370149ae3f2f7441e7b64e9f3aebdde896d729af1a",
+    "activated": true,
+    "activatedAt": "2026-12-31T13:05:16.594Z"
   }
 ]
