@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798748259489-742f867103",
+    "userId": "2c5fc8f2b009e17e3ff270536aa2fc3f8e7edca99750b5196a986763450c8498",
+    "username": "princess001",
+    "fullName": "Ifedimma princess",
+    "email": "ifedimmajoy924@gmail.com",
+    "amount": 5000,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "9069623610",
+      "name": "Nwankwo Ifedimma princess",
+      "bank": "PalmPay"
+    },
+    "createdAt": "2026-12-31T20:17:39.724Z",
+    "updatedAt": "2026-12-31T20:17:39.724Z"
+  },
+  {
     "id": "SMW-1798740762925-21ad3f5add",
     "userId": "f9fb9af0a03c5631fbe7801e65d6092b8c75a2b0af2c70033e3c06eb5751c93d",
     "username": "andypraiz03",
