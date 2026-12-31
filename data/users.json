@@ -6175,9 +6175,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 750,
         "creditedAt": "2026-12-30T00:45:07.863Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 750,
+        "creditedAt": "2026-12-31T03:54:37.883Z"
       }
     ],
-    "totalBalance": 42500
+    "totalBalance": 43250
   },
   {
     "id": "3ace13504bb2857ecb5d0a01abd6f4683fa73ab3dc4a68779aea45c102670e7e",
