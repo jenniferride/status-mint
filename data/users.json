@@ -15977,9 +15977,15 @@
         "brandId": "b-dangote",
         "amount": 750,
         "creditedAt": "2026-12-31T05:53:36.811Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-google",
+        "brandId": "b-google",
+        "amount": 750,
+        "creditedAt": "2026-12-31T05:53:45.105Z"
       }
     ],
-    "totalBalance": 38000,
+    "totalBalance": 38750,
     "referrals": [
       {
         "username": "raymond",
