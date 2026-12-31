@@ -27394,9 +27394,15 @@
         "brandId": "b-chowdeck",
         "amount": 750,
         "creditedAt": "2026-12-31T08:10:49.702Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 750,
+        "creditedAt": "2026-12-31T08:11:02.647Z"
       }
     ],
-    "totalBalance": 2250
+    "totalBalance": 3000
   },
   {
     "id": "5fd4d0a70ba5a8980efcc604caafcc7570e2ed4a066cb0db7873c78687b8b1b4",
