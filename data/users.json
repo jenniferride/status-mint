@@ -2698,17 +2698,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-30T20:37:25.012Z"
+      },
+      {
+        "username": "daniel",
+        "email": "ejugwueru@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798683172187-741ab4009136",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T02:14:18.525Z"
       }
     ],
-    "salesBalance": 428835,
-    "referralEarnings": 428835,
+    "salesBalance": 430760,
+    "referralEarnings": 430760,
     "referralStats": {
-      "activatedFriends": 177,
-      "friendsJoined": 177,
-      "qualified": 177,
+      "activatedFriends": 178,
+      "friendsJoined": 178,
+      "qualified": 178,
       "pending": 0,
-      "totalEarnings": 428835,
-      "todayEarnings": 23375,
+      "totalEarnings": 430760,
+      "todayEarnings": 1925,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4833,6 +4845,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-30T20:37:25.012Z"
+        },
+        {
+          "username": "daniel",
+          "email": "ejugwueru@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798683172187-741ab4009136",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T02:14:18.525Z"
         }
       ]
     }
@@ -25893,5 +25917,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "c6bb277c51ddf47f82849eb1f22dbf8c010bab58d70ef483050fbdb150897ec1",
+    "fullName": "Ayigbo Daniel",
+    "email": "ejugwueru@gmail.com",
+    "username": "daniel",
+    "phone": "09052767990",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798683172187-741ab4009136",
+    "passwordSalt": "c6420ce803fcd0f7334ef74a440e05a7",
+    "passwordHash": "5ec29a3b671b515b567b8f258cc33dee439aaa711a3da1cf1c04e720f04fe5af7b8a914f18b20bdafad6a01feac2a9fcea56fa7eb2e3cd3e3b438da335332302",
+    "activated": true,
+    "activatedAt": "2026-12-31T02:14:18.525Z"
   }
 ]
