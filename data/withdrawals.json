@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798724775587-47eb99e83b",
+    "userId": "d5e126f10815aff674bd645c02b6d5b0e3142a6704f082a395d01460108bb332",
+    "username": "tangwart",
+    "fullName": "Samuel Christiana",
+    "email": "jdf.nb123@gmail.com",
+    "amount": 5700,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "9111640478",
+      "name": "Samuel christiana",
+      "bank": "PalmPay"
+    },
+    "createdAt": "2026-12-31T13:46:15.783Z",
+    "updatedAt": "2026-12-31T13:46:15.783Z"
+  },
+  {
     "id": "SMW-1798700691237-3a48e504fd",
     "userId": "0b37d0f1e9007378b9ea7a3f00fb843b0a783d8d562c34d8a979b6593b94e45b",
     "username": "coachnetife",
