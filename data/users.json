@@ -28506,6 +28506,15 @@
     "passwordSalt": "280512fb99f69c1eb23864f20bf336ec",
     "passwordHash": "dd12a874fe9593076ec30583f6539a00595e1fa23d200c0fdea232851eb0407be50603ba5db4c05f0bea6106e237cc53da0e6995efc447665761c00e6032d97b",
     "activated": true,
-    "activatedAt": "2026-12-31T11:05:32.758Z"
+    "activatedAt": "2026-12-31T11:05:32.758Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2026-12-31_b-google",
+        "brandId": "b-google",
+        "amount": 750,
+        "creditedAt": "2026-12-31T11:10:26.668Z"
+      }
+    ],
+    "totalBalance": 750
   }
 ]
