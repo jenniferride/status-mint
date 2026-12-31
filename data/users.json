@@ -2794,17 +2794,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T16:31:14.888Z"
+      },
+      {
+        "username": "harrycreed",
+        "email": "uzoigweemmanuelharry001@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798735056005-1b3b7fbe6cc2",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T16:38:38.096Z"
       }
     ],
-    "salesBalance": 450285,
-    "referralEarnings": 450285,
+    "salesBalance": 452210,
+    "referralEarnings": 452210,
     "referralStats": {
-      "activatedFriends": 185,
-      "friendsJoined": 185,
-      "qualified": 185,
+      "activatedFriends": 186,
+      "friendsJoined": 186,
+      "qualified": 186,
       "pending": 0,
-      "totalEarnings": 450285,
-      "todayEarnings": 21450,
+      "totalEarnings": 452210,
+      "todayEarnings": 23375,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5025,6 +5037,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T16:31:14.888Z"
+        },
+        {
+          "username": "harrycreed",
+          "email": "uzoigweemmanuelharry001@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798735056005-1b3b7fbe6cc2",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T16:38:38.096Z"
         }
       ]
     }
@@ -29332,5 +29356,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "6ab019f6386b5cfed2432ace839f0aa1055e3204cace14c56bc1c49782bf26d4",
+    "fullName": "Uzoigwe Emmanuel Chukwuma",
+    "email": "uzoigweemmanuelharry001@gmail.com",
+    "username": "harrycreed",
+    "phone": "07077269903",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798735056005-1b3b7fbe6cc2",
+    "passwordSalt": "2b74ccaab993e7440c2d1bc56e4f4b90",
+    "passwordHash": "3fc155b50a650ec265f30d2473afaae3a9de8bb0fd738e98cada63a7cc12f0992f70618b4c29ee83edc3014942cb53cf580e2f169f6878bd85fffb406763069c",
+    "activated": true,
+    "activatedAt": "2026-12-31T16:38:38.096Z"
   }
 ]
