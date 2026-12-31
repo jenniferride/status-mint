@@ -17488,9 +17488,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2026-12-31T23:59:45.524Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 750,
+        "creditedAt": "2026-12-31T23:59:51.440Z"
       }
     ],
-    "totalBalance": 41000,
+    "totalBalance": 41750,
     "referrals": [
       {
         "username": "raymond",
