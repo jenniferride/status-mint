@@ -31189,9 +31189,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 750,
         "creditedAt": "2026-12-31T23:26:09.353Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2026-12-31T23:26:21.266Z"
       }
     ],
-    "totalBalance": 11250
+    "totalBalance": 12000
   },
   {
     "id": "61f575b9ccd79fc256f20cb6e719a550d59a66f5952577f7f8e5854fd68584b1",
