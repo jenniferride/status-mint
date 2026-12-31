@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798740762925-21ad3f5add",
+    "userId": "f9fb9af0a03c5631fbe7801e65d6092b8c75a2b0af2c70033e3c06eb5751c93d",
+    "username": "andypraiz03",
+    "fullName": "Andrew itunu",
+    "email": "praizandy@gmail.cone",
+    "amount": 5770,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8141662914",
+      "name": "Andrew itunu",
+      "bank": "Moniepoint MFB"
+    },
+    "createdAt": "2026-12-31T18:12:43.079Z",
+    "updatedAt": "2026-12-31T18:12:43.079Z"
+  },
+  {
     "id": "SMW-1798724775587-47eb99e83b",
     "userId": "d5e126f10815aff674bd645c02b6d5b0e3142a6704f082a395d01460108bb332",
     "username": "tangwart",
