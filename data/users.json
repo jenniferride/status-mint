@@ -2722,17 +2722,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T07:59:13.899Z"
+      },
+      {
+        "username": "daniboy450",
+        "email": "piopeter704@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798704124647-726b94a2e18f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T08:04:45.298Z"
       }
     ],
-    "salesBalance": 436535,
-    "referralEarnings": 436535,
+    "salesBalance": 439560,
+    "referralEarnings": 439560,
     "referralStats": {
-      "activatedFriends": 179,
-      "friendsJoined": 179,
-      "qualified": 179,
+      "activatedFriends": 180,
+      "friendsJoined": 180,
+      "qualified": 180,
       "pending": 0,
-      "totalEarnings": 436535,
-      "todayEarnings": 7700,
+      "totalEarnings": 439560,
+      "todayEarnings": 10725,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4881,6 +4893,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T07:59:13.899Z"
+        },
+        {
+          "username": "daniboy450",
+          "email": "piopeter704@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798704124647-726b94a2e18f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T08:04:45.298Z"
         }
       ]
     }
@@ -27533,5 +27557,19 @@
     "passwordHash": "1cdc3e9cee25e7efb12b80c84829d9878641a148c22fa726e1f664e533072e8290f7affd0dc638924444806fcd22c4872fdcc67204fd8b93c23b58693ef7a829",
     "activated": true,
     "activatedAt": "2026-12-31T07:59:13.899Z"
+  },
+  {
+    "id": "575d2d1fbb68302273f4eb775986a4e4232191b9a792491e8187a0ccf490c98c",
+    "fullName": "Daniel piogibari",
+    "email": "piopeter704@gmail.com",
+    "username": "daniboy450",
+    "phone": "08018397717",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798704124647-726b94a2e18f",
+    "passwordSalt": "baf33701f55bad0fe1e634f079edacdf",
+    "passwordHash": "44718f2b5c3f961783e0f8891fd5cc797b080490af2743e7c94d5c394146b21d22b28ebdbfdb2fc53000e6a037ae0c5c6d639934b06141142002c125c74ff47b",
+    "activated": true,
+    "activatedAt": "2026-12-31T08:04:45.298Z"
   }
 ]
