@@ -2710,17 +2710,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T02:14:18.525Z"
+      },
+      {
+        "username": "sombaby",
+        "email": "chisomrosemary007@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798703858806-a15f8329bae4",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T07:59:13.899Z"
       }
     ],
-    "salesBalance": 430760,
-    "referralEarnings": 430760,
+    "salesBalance": 436535,
+    "referralEarnings": 436535,
     "referralStats": {
-      "activatedFriends": 178,
-      "friendsJoined": 178,
-      "qualified": 178,
+      "activatedFriends": 179,
+      "friendsJoined": 179,
+      "qualified": 179,
       "pending": 0,
-      "totalEarnings": 430760,
-      "todayEarnings": 1925,
+      "totalEarnings": 436535,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4857,6 +4869,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T02:14:18.525Z"
+        },
+        {
+          "username": "sombaby",
+          "email": "chisomrosemary007@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798703858806-a15f8329bae4",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T07:59:13.899Z"
         }
       ]
     }
@@ -27495,5 +27519,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "47c41dd5b4d8f5a35e31d99a6130c2b4e21f554f0d7a22302b18d7d5833eb2fd",
+    "fullName": "Chisom ugwu",
+    "email": "chisomrosemary007@gmail.com",
+    "username": "sombaby",
+    "phone": "09119360278",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798703858806-a15f8329bae4",
+    "passwordSalt": "152a3944024f2cf8c736d00c12a88dcc",
+    "passwordHash": "1cdc3e9cee25e7efb12b80c84829d9878641a148c22fa726e1f664e533072e8290f7affd0dc638924444806fcd22c4872fdcc67204fd8b93c23b58693ef7a829",
+    "activated": true,
+    "activatedAt": "2026-12-31T07:59:13.899Z"
   }
 ]
