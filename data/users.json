@@ -2926,17 +2926,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T18:54:01.999Z"
+      },
+      {
+        "username": "godwin001",
+        "email": "shazzycool324@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798746540271-99d29be2ffd3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T19:51:36.556Z"
       }
     ],
-    "salesBalance": 471460,
-    "referralEarnings": 471460,
+    "salesBalance": 473385,
+    "referralEarnings": 473385,
     "referralStats": {
-      "activatedFriends": 196,
-      "friendsJoined": 196,
-      "qualified": 196,
+      "activatedFriends": 197,
+      "friendsJoined": 197,
+      "qualified": 197,
       "pending": 0,
-      "totalEarnings": 471460,
-      "todayEarnings": 42625,
+      "totalEarnings": 473385,
+      "todayEarnings": 44550,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5289,6 +5301,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T18:54:01.999Z"
+        },
+        {
+          "username": "godwin001",
+          "email": "shazzycool324@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798746540271-99d29be2ffd3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T19:51:36.556Z"
         }
       ]
     }
@@ -30362,5 +30386,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "26f42485ec88e3d4f974f3275227592454ee24bbf71ab54676d05eaac23eb4c3",
+    "fullName": "Yanja Godwin",
+    "email": "shazzycool324@gmail.com",
+    "username": "godwin001",
+    "phone": "07073436303",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798746540271-99d29be2ffd3",
+    "passwordSalt": "0baed1aff1ac8c60e2bdfbdb0c3e5834",
+    "passwordHash": "af35d057020d188dbf505814e4e5c8811c3efd81cc0b6bc7d95a68911a6764f3b23a6fd0f5eb01099b09e7781893ba6aa38791b7b3748ea395fe14f577f9c112",
+    "activated": true,
+    "activatedAt": "2026-12-31T19:51:36.556Z"
   }
 ]
