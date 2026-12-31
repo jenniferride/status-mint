@@ -19873,9 +19873,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-31T00:32:02.270Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2026-12-31T00:32:12.300Z"
       }
     ],
-    "totalBalance": 7250
+    "totalBalance": 8000
   },
   {
     "id": "38c41af30b0119dba22b23091b8eee1ed1fc1a0124ac602cd85259950c14e1a9",
