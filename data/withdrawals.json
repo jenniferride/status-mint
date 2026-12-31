@@ -7,14 +7,14 @@
     "email": "bajoke055@gmail.com",
     "amount": 6875,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "7074361564",
       "name": "Boluwatife Ajoke Owolabi",
       "bank": "OPay"
     },
     "createdAt": "2026-12-31T07:04:51.434Z",
-    "updatedAt": "2026-12-31T07:04:51.434Z"
+    "updatedAt": "2026-12-31T07:31:21.899Z"
   },
   {
     "id": "SMW-1798662551842-68e7dd0356",
