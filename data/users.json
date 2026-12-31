@@ -2842,17 +2842,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T16:48:02.507Z"
+      },
+      {
+        "username": "hope33",
+        "email": "iheanyiikwuagwu935@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798735710154-b3f721a5183e",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T16:50:43.645Z"
       }
     ],
-    "salesBalance": 457985,
-    "referralEarnings": 457985,
+    "salesBalance": 459910,
+    "referralEarnings": 459910,
     "referralStats": {
-      "activatedFriends": 189,
-      "friendsJoined": 189,
-      "qualified": 189,
+      "activatedFriends": 190,
+      "friendsJoined": 190,
+      "qualified": 190,
       "pending": 0,
-      "totalEarnings": 457985,
-      "todayEarnings": 29150,
+      "totalEarnings": 459910,
+      "todayEarnings": 31075,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5121,6 +5133,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T16:48:02.507Z"
+        },
+        {
+          "username": "hope33",
+          "email": "iheanyiikwuagwu935@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798735710154-b3f721a5183e",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T16:50:43.645Z"
         }
       ]
     }
@@ -29529,5 +29553,19 @@
     "passwordHash": "70e36845dc23e018dd9ab8e00d41c2fd5a10358577c8b088a50fef9a1d757867f6d117a0e53d0ff5482b1e8e924f7482c6336af85d342bceb3de594dc707825b",
     "activated": true,
     "activatedAt": "2026-12-31T16:48:02.507Z"
+  },
+  {
+    "id": "dad74c344cc023e27bc0d2957c165b7d8f229f822023dc0feafb6dae7148f1d1",
+    "fullName": "Onyinyechi hope",
+    "email": "iheanyiikwuagwu935@gmail.com",
+    "username": "hope33",
+    "phone": "09029454637",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798735710154-b3f721a5183e",
+    "passwordSalt": "c5db9049e6c64ad931da98bb0519238f",
+    "passwordHash": "d885d7a6a26079377ddd3a0fb73d433aa6963c0a96fb91de917bbe5c93bd3ac9bafb8b5390a30afb6031d26fb331e5340eaae80a89cb2f44696b7356f5bb5d7e",
+    "activated": true,
+    "activatedAt": "2026-12-31T16:50:43.645Z"
   }
 ]
