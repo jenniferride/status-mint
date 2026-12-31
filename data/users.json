@@ -24672,9 +24672,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-30T06:52:35.944Z"
+      },
+      {
+        "transactionId": "2026-12-31_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 750,
+        "creditedAt": "2026-12-31T09:27:02.126Z"
       }
     ],
-    "totalBalance": 4500
+    "totalBalance": 5250
   },
   {
     "id": "39d70adcfe889caf5546b51e2b7dcdd8aff4d5b8dd8e2076c11b540d851c0a1b",
