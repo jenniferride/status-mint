@@ -2854,17 +2854,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T16:50:43.645Z"
+      },
+      {
+        "username": "omavwerhovwe",
+        "email": "courageomas@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798736618191-407ebb9f0d0a",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T17:05:57.701Z"
       }
     ],
-    "salesBalance": 459910,
-    "referralEarnings": 459910,
+    "salesBalance": 461835,
+    "referralEarnings": 461835,
     "referralStats": {
-      "activatedFriends": 190,
-      "friendsJoined": 190,
-      "qualified": 190,
+      "activatedFriends": 191,
+      "friendsJoined": 191,
+      "qualified": 191,
       "pending": 0,
-      "totalEarnings": 459910,
-      "todayEarnings": 31075,
+      "totalEarnings": 461835,
+      "todayEarnings": 33000,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5145,6 +5157,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T16:50:43.645Z"
+        },
+        {
+          "username": "omavwerhovwe",
+          "email": "courageomas@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798736618191-407ebb9f0d0a",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T17:05:57.701Z"
         }
       ]
     }
@@ -29655,5 +29679,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "ac9713f01d6bfb401165d2a7a9ae1e04fd381609b63eb4e90169b1719e9ca6f9",
+    "fullName": "Courage Omavwerhovwe",
+    "email": "courageomas@gmail.com",
+    "username": "omavwerhovwe",
+    "phone": "09058094012",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798736618191-407ebb9f0d0a",
+    "passwordSalt": "d2459f3a92ab3eb32ac3921ce61f2a55",
+    "passwordHash": "f0fd9c9653dd01728ac2e33e0c763862f9a9a58f7db3168dd3ccdb40059f2dd78a85f67f8682c494d2d8167c0801194bcebece46ef646e87726b37ce26032530",
+    "activated": true,
+    "activatedAt": "2026-12-31T17:05:57.701Z"
   }
 ]
