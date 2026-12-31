@@ -30758,9 +30758,15 @@
         "brandId": "b-milo",
         "amount": 750,
         "creditedAt": "2026-12-31T17:53:33.732Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2026-12-31T23:14:31.148Z"
       }
     ],
-    "totalBalance": 1500
+    "totalBalance": 2250
   },
   {
     "id": "04c4d432196448698c8da6886097141f56997a2805ed1b2a3aa9d6e6d45eff88",
