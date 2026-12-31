@@ -26508,17 +26508,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T04:29:03.562Z"
+      },
+      {
+        "username": "teephart14",
+        "email": "haramiide612@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798700278072-6f5bbf3bc355",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T07:00:15.764Z"
       }
     ],
-    "salesBalance": 9900,
-    "referralEarnings": 9900,
+    "salesBalance": 15675,
+    "referralEarnings": 15675,
     "referralStats": {
-      "activatedFriends": 4,
-      "friendsJoined": 4,
-      "qualified": 4,
+      "activatedFriends": 5,
+      "friendsJoined": 5,
+      "qualified": 5,
       "pending": 0,
-      "totalEarnings": 9900,
-      "todayEarnings": 3025,
+      "totalEarnings": 15675,
+      "todayEarnings": 8800,
       "referrals": [
         {
           "username": "coco_",
@@ -26567,6 +26579,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T04:29:03.562Z"
+        },
+        {
+          "username": "teephart14",
+          "email": "haramiide612@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798700278072-6f5bbf3bc355",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T07:00:15.764Z"
         }
       ]
     },
@@ -26989,5 +27013,19 @@
       }
     ],
     "totalBalance": 3750
+  },
+  {
+    "id": "4a0bf2d1871e4d29f7a888b1350c0dfbdcee3e2005ef1347bbdd5e686cb7edc9",
+    "fullName": "Oluwanisola lateefat",
+    "email": "haramiide612@gmail.com",
+    "username": "teephart14",
+    "phone": "09054494743",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798700278072-6f5bbf3bc355",
+    "passwordSalt": "8a1c22352ec0c21eeaf72593d4f92176",
+    "passwordHash": "74628c01eacf9f1a25d1e6870540b5161af9e996fa7e7cc37dce6db026fcabbea8dc4211898e69e36632fee770e1988a2b4e8c5b2579010cbc6ba4df33a77292",
+    "activated": true,
+    "activatedAt": "2026-12-31T07:00:15.764Z"
   }
 ]
