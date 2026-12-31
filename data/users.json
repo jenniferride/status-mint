@@ -2782,17 +2782,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T13:05:16.594Z"
+      },
+      {
+        "username": "kingstarfx",
+        "email": "chijiokekingsley455@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798734528048-4db5ec16a7c6",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T16:31:14.888Z"
       }
     ],
-    "salesBalance": 448360,
-    "referralEarnings": 448360,
+    "salesBalance": 450285,
+    "referralEarnings": 450285,
     "referralStats": {
-      "activatedFriends": 184,
-      "friendsJoined": 184,
-      "qualified": 184,
+      "activatedFriends": 185,
+      "friendsJoined": 185,
+      "qualified": 185,
       "pending": 0,
-      "totalEarnings": 448360,
-      "todayEarnings": 19525,
+      "totalEarnings": 450285,
+      "todayEarnings": 21450,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5001,6 +5013,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T13:05:16.594Z"
+        },
+        {
+          "username": "kingstarfx",
+          "email": "chijiokekingsley455@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798734528048-4db5ec16a7c6",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T16:31:14.888Z"
         }
       ]
     }
@@ -29279,5 +29303,19 @@
       }
     ],
     "totalBalance": 750
+  },
+  {
+    "id": "122224c32abd1aefb0e958446859e351f85ba5b373409546df1d4f892a51297b",
+    "fullName": "Kingsley chijioke igboecheonwu",
+    "email": "chijiokekingsley455@gmail.com",
+    "username": "kingstarfx",
+    "phone": "08052787403",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798734528048-4db5ec16a7c6",
+    "passwordSalt": "4b6d794b039d2bb3f7e7181bf53f518b",
+    "passwordHash": "b0a84473d2fb657bfeeec574832e4d9309463b781067d2451cf12f80485be7066c3361927a6c77489d88c6d9f65a7f4408125cfa6d3069dd16968d5b44c4e1e8",
+    "activated": true,
+    "activatedAt": "2026-12-31T16:31:14.888Z"
   }
 ]
