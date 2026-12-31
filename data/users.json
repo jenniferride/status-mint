@@ -2758,17 +2758,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T10:15:43.825Z"
+      },
+      {
+        "username": "victorysmith",
+        "email": "sv08144293268@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798715062157-3d4fa158aeae",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T11:05:32.758Z"
       }
     ],
-    "salesBalance": 443410,
-    "referralEarnings": 443410,
+    "salesBalance": 446435,
+    "referralEarnings": 446435,
     "referralStats": {
-      "activatedFriends": 182,
-      "friendsJoined": 182,
-      "qualified": 182,
+      "activatedFriends": 183,
+      "friendsJoined": 183,
+      "qualified": 183,
       "pending": 0,
-      "totalEarnings": 443410,
-      "todayEarnings": 14575,
+      "totalEarnings": 446435,
+      "todayEarnings": 17600,
       "referrals": [
         {
           "username": "jennifer001",
@@ -4953,6 +4965,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T10:15:43.825Z"
+        },
+        {
+          "username": "victorysmith",
+          "email": "sv08144293268@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798715062157-3d4fa158aeae",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T11:05:32.758Z"
         }
       ]
     }
@@ -28457,5 +28481,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "2dbf8a29151b6a28fd62b2b27346f2cdf2f89ba199798bb44c3ff9a0afe6841a",
+    "fullName": "Victoria Samuel",
+    "email": "sv08144293268@gmail.com",
+    "username": "victorysmith",
+    "phone": "08144354775",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798715062157-3d4fa158aeae",
+    "passwordSalt": "280512fb99f69c1eb23864f20bf336ec",
+    "passwordHash": "dd12a874fe9593076ec30583f6539a00595e1fa23d200c0fdea232851eb0407be50603ba5db4c05f0bea6106e237cc53da0e6995efc447665761c00e6032d97b",
+    "activated": true,
+    "activatedAt": "2026-12-31T11:05:32.758Z"
   }
 ]
