@@ -30387,9 +30387,15 @@
         "brandId": "b-milo",
         "amount": 750,
         "creditedAt": "2026-12-31T16:31:38.139Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2026-12-31T23:23:54.451Z"
       }
     ],
-    "totalBalance": 1500,
+    "totalBalance": 2250,
     "referrals": [
       {
         "username": "chisom",
