@@ -24,14 +24,14 @@
     "email": "jdf.nb123@gmail.com",
     "amount": 1900,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "9111640478",
       "name": "Samuel christiana",
       "bank": "PalmPay"
     },
     "createdAt": "2026-12-30T20:29:12.037Z",
-    "updatedAt": "2026-12-30T20:29:12.037Z"
+    "updatedAt": "2026-12-31T07:30:34.123Z"
   },
   {
     "id": "SMW-1798645927028-e50cb71971",
