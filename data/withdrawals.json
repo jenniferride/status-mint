@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798750187286-9c08fa6fe7",
+    "userId": "122224c32abd1aefb0e958446859e351f85ba5b373409546df1d4f892a51297b",
+    "username": "kingstarfx",
+    "fullName": "Kingsley chijioke igboecheonwu",
+    "email": "chijiokekingsley455@gmail.com",
+    "amount": 5000,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "8052787403",
+      "name": "Igboecheonwu Kingsley chijioke",
+      "bank": "PalmPay"
+    },
+    "createdAt": "2026-12-31T20:49:47.520Z",
+    "updatedAt": "2026-12-31T20:49:47.520Z"
+  },
+  {
     "id": "SMW-1798748259489-742f867103",
     "userId": "2c5fc8f2b009e17e3ff270536aa2fc3f8e7edca99750b5196a986763450c8498",
     "username": "princess001",
