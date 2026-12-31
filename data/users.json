@@ -29597,5 +29597,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "7f0b4a8586edb895464bbf2c68104372700ba9e0c07172d2bdd2e82bf854d763",
+    "fullName": "Mustapha alkali",
+    "email": "mustaphaalkali117@gmail.com",
+    "username": "mustaphaalkali117",
+    "phone": "09014365496",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798735938414-f99bbb3d7f03",
+    "passwordSalt": "1a43e3b0d900945092f5faaedb011980",
+    "passwordHash": "29cc6657adb2cf854e0b5f784982e4de1537756e79398071cdf5d3fef9bf68597befe4f38ea788f964a60d7d4802029d7bc1322e37b1764c18ade40e35b5b47d",
+    "activated": true,
+    "activatedAt": "2026-12-31T16:54:31.794Z"
   }
 ]
