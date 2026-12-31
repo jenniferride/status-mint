@@ -17494,9 +17494,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 750,
         "creditedAt": "2026-12-31T23:59:51.440Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2026-12-31T23:59:57.296Z"
       }
     ],
-    "totalBalance": 41750,
+    "totalBalance": 42500,
     "referrals": [
       {
         "username": "raymond",
