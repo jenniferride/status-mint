@@ -18090,9 +18090,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-31T23:12:51.243Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 750,
+        "creditedAt": "2026-12-31T23:12:57.089Z"
       }
     ],
-    "totalBalance": 7750,
+    "totalBalance": 8500,
     "withdrawalTransactions": [
       {
         "withdrawalId": "SMW-1798750529360-79e856829c",
