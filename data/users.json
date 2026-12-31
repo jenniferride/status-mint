@@ -30603,5 +30603,19 @@
     "passwordHash": "43ce6b07a9aa449677d3fb04df2f62cd7db1052d13f2d75d2c9b80746e9deb667ec6b17ae0700034ad263f316a59e3e5c3772e20c5e215b78297505872c5a651",
     "activated": true,
     "activatedAt": "2026-12-31T20:46:29.549Z"
+  },
+  {
+    "id": "8c51f273a2660adbbbc804d295b51cab40e9cb551f26665cf9ecce866a8c3988",
+    "fullName": "God bless",
+    "email": "ekorhigodbless9@gmail.com",
+    "username": "godbless001",
+    "phone": "09058094012",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798749919559-c14c17ba211b",
+    "passwordSalt": "0059e05d3da0da8d4218c5d1c4378fea",
+    "passwordHash": "f68d86795448f33f0b20286e1f8a111fd96ba49f53beafbb9b3c74ac22d815092de647bac15af586ba46889fb11906351cb4b1343c47a239f0f29c09837ecad9",
+    "activated": true,
+    "activatedAt": "2026-12-31T20:46:45.031Z"
   }
 ]
