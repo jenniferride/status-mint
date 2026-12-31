@@ -2890,17 +2890,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T17:40:02.654Z"
+      },
+      {
+        "username": "odunola",
+        "email": "odunolaadeyemi44@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798739249051-356e046f84a5",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2026-12-31T17:50:35.142Z"
       }
     ],
-    "salesBalance": 465685,
-    "referralEarnings": 465685,
+    "salesBalance": 467610,
+    "referralEarnings": 467610,
     "referralStats": {
-      "activatedFriends": 193,
-      "friendsJoined": 193,
-      "qualified": 193,
+      "activatedFriends": 194,
+      "friendsJoined": 194,
+      "qualified": 194,
       "pending": 0,
-      "totalEarnings": 465685,
-      "todayEarnings": 36850,
+      "totalEarnings": 467610,
+      "todayEarnings": 38775,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5217,6 +5229,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T17:40:02.654Z"
+        },
+        {
+          "username": "odunola",
+          "email": "odunolaadeyemi44@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798739249051-356e046f84a5",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2026-12-31T17:50:35.142Z"
         }
       ]
     }
@@ -29936,5 +29960,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "0fd7251dbb8565d366f795030de30d8fd44facf6c48707e07791b7e142d441c4",
+    "fullName": "Adeyemi Odunola",
+    "email": "odunolaadeyemi44@gmail.com",
+    "username": "odunola",
+    "phone": "09166488015",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798739249051-356e046f84a5",
+    "passwordSalt": "6a5fd2012c2cf95b08e17e949fdef11c",
+    "passwordHash": "83a488e4ac51b228a3e413b8055663f7b5a57f6a6b0dea26bc421b3ed425e90cd5d299c5040e33e30c045748441e82565a663881806a0b05da02822e646b8dbe",
+    "activated": true,
+    "activatedAt": "2026-12-31T17:50:35.142Z"
   }
 ]
