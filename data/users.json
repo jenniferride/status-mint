@@ -5993,17 +5993,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T08:46:04.193Z"
+      },
+      {
+        "username": "patrick",
+        "email": "maduwubapatrick548@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798830649941-969b4a182965",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T19:11:46.341Z"
       }
     ],
-    "salesBalance": 26950,
-    "referralEarnings": 26950,
+    "salesBalance": 32725,
+    "referralEarnings": 32725,
     "referralStats": {
-      "activatedFriends": 8,
-      "friendsJoined": 8,
-      "qualified": 8,
+      "activatedFriends": 9,
+      "friendsJoined": 9,
+      "qualified": 9,
       "pending": 0,
-      "totalEarnings": 26950,
-      "todayEarnings": 1925,
+      "totalEarnings": 32725,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "rosy",
@@ -6100,6 +6112,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T08:46:04.193Z"
+        },
+        {
+          "username": "patrick",
+          "email": "maduwubapatrick548@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798830649941-969b4a182965",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T19:11:46.341Z"
         }
       ]
     }
@@ -35476,5 +35500,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "be501e6de155f6977863e1b6296c9a887dc6dd505043a694a82098999d6530ca",
+    "fullName": "Patrick chisom",
+    "email": "maduwubapatrick548@gmail.com",
+    "username": "patrick",
+    "phone": "09062308490",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798830649941-969b4a182965",
+    "passwordSalt": "1a58f3342dc4a849d4260fc5c38926a9",
+    "passwordHash": "5e72d2a10014398134894415e0334ff8098809b617f6b6b56d3cd3e209f76251c9e0e142eb55ff74df1f358ff166da8d8433c265802eb33915a733eda57d41f3",
+    "activated": true,
+    "activatedAt": "2027-01-01T19:11:46.341Z"
   }
 ]
