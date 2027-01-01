@@ -3190,17 +3190,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T21:13:52.155Z"
+      },
+      {
+        "username": "peckylove",
+        "email": "otupeculiar76@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798840031942-99a08c104c29",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T21:50:16.242Z"
       }
     ],
-    "salesBalance": 522610,
-    "referralEarnings": 522610,
+    "salesBalance": 524535,
+    "referralEarnings": 524535,
     "referralStats": {
-      "activatedFriends": 218,
-      "friendsJoined": 218,
-      "qualified": 218,
+      "activatedFriends": 219,
+      "friendsJoined": 219,
+      "qualified": 219,
       "pending": 0,
-      "totalEarnings": 522610,
-      "todayEarnings": 47300,
+      "totalEarnings": 524535,
+      "todayEarnings": 49225,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5817,6 +5829,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T21:13:52.155Z"
+        },
+        {
+          "username": "peckylove",
+          "email": "otupeculiar76@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798840031942-99a08c104c29",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T21:50:16.242Z"
         }
       ]
     }
@@ -35901,5 +35925,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "69d8b1051ef60a6c527bf8ccf2cfa158e791647bb454306a62a25a95713f1f8a",
+    "fullName": "Otu Peculiar nmesomachi",
+    "email": "otupeculiar76@gmail.com",
+    "username": "peckylove",
+    "phone": "07044218751",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798840031942-99a08c104c29",
+    "passwordSalt": "714bed53879b1dbe5419a84fd8a0bd05",
+    "passwordHash": "529f0bb6db2c05c50cae88686ef5039767bf7db8edd168809bc6626417a471683a6c23e8aab79019ef031f95880153693f48e6cfb4caef5e06cc6452781dcfc1",
+    "activated": true,
+    "activatedAt": "2027-01-01T21:50:16.242Z"
   }
 ]
