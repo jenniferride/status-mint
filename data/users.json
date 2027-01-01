@@ -10565,9 +10565,15 @@
         "brandId": "b-dangote",
         "amount": 750,
         "creditedAt": "2027-01-01T18:11:45.956Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 750,
+        "creditedAt": "2027-01-01T18:11:54.744Z"
       }
     ],
-    "totalBalance": 62250
+    "totalBalance": 63000
   },
   {
     "id": "8737ad1813a4e0419d9207d2adafa69bccddc58ffe83981e79b68c5d9a77a866",
