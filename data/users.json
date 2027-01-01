@@ -8811,9 +8811,15 @@
         "brandId": "b-jumia",
         "amount": 750,
         "creditedAt": "2026-12-31T07:46:54.993Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-01T04:13:01.916Z"
       }
     ],
-    "totalBalance": 18500
+    "totalBalance": 19250
   },
   {
     "id": "38651d061e65494a849010fb40833df5f13c38a5b001c4c61320f705347b4bd2",
