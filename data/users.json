@@ -3046,17 +3046,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T10:33:55.522Z"
+      },
+      {
+        "username": "gracee",
+        "email": "isaacikechukwuamarachi@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798799498114-d373f548f430",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T10:35:39.959Z"
       }
     ],
-    "salesBalance": 490710,
-    "referralEarnings": 490710,
+    "salesBalance": 493735,
+    "referralEarnings": 493735,
     "referralStats": {
-      "activatedFriends": 206,
-      "friendsJoined": 206,
-      "qualified": 206,
+      "activatedFriends": 207,
+      "friendsJoined": 207,
+      "qualified": 207,
       "pending": 0,
-      "totalEarnings": 490710,
-      "todayEarnings": 15400,
+      "totalEarnings": 493735,
+      "todayEarnings": 18425,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5529,6 +5541,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T10:33:55.522Z"
+        },
+        {
+          "username": "gracee",
+          "email": "isaacikechukwuamarachi@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798799498114-d373f548f430",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T10:35:39.959Z"
         }
       ]
     }
@@ -34366,5 +34390,19 @@
     "passwordHash": "63810975fb23cbd38c82116d3ec38b5175cc020609bc6df62fd0245b847f53deabe5bca2d2686aa9cd79d939124f4fc55f94e6cb33011291a8f1fe8baa71ac14",
     "activated": true,
     "activatedAt": "2027-01-01T10:33:55.522Z"
+  },
+  {
+    "id": "662d0e1352beabf6e1bf8000fdb12bc74a00f6893ca94c716ddadc5170f2dd82",
+    "fullName": "Isaac Amarachi",
+    "email": "isaacikechukwuamarachi@gmail.com",
+    "username": "gracee",
+    "phone": "08123419297",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798799498114-d373f548f430",
+    "passwordSalt": "8b7134e4cf630885b7118b25d35be88b",
+    "passwordHash": "440830cc1bf8248deb2ae90292f0058ecc25bfd89c31091a1b9cd7a5959d20a276deb22e779b583890e1f3bd4b46255052aed7dee2cf94f2272815225b8b104e",
+    "activated": true,
+    "activatedAt": "2027-01-01T10:35:39.959Z"
   }
 ]
