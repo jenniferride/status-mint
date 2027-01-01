@@ -19708,9 +19708,15 @@
         "brandId": "b-netflix",
         "amount": 750,
         "creditedAt": "2026-12-31T08:41:01.970Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-01T08:08:49.618Z"
       }
     ],
-    "totalBalance": 35000,
+    "totalBalance": 35750,
     "referrals": [
       {
         "username": "mamamide",
