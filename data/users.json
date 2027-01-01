@@ -3202,17 +3202,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T21:50:16.242Z"
+      },
+      {
+        "username": "pwise090",
+        "email": "pwise0903@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798840977378-70089b098c54",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T22:05:40.884Z"
       }
     ],
-    "salesBalance": 524535,
-    "referralEarnings": 524535,
+    "salesBalance": 526460,
+    "referralEarnings": 526460,
     "referralStats": {
-      "activatedFriends": 219,
-      "friendsJoined": 219,
-      "qualified": 219,
+      "activatedFriends": 220,
+      "friendsJoined": 220,
+      "qualified": 220,
       "pending": 0,
-      "totalEarnings": 524535,
-      "todayEarnings": 49225,
+      "totalEarnings": 526460,
+      "todayEarnings": 51150,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5841,6 +5853,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T21:50:16.242Z"
+        },
+        {
+          "username": "pwise090",
+          "email": "pwise0903@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798840977378-70089b098c54",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T22:05:40.884Z"
         }
       ]
     }
@@ -35954,5 +35978,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "29e5eb4bd6a3e74e9ae37040b4c08a6a5d67a145ab4086752cfe23a3a1eecc1e",
+    "fullName": "Mathew asipita Samuel",
+    "email": "pwise0903@gmail.com",
+    "username": "pwise090",
+    "phone": "07025426386",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798840977378-70089b098c54",
+    "passwordSalt": "c404902fa6f83be3856d22e6237e179c",
+    "passwordHash": "297f8440cc6a7d2faadbf0b75c2e7e3ff530c80564bfbb8700e35f9e2b85d4f90d5ef7ecf79a580d98e13d6c19e5672f12fecc818a7e77a949d72154716ddeb3",
+    "activated": true,
+    "activatedAt": "2027-01-01T22:05:40.884Z"
   }
 ]
