@@ -3154,17 +3154,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T19:38:22.513Z"
+      },
+      {
+        "username": "sonialee",
+        "email": "ezekielgift889@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798835465663-9d22595e8139",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T20:32:12.374Z"
       }
     ],
-    "salesBalance": 516835,
-    "referralEarnings": 516835,
+    "salesBalance": 518760,
+    "referralEarnings": 518760,
     "referralStats": {
-      "activatedFriends": 215,
-      "friendsJoined": 215,
-      "qualified": 215,
+      "activatedFriends": 216,
+      "friendsJoined": 216,
+      "qualified": 216,
       "pending": 0,
-      "totalEarnings": 516835,
-      "todayEarnings": 41525,
+      "totalEarnings": 518760,
+      "todayEarnings": 43450,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5745,6 +5757,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T19:38:22.513Z"
+        },
+        {
+          "username": "sonialee",
+          "email": "ezekielgift889@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798835465663-9d22595e8139",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T20:32:12.374Z"
         }
       ]
     }
@@ -35615,5 +35639,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "196a83362fc893cd7ac67e8e4fbbc7f38b35c2f978ca9a021e19e50b1675992a",
+    "fullName": "Gift Ezekiel",
+    "email": "ezekielgift889@gmail.com",
+    "username": "sonialee",
+    "phone": "08114965198",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798835465663-9d22595e8139",
+    "passwordSalt": "840e771513a55c44971cb7f639f97eea",
+    "passwordHash": "b8d1ca95a7381685e96928bbcd517ba1ab9712f81662f15480aa8005137ef660e707d2eeb78cbae356c8639d4a7e30db69c907207ea5cb819762a1f39360e66d",
+    "activated": true,
+    "activatedAt": "2027-01-01T20:32:12.374Z"
   }
 ]
