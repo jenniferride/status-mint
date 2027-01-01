@@ -40,6 +40,58 @@
     "passwordSalt": "8d36fc23ddd84f25236604bf01640ee6",
     "passwordHash": "a063f9c3465621ad841bd04e0428e618588e9938b40bc8a058413eb31fd84f869a340a5a5a6f55fb3de3665077b7a9276ad356b17a37d94bc72c2ee89aa635bb",
     "activated": true,
-    "activatedAt": "2027-01-01T13:34:37.882Z"
+    "activatedAt": "2027-01-01T13:34:37.882Z",
+    "referrals": [
+      {
+        "username": "losk",
+        "email": "okaka@gmail.com",
+        "plan": "lite",
+        "amount": 100,
+        "commission": 55,
+        "paymentReference": "SM-1798810551449-406069071623",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T13:37:28.855Z"
+      }
+    ],
+    "salesBalance": 55,
+    "referralEarnings": 55,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 55,
+      "todayEarnings": 55,
+      "referrals": [
+        {
+          "username": "losk",
+          "email": "okaka@gmail.com",
+          "plan": "lite",
+          "amount": 100,
+          "commission": 55,
+          "paymentReference": "SM-1798810551449-406069071623",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T13:37:28.855Z"
+        }
+      ]
+    }
+  },
+  {
+    "id": "956e5ec1eaca40a867726a13d08e5204aaf6097203c6c127db7cec516f089617",
+    "fullName": "Omo oas",
+    "email": "okaka@gmail.com",
+    "username": "losk",
+    "phone": "09167849443",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798810551449-406069071623",
+    "passwordSalt": "4d1a564731eaa2dba0c783f1a1719868",
+    "passwordHash": "42cad2e01d1469e78f4da78289b83876e6b1a45760f9816914e301dc33dc7b500cbae1e09cf712bfd2e7c81665995467a6f977915e91826865c0719ef5ee849c",
+    "activated": true,
+    "activatedAt": "2027-01-01T13:37:28.855Z"
   }
 ]
