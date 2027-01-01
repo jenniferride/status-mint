@@ -31886,9 +31886,15 @@
         "brandId": "b-dangote",
         "amount": 750,
         "creditedAt": "2027-01-01T07:44:54.855Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 750,
+        "creditedAt": "2027-01-01T07:45:02.409Z"
       }
     ],
-    "totalBalance": 6000
+    "totalBalance": 6750
   },
   {
     "id": "812bedb3c69f21b2e0442453bfa7ae13c4f4bc45e17b216f20206541e594e3e5",
