@@ -3070,17 +3070,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T14:32:26.729Z"
+      },
+      {
+        "username": "padlove001",
+        "email": "princepadlove@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798818245932-1f934dfbb325",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T15:47:58.554Z"
       }
     ],
-    "salesBalance": 495660,
-    "referralEarnings": 495660,
+    "salesBalance": 497585,
+    "referralEarnings": 497585,
     "referralStats": {
-      "activatedFriends": 208,
-      "friendsJoined": 208,
-      "qualified": 208,
+      "activatedFriends": 209,
+      "friendsJoined": 209,
+      "qualified": 209,
       "pending": 0,
-      "totalEarnings": 495660,
-      "todayEarnings": 20350,
+      "totalEarnings": 497585,
+      "todayEarnings": 22275,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5577,6 +5589,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T14:32:26.729Z"
+        },
+        {
+          "username": "padlove001",
+          "email": "princepadlove@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798818245932-1f934dfbb325",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T15:47:58.554Z"
         }
       ]
     }
@@ -34732,5 +34756,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "4e29bc9a415bb6ac4406b40341ae2ff3096ac83f996c4a877884664e29525d5d",
+    "fullName": "Prince sogbossi",
+    "email": "princepadlove@gmail.com",
+    "username": "padlove001",
+    "phone": "08077884812",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798818245932-1f934dfbb325",
+    "passwordSalt": "11d93b45ab144e8ef1b5701b6ea8f4b6",
+    "passwordHash": "6011ee16bf767814c309c47b30cd4fa6291da30184f0aaf54fc2dcce20173d12496b985b92ea12c3728081b90984df434213d27cc8dff0d04f6a0bf9bcc78a75",
+    "activated": true,
+    "activatedAt": "2027-01-01T15:47:58.554Z"
   }
 ]
