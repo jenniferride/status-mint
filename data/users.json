@@ -30768,9 +30768,15 @@
         "brandId": "b-sunking",
         "amount": 750,
         "creditedAt": "2027-01-01T15:42:17.327Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 750,
+        "creditedAt": "2027-01-01T15:42:24.751Z"
       }
     ],
-    "totalBalance": 5250
+    "totalBalance": 6000
   },
   {
     "id": "58fdef88c1c933f57f72f4db7b0e069850063a2555acf0f6b2b9b44e09912742",
