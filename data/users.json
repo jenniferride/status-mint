@@ -26328,9 +26328,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-31T06:59:20.201Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-01T08:25:15.510Z"
       }
     ],
-    "totalBalance": 6000
+    "totalBalance": 6750
   },
   {
     "id": "3724597c0d8c7ec62a73808c43ea24a62bb62c7342556d9dcb1223c6591daf5f",
