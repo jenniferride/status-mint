@@ -19714,9 +19714,15 @@
         "brandId": "b-chowdeck",
         "amount": 750,
         "creditedAt": "2027-01-01T08:08:49.618Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-01T08:08:52.276Z"
       }
     ],
-    "totalBalance": 35750,
+    "totalBalance": 36500,
     "referrals": [
       {
         "username": "mamamide",
