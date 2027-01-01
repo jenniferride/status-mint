@@ -3094,17 +3094,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T18:02:38.574Z"
+      },
+      {
+        "username": "elizabeth",
+        "email": "sammikeyoluwasiye@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798826478345-0eae92c3a3de",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T18:08:25.839Z"
       }
     ],
-    "salesBalance": 499510,
-    "referralEarnings": 499510,
+    "salesBalance": 501435,
+    "referralEarnings": 501435,
     "referralStats": {
-      "activatedFriends": 210,
-      "friendsJoined": 210,
-      "qualified": 210,
+      "activatedFriends": 211,
+      "friendsJoined": 211,
+      "qualified": 211,
       "pending": 0,
-      "totalEarnings": 499510,
-      "todayEarnings": 24200,
+      "totalEarnings": 501435,
+      "todayEarnings": 26125,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5625,6 +5637,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T18:02:38.574Z"
+        },
+        {
+          "username": "elizabeth",
+          "email": "sammikeyoluwasiye@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798826478345-0eae92c3a3de",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T18:08:25.839Z"
         }
       ]
     }
@@ -34961,5 +34985,19 @@
     "passwordHash": "1ab49af99ff22a23a6c742213daf9288bec1e09751968b0a03cca481dfc61728e38fe695833def5338d763e081a04e520b352f9c609306eb739da323a08f0d59",
     "activated": true,
     "activatedAt": "2027-01-01T18:02:38.574Z"
+  },
+  {
+    "id": "86c812486d5fa7b2b763ec61a9302a928f7f7c149cb05b1c70c1deb2a66744e2",
+    "fullName": "Elizabeth oluwatosin ojo",
+    "email": "sammikeyoluwasiye@gmail.com",
+    "username": "elizabeth",
+    "phone": "09028992280",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798826478345-0eae92c3a3de",
+    "passwordSalt": "a6646bb0a4bca3bf41dc5eac89e21430",
+    "passwordHash": "558015bb8f7da41fa593e519fb6d2c21c86e3267dc40c791fe522676de8c31c2bbbbbb3272bc62d57ee0b48000246ca458e44a979ccbbc4273c7c05f5e4793c0",
+    "activated": true,
+    "activatedAt": "2027-01-01T18:08:25.839Z"
   }
 ]
