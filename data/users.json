@@ -34443,8 +34443,14 @@
         "brandId": "b-sunking",
         "amount": 750,
         "creditedAt": "2027-01-01T10:54:23.460Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2027-01-01T10:54:56.564Z"
       }
     ],
-    "totalBalance": 2250
+    "totalBalance": 3000
   }
 ]
