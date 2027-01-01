@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798837649465-4e71526c49",
+    "userId": "b8642733847a9f21e2c6cddd370347b71aabbe665539863207de7c4bf17be2bf",
+    "username": "diva002",
+    "fullName": "Mercy Mercy",
+    "email": "sophiagold698@gmail.com",
+    "amount": 50000,
+    "wallet": "Status Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "1529361540",
+      "name": "Onuachu Mercy chinemerem",
+      "bank": "Access Bank"
+    },
+    "createdAt": "2027-01-01T21:07:29.722Z",
+    "updatedAt": "2027-01-01T21:07:29.722Z"
+  },
+  {
     "id": "SMW-1798796877272-4d48fe2105",
     "userId": "2c5fc8f2b009e17e3ff270536aa2fc3f8e7edca99750b5196a986763450c8498",
     "username": "princess001",
