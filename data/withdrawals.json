@@ -58,14 +58,14 @@
     "email": "praizandy@gmail.cone",
     "amount": 5770,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8141662914",
       "name": "Andrew itunu",
       "bank": "Moniepoint MFB"
     },
     "createdAt": "2026-12-31T18:12:43.079Z",
-    "updatedAt": "2026-12-31T18:12:43.079Z"
+    "updatedAt": "2027-01-01T07:53:18.761Z"
   },
   {
     "id": "SMW-1798724775587-47eb99e83b",
