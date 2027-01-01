@@ -25587,7 +25587,45 @@
         "creditedAt": "2027-01-01T00:53:52.897Z"
       }
     ],
-    "totalBalance": 6000
+    "totalBalance": 6000,
+    "referrals": [
+      {
+        "username": "emzy",
+        "email": "cyplus777@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798837469838-aaeab9bbda56",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T21:06:28.833Z"
+      }
+    ],
+    "salesBalance": 1925,
+    "referralEarnings": 1925,
+    "referralStats": {
+      "activatedFriends": 1,
+      "friendsJoined": 1,
+      "qualified": 1,
+      "pending": 0,
+      "totalEarnings": 1925,
+      "todayEarnings": 1925,
+      "referrals": [
+        {
+          "username": "emzy",
+          "email": "cyplus777@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798837469838-aaeab9bbda56",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T21:06:28.833Z"
+        }
+      ]
+    }
   },
   {
     "id": "c564d25f58702f967f6ac4e3028795843b63132982c0242c6f0df9dbf4065897",
@@ -35763,5 +35801,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "f220b3268e2574ec53b7df522a7e5899180b434c337e9a3b20663884558bb7c6",
+    "fullName": "Emmanuel aisien",
+    "email": "cyplus777@gmail.com",
+    "username": "emzy",
+    "phone": "08151723987",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798837469838-aaeab9bbda56",
+    "passwordSalt": "f72d400ffc0336327e1bac08c6c2e4b2",
+    "passwordHash": "adaa59cfb15b2a96845bd86466d885d09a8a4ba3680a86ba411b1483d3e5f90d2df1c20d5c8e2fe6410a6c66a95bd6dd9bd0ef47a1a30e9415f48be339d81b08",
+    "activated": true,
+    "activatedAt": "2027-01-01T21:06:28.833Z"
   }
 ]
