@@ -3142,17 +3142,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T19:08:27.719Z"
+      },
+      {
+        "username": "ismailminna",
+        "email": "adioismail66@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798832206640-7cc1870ac22e",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T19:38:22.513Z"
       }
     ],
-    "salesBalance": 514910,
-    "referralEarnings": 514910,
+    "salesBalance": 516835,
+    "referralEarnings": 516835,
     "referralStats": {
-      "activatedFriends": 214,
-      "friendsJoined": 214,
-      "qualified": 214,
+      "activatedFriends": 215,
+      "friendsJoined": 215,
+      "qualified": 215,
       "pending": 0,
-      "totalEarnings": 514910,
-      "todayEarnings": 39600,
+      "totalEarnings": 516835,
+      "todayEarnings": 41525,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5721,6 +5733,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T19:08:27.719Z"
+        },
+        {
+          "username": "ismailminna",
+          "email": "adioismail66@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798832206640-7cc1870ac22e",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T19:38:22.513Z"
         }
       ]
     }
@@ -35520,5 +35544,19 @@
     "passwordHash": "5e72d2a10014398134894415e0334ff8098809b617f6b6b56d3cd3e209f76251c9e0e142eb55ff74df1f358ff166da8d8433c265802eb33915a733eda57d41f3",
     "activated": true,
     "activatedAt": "2027-01-01T19:11:46.341Z"
+  },
+  {
+    "id": "c96756044db7976ecae48b64ce5a14d2d0de1e0b6138c9bcc6e16d921a496a4d",
+    "fullName": "Ismail Adio",
+    "email": "adioismail66@gmail.com",
+    "username": "ismailminna",
+    "phone": "07048589691",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798832206640-7cc1870ac22e",
+    "passwordSalt": "966100c3cfd46a3994d388f51a24fad4",
+    "passwordHash": "06e5c1b06cfb2eedeffc52358ad122f55f31a0d6f9f3339d268a8ec527aa63a5a4391fb7ba878dada309d035757b2bb0263394abd16f1771e119b3e47333567d",
+    "activated": true,
+    "activatedAt": "2027-01-01T19:38:22.513Z"
   }
 ]
