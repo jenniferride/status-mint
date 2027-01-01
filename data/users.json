@@ -3130,17 +3130,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T18:53:50.323Z"
+      },
+      {
+        "username": "aziakpono002",
+        "email": "gagamatthew810@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798830350193-e5a9b24bba27",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T19:08:27.719Z"
       }
     ],
-    "salesBalance": 509135,
-    "referralEarnings": 509135,
+    "salesBalance": 514910,
+    "referralEarnings": 514910,
     "referralStats": {
-      "activatedFriends": 213,
-      "friendsJoined": 213,
-      "qualified": 213,
+      "activatedFriends": 214,
+      "friendsJoined": 214,
+      "qualified": 214,
       "pending": 0,
-      "totalEarnings": 509135,
-      "todayEarnings": 33825,
+      "totalEarnings": 514910,
+      "todayEarnings": 39600,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5697,6 +5709,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T18:53:50.323Z"
+        },
+        {
+          "username": "aziakpono002",
+          "email": "gagamatthew810@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798830350193-e5a9b24bba27",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T19:08:27.719Z"
         }
       ]
     }
@@ -35381,5 +35405,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "0899f33d720be0b5ba6df48b2b4724dded5dec7178c9cf4b656959a0d8f1d733",
+    "fullName": "MESHACK AZIAKPONO",
+    "email": "gagamatthew810@gmail.com",
+    "username": "aziakpono002",
+    "phone": "08140704861",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798830350193-e5a9b24bba27",
+    "passwordSalt": "23fd30be483985412922a15d1109ac89",
+    "passwordHash": "1ad051f5e7b5112d6d5f56d3cbacbea34f89f6b12b3b7aee330e7cd9208aa958b8b853119eec60b8f1539796728ee7c92426df87abf750b53b51651f7494bf68",
+    "activated": true,
+    "activatedAt": "2027-01-01T19:08:27.719Z"
   }
 ]
