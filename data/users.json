@@ -5900,9 +5900,15 @@
         "brandId": "b-jumia",
         "amount": 750,
         "creditedAt": "2027-01-01T00:00:38.483Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-netflix",
+        "brandId": "b-netflix",
+        "amount": 750,
+        "creditedAt": "2027-01-01T00:04:40.185Z"
       }
     ],
-    "totalBalance": 17750,
+    "totalBalance": 18500,
     "withdrawalTransactions": [
       {
         "withdrawalId": "SMW-1798199320414-b378f10e4d",
