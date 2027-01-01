@@ -35761,9 +35761,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-01T18:17:44.617Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 750,
+        "creditedAt": "2027-01-01T23:02:47.248Z"
       }
     ],
-    "totalBalance": 1500
+    "totalBalance": 2250
   },
   {
     "id": "86c812486d5fa7b2b763ec61a9302a928f7f7c149cb05b1c70c1deb2a66744e2",
