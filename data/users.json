@@ -3106,17 +3106,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T18:08:25.839Z"
+      },
+      {
+        "username": "saratu001",
+        "email": "saratuyusuf316@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798826821582-c8382f59a44c",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T18:11:46.134Z"
       }
     ],
-    "salesBalance": 501435,
-    "referralEarnings": 501435,
+    "salesBalance": 507210,
+    "referralEarnings": 507210,
     "referralStats": {
-      "activatedFriends": 211,
-      "friendsJoined": 211,
-      "qualified": 211,
+      "activatedFriends": 212,
+      "friendsJoined": 212,
+      "qualified": 212,
       "pending": 0,
-      "totalEarnings": 501435,
-      "todayEarnings": 26125,
+      "totalEarnings": 507210,
+      "todayEarnings": 31900,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5649,6 +5661,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T18:08:25.839Z"
+        },
+        {
+          "username": "saratu001",
+          "email": "saratuyusuf316@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798826821582-c8382f59a44c",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T18:11:46.134Z"
         }
       ]
     }
@@ -35035,5 +35059,19 @@
     "passwordHash": "558015bb8f7da41fa593e519fb6d2c21c86e3267dc40c791fe522676de8c31c2bbbbbb3272bc62d57ee0b48000246ca458e44a979ccbbc4273c7c05f5e4793c0",
     "activated": true,
     "activatedAt": "2027-01-01T18:08:25.839Z"
+  },
+  {
+    "id": "ce965cd6168988f76c692f6d814305aec013d59c758543f5b1c570acf90bd427",
+    "fullName": "Saratu Yusuf",
+    "email": "saratuyusuf316@gmail.com",
+    "username": "saratu001",
+    "phone": "07038721998",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798826821582-c8382f59a44c",
+    "passwordSalt": "ca97c1bd455f16d4e6e7729b9783d4b8",
+    "passwordHash": "c4c47b8c077817dcc2b40a328a8ebae6c28a8c718f1c5e743fa358a3f8087262ea315eec2915aa83138beee1ea99a9a244320c3e89618cca44e551d338c1a98f",
+    "activated": true,
+    "activatedAt": "2027-01-01T18:11:46.134Z"
   }
 ]
