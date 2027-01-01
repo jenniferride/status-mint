@@ -27,5 +27,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "019d289d3ce609616fec8f762db8e83a7760d462e1fdc081a7a1ae0e3b6b9df4",
+    "fullName": "Okoau oo",
+    "email": "no@gmail.com",
+    "username": "laks",
+    "phone": "08181694346",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798810420407-be84570cfe13",
+    "passwordSalt": "8d36fc23ddd84f25236604bf01640ee6",
+    "passwordHash": "a063f9c3465621ad841bd04e0428e618588e9938b40bc8a058413eb31fd84f869a340a5a5a6f55fb3de3665077b7a9276ad356b17a37d94bc72c2ee89aa635bb",
+    "activated": true,
+    "activatedAt": "2027-01-01T13:34:37.882Z"
   }
 ]
