@@ -17506,9 +17506,15 @@
         "brandId": "b-jumia",
         "amount": 750,
         "creditedAt": "2027-01-01T00:00:04.498Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2027-01-01T00:00:10.615Z"
       }
     ],
-    "totalBalance": 43250,
+    "totalBalance": 44000,
     "referrals": [
       {
         "username": "raymond",
