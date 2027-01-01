@@ -17863,9 +17863,15 @@
         "brandId": "b-sunking",
         "amount": 750,
         "creditedAt": "2026-12-31T09:05:03.223Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-01T19:16:09.263Z"
       }
     ],
-    "totalBalance": 37500
+    "totalBalance": 38250
   },
   {
     "id": "e4b0d397f0140fd3d531816a98c37e4cbbea5255461b94f9980339f571c76436",
