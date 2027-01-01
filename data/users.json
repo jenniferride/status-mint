@@ -3166,17 +3166,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T20:32:12.374Z"
+      },
+      {
+        "username": "amir",
+        "email": "hassanabdullahihassan084@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798836106725-1ab7c099607f",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T20:43:16.291Z"
       }
     ],
-    "salesBalance": 518760,
-    "referralEarnings": 518760,
+    "salesBalance": 520685,
+    "referralEarnings": 520685,
     "referralStats": {
-      "activatedFriends": 216,
-      "friendsJoined": 216,
-      "qualified": 216,
+      "activatedFriends": 217,
+      "friendsJoined": 217,
+      "qualified": 217,
       "pending": 0,
-      "totalEarnings": 518760,
-      "todayEarnings": 43450,
+      "totalEarnings": 520685,
+      "todayEarnings": 45375,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5769,6 +5781,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T20:32:12.374Z"
+        },
+        {
+          "username": "amir",
+          "email": "hassanabdullahihassan084@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798836106725-1ab7c099607f",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T20:43:16.291Z"
         }
       ]
     }
@@ -35668,5 +35692,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "18f79ce07b7337b26b2c3eaec2265af991fed53345851a7d19480280875829f5",
+    "fullName": "Hassan Abdullahi Hassan",
+    "email": "hassanabdullahihassan084@gmail.com",
+    "username": "amir",
+    "phone": "07048607008",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798836106725-1ab7c099607f",
+    "passwordSalt": "2373d20cfd8e01bc27b160a04e454ef1",
+    "passwordHash": "08fa2bc9e16ab4154afbb1ea63fb4fe7e1bb6cd61d17ebd4c872274d8cff75edd026fd5e0e2b36b1065bb379d8d3065448b1d7e52413db64919593ee6e8cb5c0",
+    "activated": true,
+    "activatedAt": "2027-01-01T20:43:16.291Z"
   }
 ]
