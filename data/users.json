@@ -17500,9 +17500,15 @@
         "brandId": "b-chowdeck",
         "amount": 750,
         "creditedAt": "2026-12-31T23:59:57.296Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 750,
+        "creditedAt": "2027-01-01T00:00:04.498Z"
       }
     ],
-    "totalBalance": 42500,
+    "totalBalance": 43250,
     "referrals": [
       {
         "username": "raymond",
