@@ -3178,17 +3178,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T20:43:16.291Z"
+      },
+      {
+        "username": "dumebe01",
+        "email": "johnabayomi153@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798837943219-7e0918e413a8",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T21:13:52.155Z"
       }
     ],
-    "salesBalance": 520685,
-    "referralEarnings": 520685,
+    "salesBalance": 522610,
+    "referralEarnings": 522610,
     "referralStats": {
-      "activatedFriends": 217,
-      "friendsJoined": 217,
-      "qualified": 217,
+      "activatedFriends": 218,
+      "friendsJoined": 218,
+      "qualified": 218,
       "pending": 0,
-      "totalEarnings": 520685,
-      "todayEarnings": 45375,
+      "totalEarnings": 522610,
+      "todayEarnings": 47300,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5793,6 +5805,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T20:43:16.291Z"
+        },
+        {
+          "username": "dumebe01",
+          "email": "johnabayomi153@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798837943219-7e0918e413a8",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T21:13:52.155Z"
         }
       ]
     }
@@ -35833,5 +35857,19 @@
     "passwordHash": "adaa59cfb15b2a96845bd86466d885d09a8a4ba3680a86ba411b1483d3e5f90d2df1c20d5c8e2fe6410a6c66a95bd6dd9bd0ef47a1a30e9415f48be339d81b08",
     "activated": true,
     "activatedAt": "2027-01-01T21:06:28.833Z"
+  },
+  {
+    "id": "a41f87627f71afed21afab4610f0593aaba03836d7000ee5f02f22712cba390a",
+    "fullName": "Dumebe olamilekan",
+    "email": "johnabayomi153@gmail.com",
+    "username": "dumebe01",
+    "phone": "09115994197",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798837943219-7e0918e413a8",
+    "passwordSalt": "595165e0d57580ecb863345751ffbff8",
+    "passwordHash": "83eaf1c47f7c09bc1a5969bd395194fefd376c4754beaeb5e43f4f9f6909ba8e6318fd6d1da269222eca4de533dc46d643b032b4cfa7fb3b4530958a3b4a11f9",
+    "activated": true,
+    "activatedAt": "2027-01-01T21:13:52.155Z"
   }
 ]
