@@ -107,5 +107,19 @@
     "passwordHash": "d226a6143c7fb29cb1070b13f4e9616e741f8bfd533a2c36b372ce6c44186997c1bbe5bb5467b501f825fbf6a9a376e759392a5271347ee668cda9faa739aee8",
     "activated": true,
     "activatedAt": "2027-01-01T13:47:59.481Z"
+  },
+  {
+    "id": "6b4f3bee9c773953d6951e1e475adcece81ac74e1e50b30887aa6cc45ab9eadd",
+    "fullName": "Samuel Sampson",
+    "email": "samibrown6770@gmail.com",
+    "username": "samibrown333",
+    "phone": "08130938981",
+    "plan": "lite",
+    "amount": 100,
+    "paymentReference": "SM-1798811194463-ae0dee3bd7b5",
+    "passwordSalt": "401a71197c0c5662bd61fec22b159b98",
+    "passwordHash": "769e01bf630565e15b8e926fdcc8bdd64c27cffdce35b675787227fcf16af16cb4746996a08de98900a538cafd63561aed83a5c92c50201c5100f167b168dedf",
+    "activated": true,
+    "activatedAt": "2027-01-01T13:48:55.592Z"
   }
 ]
