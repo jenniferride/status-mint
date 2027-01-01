@@ -11,6 +11,15 @@
     "passwordSalt": "3ef87270913060dc8ddbe6e936ab989d",
     "passwordHash": "de5c52613a9d9bf81215d0a192ae754ed4b574b0b27916b914a085eb690acd2a59c003a1fc85d0e8a63f7fdc9da70f353667492a99140600e6dfbeb79ecad438",
     "activated": true,
-    "activatedAt": "2027-01-01T12:17:34.976Z"
+    "activatedAt": "2027-01-01T12:17:34.976Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-01T12:18:05.162Z"
+      }
+    ],
+    "totalBalance": 750
   }
 ]
