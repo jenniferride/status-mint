@@ -7,14 +7,14 @@
     "email": "ifedimmajoy924@gmail.com",
     "amount": 700,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "9069623610",
       "name": "Nwankwo Ifedimma princess",
       "bank": "PalmPay"
     },
     "createdAt": "2027-01-01T09:47:57.427Z",
-    "updatedAt": "2027-01-01T09:47:57.427Z"
+    "updatedAt": "2027-01-01T09:59:05.638Z"
   },
   {
     "id": "SMW-1798794715118-eb5f7ac647",
