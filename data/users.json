@@ -31602,8 +31602,9 @@
         "withdrawalId": "SMW-1798794715118-eb5f7ac647",
         "wallet": "Sales Wallet",
         "amount": 1900,
-        "status": "Pending",
-        "createdAt": "2027-01-01T09:11:55.295Z"
+        "status": "Approved",
+        "createdAt": "2027-01-01T09:11:55.295Z",
+        "approvedAt": "2027-01-01T09:58:17.253Z"
       }
     ]
   },
