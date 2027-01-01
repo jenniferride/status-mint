@@ -19245,9 +19245,15 @@
         "brandId": "b-cocacola",
         "amount": 750,
         "creditedAt": "2027-01-01T10:14:52.591Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 750,
+        "creditedAt": "2027-01-01T10:15:12.966Z"
       }
     ],
-    "totalBalance": 9250,
+    "totalBalance": 10000,
     "withdrawalTransactions": [
       {
         "withdrawalId": "SMW-1798750529360-79e856829c",
