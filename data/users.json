@@ -19738,9 +19738,15 @@
         "brandId": "b-jumia",
         "amount": 750,
         "creditedAt": "2027-01-01T08:08:59.280Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2027-01-01T08:09:02.215Z"
       }
     ],
-    "totalBalance": 38750,
+    "totalBalance": 39500,
     "referrals": [
       {
         "username": "mamamide",
