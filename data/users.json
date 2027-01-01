@@ -19741,8 +19741,9 @@
         "withdrawalId": "SMW-1798740762925-21ad3f5add",
         "wallet": "Sales Wallet",
         "amount": 5770,
-        "status": "Pending",
-        "createdAt": "2026-12-31T18:12:43.078Z"
+        "status": "Approved",
+        "createdAt": "2026-12-31T18:12:43.078Z",
+        "approvedAt": "2027-01-01T07:53:17.210Z"
       }
     ]
   },
