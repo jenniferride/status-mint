@@ -25510,9 +25510,15 @@
         "brandId": "b-chowdeck",
         "amount": 750,
         "creditedAt": "2027-01-01T00:39:37.495Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-01T00:39:42.724Z"
       }
     ],
-    "totalBalance": 6750
+    "totalBalance": 7500
   },
   {
     "id": "fe25d53342e9144c365c11d7d93ebe2cbd1ff9df79caede0b22e213f5cd221cc",
