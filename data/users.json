@@ -2962,17 +2962,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T01:02:18.884Z"
+      },
+      {
+        "username": "sake",
+        "email": "bethelkalusamson@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798775200466-1cde920ac182",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T03:48:59.047Z"
       }
     ],
-    "salesBalance": 477235,
-    "referralEarnings": 477235,
+    "salesBalance": 479160,
+    "referralEarnings": 479160,
     "referralStats": {
-      "activatedFriends": 199,
-      "friendsJoined": 199,
-      "qualified": 199,
+      "activatedFriends": 200,
+      "friendsJoined": 200,
+      "qualified": 200,
       "pending": 0,
-      "totalEarnings": 477235,
-      "todayEarnings": 1925,
+      "totalEarnings": 479160,
+      "todayEarnings": 3850,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5361,6 +5373,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T01:02:18.884Z"
+        },
+        {
+          "username": "sake",
+          "email": "bethelkalusamson@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798775200466-1cde920ac182",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T03:48:59.047Z"
         }
       ]
     }
@@ -32438,5 +32462,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "0d4c0f5648abdbe69a586f00949fb21eab08696c7f7cbdceb05b3cf5dfd06754",
+    "fullName": "Rose Lionel",
+    "email": "bethelkalusamson@gmail.com",
+    "username": "sake",
+    "phone": "09163571904",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798775200466-1cde920ac182",
+    "passwordSalt": "808623ec5ab28c2fbdf04d073a6d8748",
+    "passwordHash": "51f5df6d5947ff63c58946c2ddc8e228ac2ed024101a92ad9905d8d462b1867221215364b8d18806c739b0590257798b34b4c8df126dc366a79bcfa7babe7bf9",
+    "activated": true,
+    "activatedAt": "2027-01-01T03:48:59.047Z"
   }
 ]
