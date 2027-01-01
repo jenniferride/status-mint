@@ -32358,9 +32358,15 @@
         "brandId": "b-sunking",
         "amount": 750,
         "creditedAt": "2027-01-01T23:42:52.818Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-mtnnigeria",
+        "brandId": "b-mtnnigeria",
+        "amount": 750,
+        "creditedAt": "2027-01-01T23:43:03.538Z"
       }
     ],
-    "totalBalance": 16500
+    "totalBalance": 17250
   },
   {
     "id": "0cda42cb942642e12d85e0b0b52e8f37a855fcbbe56ce2b73806c0c4e4bd9b9f",
