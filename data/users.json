@@ -3118,17 +3118,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T18:11:46.134Z"
+      },
+      {
+        "username": "fadilashafiu",
+        "email": "suleimanshafiu066@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798829444272-58c0d3d79431",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T18:53:50.323Z"
       }
     ],
-    "salesBalance": 507210,
-    "referralEarnings": 507210,
+    "salesBalance": 509135,
+    "referralEarnings": 509135,
     "referralStats": {
-      "activatedFriends": 212,
-      "friendsJoined": 212,
-      "qualified": 212,
+      "activatedFriends": 213,
+      "friendsJoined": 213,
+      "qualified": 213,
       "pending": 0,
-      "totalEarnings": 507210,
-      "todayEarnings": 31900,
+      "totalEarnings": 509135,
+      "todayEarnings": 33825,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5673,6 +5685,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T18:11:46.134Z"
+        },
+        {
+          "username": "fadilashafiu",
+          "email": "suleimanshafiu066@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798829444272-58c0d3d79431",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T18:53:50.323Z"
         }
       ]
     }
@@ -35232,5 +35256,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "ca429bb63679ab37921ec13284e01d40a950ea521969397d01d8ebfea32dfd7d",
+    "fullName": "FADILA SHAFIU",
+    "email": "suleimanshafiu066@gmail.com",
+    "username": "fadilashafiu",
+    "phone": "08147850824",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798829444272-58c0d3d79431",
+    "passwordSalt": "e1fb3e0dea134f2d7dac0f313bf52082",
+    "passwordHash": "66e4064c2ddfdf7ff8ee3a071ebcfa2d5b68d86f5b0f97dbd129f719cc2f0f7a626dcae2cb9333b3cdf88c204f2456707a5e0f5e33b0044eea34d9f7902b65d1",
+    "activated": true,
+    "activatedAt": "2027-01-01T18:53:50.323Z"
   }
 ]
