@@ -17512,9 +17512,15 @@
         "brandId": "b-paystack",
         "amount": 750,
         "creditedAt": "2027-01-01T00:00:10.615Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 750,
+        "creditedAt": "2027-01-01T00:00:17.798Z"
       }
     ],
-    "totalBalance": 44000,
+    "totalBalance": 44750,
     "referrals": [
       {
         "username": "raymond",
