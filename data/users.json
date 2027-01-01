@@ -8754,9 +8754,15 @@
         "brandId": "b-milo",
         "amount": 750,
         "creditedAt": "2026-12-31T21:31:41.615Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-01T09:44:45.609Z"
       }
     ],
-    "totalBalance": 16500
+    "totalBalance": 17250
   },
   {
     "id": "91b139768290e9ee42510d4c551aa9249adb0ceb6e9626f17209d714179f345e",
