@@ -24,14 +24,14 @@
     "email": "chijiokekingsley455@gmail.com",
     "amount": 5000,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "8052787403",
       "name": "Igboecheonwu Kingsley chijioke",
       "bank": "PalmPay"
     },
     "createdAt": "2026-12-31T20:49:47.520Z",
-    "updatedAt": "2026-12-31T20:49:47.520Z"
+    "updatedAt": "2027-01-01T07:54:57.530Z"
   },
   {
     "id": "SMW-1798748259489-742f867103",
