@@ -7465,9 +7465,15 @@
         "brandId": "b-netflix",
         "amount": 750,
         "creditedAt": "2026-12-31T23:12:55.159Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2027-01-01T23:16:18.720Z"
       }
     ],
-    "totalBalance": 50000
+    "totalBalance": 50750
   },
   {
     "id": "3ace13504bb2857ecb5d0a01abd6f4683fa73ab3dc4a68779aea45c102670e7e",
