@@ -17518,9 +17518,15 @@
         "brandId": "b-sunking",
         "amount": 750,
         "creditedAt": "2027-01-01T00:00:17.798Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 750,
+        "creditedAt": "2027-01-01T00:00:25.133Z"
       }
     ],
-    "totalBalance": 44750,
+    "totalBalance": 45500,
     "referrals": [
       {
         "username": "raymond",
