@@ -2986,17 +2986,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T08:23:34.756Z"
+      },
+      {
+        "username": "baddie",
+        "email": "amakabaddie2@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798791712828-da7c4ce7cfc1",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T08:25:09.972Z"
       }
     ],
-    "salesBalance": 481085,
-    "referralEarnings": 481085,
+    "salesBalance": 483010,
+    "referralEarnings": 483010,
     "referralStats": {
-      "activatedFriends": 201,
-      "friendsJoined": 201,
-      "qualified": 201,
+      "activatedFriends": 202,
+      "friendsJoined": 202,
+      "qualified": 202,
       "pending": 0,
-      "totalEarnings": 481085,
-      "todayEarnings": 5775,
+      "totalEarnings": 483010,
+      "todayEarnings": 7700,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5409,6 +5421,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T08:23:34.756Z"
+        },
+        {
+          "username": "baddie",
+          "email": "amakabaddie2@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798791712828-da7c4ce7cfc1",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T08:25:09.972Z"
         }
       ]
     }
@@ -33373,5 +33397,19 @@
     "passwordHash": "cbeb5d2750bc4e236c84c28a240a1f4c5c421620ba5bd74a1f8851e83c5422877242df55eda43f6751376ef5c3bc5307c170e50f1c522fe8d2e6335554f8d5d0",
     "activated": true,
     "activatedAt": "2027-01-01T08:23:34.756Z"
+  },
+  {
+    "id": "4b95e03eb83f09115e3a27901362f55c5fc0059976f3cd6119e6bc74d6f8aa82",
+    "fullName": "OLUCHUKWU FAVOUR CHIEKWE",
+    "email": "amakabaddie2@gmail.com",
+    "username": "baddie",
+    "phone": "08100730737",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798791712828-da7c4ce7cfc1",
+    "passwordSalt": "8a79111dfd4408d7bb2c075a070a5660",
+    "passwordHash": "9ea97ca67267fd335c1bb12e011a59d31a2c8ac94b983709f424ff4718de776d72882a9d4363f18f04aeb7528658812c16739e73af89f3cd44ea2ed54838c46e",
+    "activated": true,
+    "activatedAt": "2027-01-01T08:25:09.972Z"
   }
 ]
