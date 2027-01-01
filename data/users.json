@@ -3214,17 +3214,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T22:05:40.884Z"
+      },
+      {
+        "username": "febian",
+        "email": "febiankpilaku@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798841609589-cf8251bc1462",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-01T22:16:44.630Z"
       }
     ],
-    "salesBalance": 526460,
-    "referralEarnings": 526460,
+    "salesBalance": 528385,
+    "referralEarnings": 528385,
     "referralStats": {
-      "activatedFriends": 220,
-      "friendsJoined": 220,
-      "qualified": 220,
+      "activatedFriends": 221,
+      "friendsJoined": 221,
+      "qualified": 221,
       "pending": 0,
-      "totalEarnings": 526460,
-      "todayEarnings": 51150,
+      "totalEarnings": 528385,
+      "todayEarnings": 53075,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5865,6 +5877,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T22:05:40.884Z"
+        },
+        {
+          "username": "febian",
+          "email": "febiankpilaku@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798841609589-cf8251bc1462",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-01T22:16:44.630Z"
         }
       ]
     }
@@ -36007,5 +36031,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "b2cad1a8535058a15d367c5c3717c17eb300ae136f2fa7811db7bc02d1239cf6",
+    "fullName": "Febian Kpilaku",
+    "email": "febiankpilaku@gmail.com",
+    "username": "febian",
+    "phone": "08053908128",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798841609589-cf8251bc1462",
+    "passwordSalt": "4e2b32ec4f20a1b8a781bd5b2ce80a88",
+    "passwordHash": "f07937df3f1126717b60e2b6dd36a335f909cc99ed130bd819e60e2080339536b21a5a2344337d2fb19e3190e13720b7b226c8207a83c6e745182c0c30dd55ce",
+    "activated": true,
+    "activatedAt": "2027-01-01T22:16:44.630Z"
   }
 ]
