@@ -19732,9 +19732,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 750,
         "creditedAt": "2027-01-01T08:08:57.274Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 750,
+        "creditedAt": "2027-01-01T08:08:59.280Z"
       }
     ],
-    "totalBalance": 38000,
+    "totalBalance": 38750,
     "referrals": [
       {
         "username": "mamamide",
