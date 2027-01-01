@@ -19744,9 +19744,15 @@
         "brandId": "b-flutterwave",
         "amount": 750,
         "creditedAt": "2027-01-01T08:09:02.215Z"
+      },
+      {
+        "transactionId": "2027-01-01_b-cocacola",
+        "brandId": "b-cocacola",
+        "amount": 750,
+        "creditedAt": "2027-01-01T08:09:04.451Z"
       }
     ],
-    "totalBalance": 39500,
+    "totalBalance": 40250,
     "referrals": [
       {
         "username": "mamamide",
