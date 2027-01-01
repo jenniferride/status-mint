@@ -1,5 +1,22 @@
 [
   {
+    "id": "SMW-1798794715118-eb5f7ac647",
+    "userId": "0b37d0f1e9007378b9ea7a3f00fb843b0a783d8d562c34d8a979b6593b94e45b",
+    "username": "coachnetife",
+    "fullName": "Boluwatife ajoke",
+    "email": "bajoke055@gmail.com",
+    "amount": 1900,
+    "wallet": "Sales Wallet",
+    "status": "Pending",
+    "bankAccount": {
+      "number": "7074361564",
+      "name": "Boluwatife Ajoke Owolabi",
+      "bank": "OPay"
+    },
+    "createdAt": "2027-01-01T09:11:55.295Z",
+    "updatedAt": "2027-01-01T09:11:55.295Z"
+  },
+  {
     "id": "SMW-1798750529360-79e856829c",
     "userId": "d997f05f6fa766e8bb0cacdd2ac244daa6d2e8550ae1a4dcfa46ea2faadff7b8",
     "username": "treasure",
