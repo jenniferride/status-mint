@@ -37663,9 +37663,15 @@
         "brandId": "b-mtnnigeria",
         "amount": 750,
         "creditedAt": "2027-01-02T09:53:53.163Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2027-01-02T09:54:00.039Z"
       }
     ],
-    "totalBalance": 18000
+    "totalBalance": 18750
   },
   {
     "id": "61f575b9ccd79fc256f20cb6e719a550d59a66f5952577f7f8e5854fd68584b1",
