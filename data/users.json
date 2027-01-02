@@ -3250,17 +3250,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-02T08:57:53.222Z"
+      },
+      {
+        "username": "exconvict",
+        "email": "econvict713@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798886803793-fa4d5ff104fd",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-02T10:50:22.652Z"
       }
     ],
-    "salesBalance": 533335,
-    "referralEarnings": 533335,
+    "salesBalance": 535260,
+    "referralEarnings": 535260,
     "referralStats": {
-      "activatedFriends": 223,
-      "friendsJoined": 223,
-      "qualified": 223,
+      "activatedFriends": 224,
+      "friendsJoined": 224,
+      "qualified": 224,
       "pending": 0,
-      "totalEarnings": 533335,
-      "todayEarnings": 4950,
+      "totalEarnings": 535260,
+      "todayEarnings": 6875,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5937,6 +5949,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-02T08:57:53.222Z"
+        },
+        {
+          "username": "exconvict",
+          "email": "econvict713@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798886803793-fa4d5ff104fd",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-02T10:50:22.652Z"
         }
       ]
     }
@@ -39257,5 +39281,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "c82738d7ab21dc5f987b369bdbb8ec8695c4d01fc8e858fd7f16284c551b8c69",
+    "fullName": "Obu ogechukwu joshua",
+    "email": "econvict713@gmail.com",
+    "username": "exconvict",
+    "phone": "07065588886",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798886803793-fa4d5ff104fd",
+    "passwordSalt": "0d3f1b899c403943f8544687e2cf310d",
+    "passwordHash": "e97771b8208fffef477fc6599495d086618b6ecf110e68b194aff53a24c6a0c1ac1a221b9adbdbdf2081f69c0d639d582c948c8aa69f9b83d5afcf4948ab30cd",
+    "activated": true,
+    "activatedAt": "2027-01-02T10:50:22.652Z"
   }
 ]
