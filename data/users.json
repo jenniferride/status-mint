@@ -3226,17 +3226,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-01T22:16:44.630Z"
+      },
+      {
+        "username": "olivia",
+        "email": "oliviaudeh03@gmail.com",
+        "plan": "pro",
+        "amount": 5500,
+        "commission": 3025,
+        "paymentReference": "SM-1798877074103-ac6acee67ca3",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-02T08:06:39.743Z"
       }
     ],
-    "salesBalance": 528385,
-    "referralEarnings": 528385,
+    "salesBalance": 531410,
+    "referralEarnings": 531410,
     "referralStats": {
-      "activatedFriends": 221,
-      "friendsJoined": 221,
-      "qualified": 221,
+      "activatedFriends": 222,
+      "friendsJoined": 222,
+      "qualified": 222,
       "pending": 0,
-      "totalEarnings": 528385,
-      "todayEarnings": 53075,
+      "totalEarnings": 531410,
+      "todayEarnings": 3025,
       "referrals": [
         {
           "username": "jennifer001",
@@ -5889,6 +5901,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-01T22:16:44.630Z"
+        },
+        {
+          "username": "olivia",
+          "email": "oliviaudeh03@gmail.com",
+          "plan": "pro",
+          "amount": 5500,
+          "commission": 3025,
+          "paymentReference": "SM-1798877074103-ac6acee67ca3",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-02T08:06:39.743Z"
         }
       ]
     }
@@ -38377,5 +38401,19 @@
       }
     ],
     "totalBalance": 5250
+  },
+  {
+    "id": "97da8a5c4dc6eac9f6b12f37a4e075d5aca9f329a88e49d60c868c53310b38e6",
+    "fullName": "Udeh chisom",
+    "email": "oliviaudeh03@gmail.com",
+    "username": "olivia",
+    "phone": "09069196392",
+    "plan": "pro",
+    "amount": 5500,
+    "paymentReference": "SM-1798877074103-ac6acee67ca3",
+    "passwordSalt": "da902efc6c92a1be8b6c8389d9aef9f1",
+    "passwordHash": "36a41c7728b4949820c0fd8c8d4befc0f43797d57f3e41faad3cbaa2fce3772e11d225f1300dc27da306e7c03bb0a9e2c647e29845350d3b9ebdc047d4361724",
+    "activated": true,
+    "activatedAt": "2027-01-02T08:06:39.743Z"
   }
 ]
