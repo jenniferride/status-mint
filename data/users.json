@@ -3286,17 +3286,29 @@
         "active": true,
         "status": "active",
         "activatedAt": "2027-01-02T11:23:08.359Z"
+      },
+      {
+        "username": "gabriellerfr",
+        "email": "gabrielogwudile89@gmail.com",
+        "plan": "lite",
+        "amount": 3500,
+        "commission": 1925,
+        "paymentReference": "SM-1798906388285-55535554168e",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-02T16:14:49.190Z"
       }
     ],
-    "salesBalance": 539110,
-    "referralEarnings": 539110,
+    "salesBalance": 541035,
+    "referralEarnings": 541035,
     "referralStats": {
-      "activatedFriends": 226,
-      "friendsJoined": 226,
-      "qualified": 226,
+      "activatedFriends": 227,
+      "friendsJoined": 227,
+      "qualified": 227,
       "pending": 0,
-      "totalEarnings": 539110,
-      "todayEarnings": 10725,
+      "totalEarnings": 541035,
+      "todayEarnings": 12650,
       "referrals": [
         {
           "username": "jennifer001",
@@ -6009,6 +6021,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2027-01-02T11:23:08.359Z"
+        },
+        {
+          "username": "gabriellerfr",
+          "email": "gabrielogwudile89@gmail.com",
+          "plan": "lite",
+          "amount": 3500,
+          "commission": 1925,
+          "paymentReference": "SM-1798906388285-55535554168e",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-02T16:14:49.190Z"
         }
       ]
     }
@@ -39996,5 +40020,19 @@
       }
     ],
     "totalBalance": 1500
+  },
+  {
+    "id": "4f212ecb3efdaa9cbd9b814e65f67870f139e76ff3c9d6c48451bcdc1e028f2a",
+    "fullName": "Gabriel Ogwudile",
+    "email": "gabrielogwudile89@gmail.com",
+    "username": "gabriellerfr",
+    "phone": "08075544025",
+    "plan": "lite",
+    "amount": 3500,
+    "paymentReference": "SM-1798906388285-55535554168e",
+    "passwordSalt": "71c82093bb5220a8cdaa2a12338e6a1c",
+    "passwordHash": "9798b95d28e10b2ee37b4f567551b141d61c9c9db37883e29bb949befe99007274e533db8a092fa4c8ffc4a22f140a067536078617703d7e602dde64b19793e6",
+    "activated": true,
+    "activatedAt": "2027-01-02T16:14:49.190Z"
   }
 ]
