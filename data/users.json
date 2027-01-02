@@ -18720,9 +18720,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2026-12-31T23:55:48.786Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T00:26:32.421Z"
       }
     ],
-    "totalBalance": 18750,
+    "totalBalance": 19500,
     "referrals": [
       {
         "username": "joy",
