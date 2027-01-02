@@ -39500,6 +39500,15 @@
     "passwordSalt": "c02fd68b762fad2b805857d57690bf2f",
     "passwordHash": "fa0081d88e05efe3b02cdab3e131a704525909ed4cc84a0746b3adac6ff64588decfe374113bf85a52b9bd194e46107af234611993b1f7a875b8fb04fa283c38",
     "activated": true,
-    "activatedAt": "2027-01-02T11:23:08.359Z"
+    "activatedAt": "2027-01-02T11:23:08.359Z",
+    "earningsTransactions": [
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T11:28:25.938Z"
+      }
+    ],
+    "totalBalance": 750
   }
 ]
