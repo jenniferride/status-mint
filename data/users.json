@@ -18726,9 +18726,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-02T00:26:32.421Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 750,
+        "creditedAt": "2027-01-02T00:26:38.526Z"
       }
     ],
-    "totalBalance": 19500,
+    "totalBalance": 20250,
     "referrals": [
       {
         "username": "joy",
