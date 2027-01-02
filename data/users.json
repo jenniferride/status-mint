@@ -35070,9 +35070,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-02T05:03:55.106Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 750,
+        "creditedAt": "2027-01-02T05:04:02.064Z"
       }
     ],
-    "totalBalance": 3750,
+    "totalBalance": 4500,
     "referrals": [
       {
         "username": "chisom",
