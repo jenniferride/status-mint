@@ -20361,9 +20361,15 @@
         "brandId": "b-netflix",
         "amount": 750,
         "creditedAt": "2027-01-01T10:15:21.518Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T07:10:50.859Z"
       }
     ],
-    "totalBalance": 10750,
+    "totalBalance": 11500,
     "withdrawalTransactions": [
       {
         "withdrawalId": "SMW-1798750529360-79e856829c",
