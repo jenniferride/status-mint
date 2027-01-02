@@ -19309,9 +19309,15 @@
         "brandId": "b-dangote",
         "amount": 750,
         "creditedAt": "2027-01-01T00:00:25.133Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T04:31:17.195Z"
       }
     ],
-    "totalBalance": 45500,
+    "totalBalance": 46250,
     "referrals": [
       {
         "username": "raymond",
