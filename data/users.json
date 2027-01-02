@@ -33501,9 +33501,15 @@
         "brandId": "b-google",
         "amount": 750,
         "creditedAt": "2027-01-01T10:20:39.288Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-google",
+        "brandId": "b-google",
+        "amount": 750,
+        "creditedAt": "2027-01-02T08:03:47.750Z"
       }
     ],
-    "totalBalance": 6000
+    "totalBalance": 6750
   },
   {
     "id": "a3700ba0dde6b9425947c15cab653af3991f9e97500b1c46c78a0e29a6173e2c",
