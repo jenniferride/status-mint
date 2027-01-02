@@ -35064,9 +35064,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2026-12-31T23:24:00.839Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T05:03:55.106Z"
       }
     ],
-    "totalBalance": 3000,
+    "totalBalance": 3750,
     "referrals": [
       {
         "username": "chisom",
