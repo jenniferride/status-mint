@@ -19333,9 +19333,15 @@
         "brandId": "b-jumia",
         "amount": 750,
         "creditedAt": "2027-01-02T04:31:35.854Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 750,
+        "creditedAt": "2027-01-02T04:31:42.741Z"
       }
     ],
-    "totalBalance": 48500,
+    "totalBalance": 49250,
     "referrals": [
       {
         "username": "raymond",
