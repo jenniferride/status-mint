@@ -31832,9 +31832,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-01T05:52:24.236Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T04:38:25.406Z"
       }
     ],
-    "totalBalance": 6000
+    "totalBalance": 6750
   },
   {
     "id": "4fa0427aa7306cec52b1e8bb0c42cec4c8fbbf7d758a820898bf34a3a9416f50",
