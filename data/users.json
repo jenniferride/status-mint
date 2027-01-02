@@ -36675,9 +36675,15 @@
         "brandId": "b-paystack",
         "amount": 750,
         "creditedAt": "2027-01-01T19:09:47.780Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-02T03:14:23.034Z"
       }
     ],
-    "totalBalance": 5250
+    "totalBalance": 6000
   },
   {
     "id": "be501e6de155f6977863e1b6296c9a887dc6dd505043a694a82098999d6530ca",
