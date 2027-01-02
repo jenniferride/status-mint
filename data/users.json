@@ -27241,16 +27241,28 @@
         "active": true,
         "status": "active",
         "activatedAt": "2026-12-31T13:30:50.595Z"
+      },
+      {
+        "username": "charity001",
+        "email": "samchrist78.gmail.com@gmail.com",
+        "plan": "creator",
+        "amount": 10500,
+        "commission": 5775,
+        "paymentReference": "SM-1798874435537-2180b84440bf",
+        "activated": true,
+        "active": true,
+        "status": "active",
+        "activatedAt": "2027-01-02T07:23:41.399Z"
       }
     ],
-    "salesBalance": 10725,
-    "referralEarnings": 10725,
+    "salesBalance": 16500,
+    "referralEarnings": 16500,
     "referralStats": {
-      "activatedFriends": 3,
-      "friendsJoined": 3,
-      "qualified": 3,
+      "activatedFriends": 4,
+      "friendsJoined": 4,
+      "qualified": 4,
       "pending": 0,
-      "totalEarnings": 10725,
+      "totalEarnings": 16500,
       "todayEarnings": 5775,
       "referrals": [
         {
@@ -27288,6 +27300,18 @@
           "active": true,
           "status": "active",
           "activatedAt": "2026-12-31T13:30:50.595Z"
+        },
+        {
+          "username": "charity001",
+          "email": "samchrist78.gmail.com@gmail.com",
+          "plan": "creator",
+          "amount": 10500,
+          "commission": 5775,
+          "paymentReference": "SM-1798874435537-2180b84440bf",
+          "activated": true,
+          "active": true,
+          "status": "active",
+          "activatedAt": "2027-01-02T07:23:41.399Z"
         }
       ]
     },
@@ -37980,5 +38004,19 @@
       }
     ],
     "totalBalance": 3000
+  },
+  {
+    "id": "0ace5068b49d772bd83f802b997de4dec777e874a169438533f1dded47e23d7a",
+    "fullName": "Charity Samuel",
+    "email": "samchrist78.gmail.com@gmail.com",
+    "username": "charity001",
+    "phone": "09111640478",
+    "plan": "creator",
+    "amount": 10500,
+    "paymentReference": "SM-1798874435537-2180b84440bf",
+    "passwordSalt": "dc46468a22be4f5facf3a7b641e10d2e",
+    "passwordHash": "09080e20aca3fe7ce1d56dda1bf362e211353362ff809220db40f656a929b654da5f17554c9c106d6c53b1c47f6e0f56c174f36bebdbd019851e4a1d2c8e1363",
+    "activated": true,
+    "activatedAt": "2027-01-02T07:23:41.399Z"
   }
 ]
