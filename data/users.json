@@ -35194,9 +35194,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-02T06:16:26.759Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-dangote",
+        "brandId": "b-dangote",
+        "amount": 750,
+        "creditedAt": "2027-01-02T06:16:46.969Z"
       }
     ],
-    "totalBalance": 2250
+    "totalBalance": 3000
   },
   {
     "id": "2e2b087066b26a8b56ea3260b886609622a61bebc5694adf81ca7d112cbd3bff",
