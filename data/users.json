@@ -38209,9 +38209,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-01T06:22:15.117Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-jumia",
+        "brandId": "b-jumia",
+        "amount": 750,
+        "creditedAt": "2027-01-02T13:19:12.200Z"
       }
     ],
-    "totalBalance": 3000
+    "totalBalance": 3750
   },
   {
     "id": "960f83fc1845a5eb3988fcc8f326f14c739ae353403a89b4fedabb4c4df3b3fa",
