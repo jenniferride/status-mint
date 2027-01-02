@@ -7,14 +7,14 @@
     "email": "miracleodigie714@gmail.com",
     "amount": 1925,
     "wallet": "Sales Wallet",
-    "status": "Pending",
+    "status": "Approved",
     "bankAccount": {
       "number": "9032768767",
       "name": "Miracle odigie osakioya",
       "bank": "OPay"
     },
     "createdAt": "2027-01-01T21:13:48.974Z",
-    "updatedAt": "2027-01-01T21:13:48.974Z"
+    "updatedAt": "2027-01-02T07:26:41.719Z"
   },
   {
     "id": "SMW-1798837649465-4e71526c49",
