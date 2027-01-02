@@ -24550,9 +24550,15 @@
         "brandId": "b-cocacola",
         "amount": 750,
         "creditedAt": "2027-01-02T05:56:36.773Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-chowdeck",
+        "brandId": "b-chowdeck",
+        "amount": 750,
+        "creditedAt": "2027-01-02T05:56:45.671Z"
       }
     ],
-    "totalBalance": 13750
+    "totalBalance": 14500
   },
   {
     "id": "2a64baeef38038f7ad59365edb92ebbb6ea4749256f0a5561654406f87c19c8b",
