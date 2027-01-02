@@ -19345,9 +19345,15 @@
         "brandId": "b-paystack",
         "amount": 750,
         "creditedAt": "2027-01-02T04:31:56.309Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-flutterwave",
+        "brandId": "b-flutterwave",
+        "amount": 750,
+        "creditedAt": "2027-01-02T04:32:02.253Z"
       }
     ],
-    "totalBalance": 50000,
+    "totalBalance": 50750,
     "referrals": [
       {
         "username": "raymond",
