@@ -27100,9 +27100,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-02T06:58:49.699Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-sunking",
+        "brandId": "b-sunking",
+        "amount": 750,
+        "creditedAt": "2027-01-02T06:58:58.219Z"
       }
     ],
-    "totalBalance": 8250,
+    "totalBalance": 9000,
     "referrals": [
       {
         "username": "msuur",
