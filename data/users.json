@@ -18587,9 +18587,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2026-12-31T23:13:43.415Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T01:08:50.775Z"
       }
     ],
-    "totalBalance": 16500,
+    "totalBalance": 17250,
     "referrals": [
       {
         "username": "ogochukwu001",
