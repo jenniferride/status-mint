@@ -26170,9 +26170,15 @@
         "brandId": "b-meta",
         "amount": 750,
         "creditedAt": "2027-01-01T00:53:52.897Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-meta",
+        "brandId": "b-meta",
+        "amount": 750,
+        "creditedAt": "2027-01-02T02:15:55.230Z"
       }
     ],
-    "totalBalance": 6000,
+    "totalBalance": 6750,
     "referrals": [
       {
         "username": "emzy",
