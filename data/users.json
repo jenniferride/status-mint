@@ -19421,9 +19421,15 @@
         "brandId": "b-sunking",
         "amount": 750,
         "creditedAt": "2026-12-31T23:40:13.791Z"
+      },
+      {
+        "transactionId": "2027-01-02_b-paystack",
+        "brandId": "b-paystack",
+        "amount": 750,
+        "creditedAt": "2027-01-02T00:15:53.863Z"
       }
     ],
-    "totalBalance": 13000
+    "totalBalance": 13750
   },
   {
     "id": "a2083cd454eedbd021034b50cdf6a8644d1b6ee68517d5d12de0b6f7ce955ca6",
